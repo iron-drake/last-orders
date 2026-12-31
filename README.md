@@ -23,7 +23,7 @@ For work on the page without the model: `?pretend` (a pretended model), `&quick`
 
 ## How it gets online
 
-Every push to `main` is tested, built and sent to the server by `.github/workflows/deploy.yml`. The key for that, the secret `DEPLOY_KEY`, comes from the server: `bash setup.sh games/last-orders`, see the repository of irondrake.dev.
+Every push to `main` is tested, built and sent to the server by `.github/workflows/deploy.yml`. The key for that, the secret `DEPLOY_KEY`, comes from the server of the website: `bash setup.sh games/last-orders`.
 
 ## Files
 
@@ -41,7 +41,7 @@ Every push to `main` is tested, built and sent to the server by `.github/workflo
 | `data/kinds.txt` | what a thing is good for |
 | `data/pairs.txt` | written lines for certain pairs, for example the North Wind and the sun |
 | `data/build.py` | joins the list into `things.txt`. Run it after every change in `data/` |
-| `data/guesses`, `data/targeted`, `data/fresh` | what people typed who did not know the list, for the tests |
+| `data/guesses`, `data/targeted`, `data/fresh` | what simulated players typed who did not know the list, for the tests. They are language models in the role of different people |
 | `tests/rules.mjs` | the tests |
 | `licenses.txt` | whose work the game builds on. The build adds the notices of bitgpu |
 

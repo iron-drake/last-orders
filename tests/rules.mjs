@@ -1,5 +1,5 @@
 // The rules without the page and without the model: npm test
-// What people typed who did not know the list (data/guesses, data/targeted, data/fresh) has to be understood, and whole evenings must never end in a dead end.
+// What simulated players typed who did not know the list (data/guesses, data/targeted, data/fresh) has to be understood, and whole evenings must never end in a dead end.
 import { readdirSync, readFileSync, mkdtempSync, rmSync } from 'node:fs'; import { tmpdir } from 'node:os'; import { join } from 'node:path'; import { pathToFileURL } from 'node:url'; import { build } from 'esbuild';
 const root = new URL('..', import.meta.url).pathname, dir = mkdtempSync(join(tmpdir(), 'orders-')), file = join(dir, 'story.mjs');
 await build({ stdin: { contents: "export * from './src/story'; export * from './src/things'; export { ROLES, FORMS } from './src/roles'; import lines from './src/lines.json'; import list from './data/things.txt'; import alias from './data/alias.txt'; import english from './data/english.txt'; export { lines, list, alias, english };", resolveDir: root, loader: 'ts' }, bundle: true, format: 'esm', platform: 'node', loader: { '.txt': 'text' }, logLevel: 'error', outfile: file });
