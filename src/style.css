@@ -50,7 +50,7 @@ html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: non
 #talk .year, #talk .ghost, #talk .wind { align-self: flex-end; margin-right: 27px; border-radius: 16px 4px 16px 16px; background: #2c2a33; border-color: #4b4756; } #talk .year::before { content: "👴"; right: -29px; } #talk .ghost::before { content: "👻"; right: -29px; } #talk .wind::before { content: "🌬️"; right: -29px; } /* somebody of the place */
 #talk .story { color: var(--gold); font-style: italic; align-self: center; text-align: center; padding: 1px 6px; max-width: 98%; text-wrap: pretty; }
 #talk .you { align-self: flex-end; background: #6b3f22; border-radius: 16px 16px 4px 16px; padding: 7px 13px; font-family: system-ui, sans-serif; font-size: 16.5px; }
-#talk .note { align-self: center; color: var(--soft); font: 15px/1.4 system-ui, sans-serif; text-align: center; }
+#talk a { color: var(--gold); } #talk .note { align-self: center; color: var(--soft); font: 15px/1.4 system-ui, sans-serif; text-align: center; }
 #talk .waits::after { content: "…"; animation: waits 1.1s infinite; } @keyframes waits { 50% { opacity: .25; } }
 #choices { grid-row: 3; display: flex; gap: 7px; padding: 0 14px 8px; overflow-x: auto; font: 15.5px/1.2 system-ui, sans-serif; scrollbar-width: none; } #choices::-webkit-scrollbar { display: none; }
 #choices:empty, .tight #choices { display: none; } .asked { opacity: .5; } /* tapped, but somebody still speaks */

@@ -1163,5 +1163,44 @@
   "And {also} came along, too. The doll is generous tonight.",
   "{also} is there as well. One strip, two things, do not tell anybody.",
   "The doll has read to the end this time: {also} is also there."
+ ],
+ "care": [
+  "No joke now. I am only a cat in a game, but maybe you mean it. Then please do not stay alone with it tonight. Talk to somebody you trust, or to a helpline, they are awake now. {link} has the number for your country. If you are in danger, call the emergency number. The game can wait."
+ ],
+ "field_grief": [
+  "The wolf comes closer and puts its big head on your shoulder. It is heavy, and it is warm."
+ ],
+ "tunnel_grief": [
+  "“I am sorry,” he says and takes off his cap. “I know some people on this side. They talk about you a lot.”"
+ ],
+ "sky_grief": [
+  "The North Wind becomes quite still. He stays like that for a while."
+ ],
+ "belfry_grief": [
+  "The Old Year takes your hand. He does not say anything, and he does not let go for a long time."
+ ],
+ "cat_grief": [
+  "I will walk a little closer to you from now on. Do not tell anybody."
+ ],
+ "mira_grief": [
+  "Come here. Sit down for a minute. The bell can wait as long as a cup of tea takes."
+ ],
+ "field_sorrow": [
+  "The wolf lies down next to you, very close, and looks in the same direction as you."
+ ],
+ "tunnel_sorrow": [
+  "“Stay as long as you like,” he says. “I am good at being here.”"
+ ],
+ "sky_sorrow": [
+  "The North Wind blows very carefully, only a little, exactly where it is too warm behind your eyes."
+ ],
+ "belfry_sorrow": [
+  "“That was a hard piece of the year,” says the Old Year. “I will take it with me when I go. You do not have to carry it any further.”"
+ ],
+ "cat_sorrow": [
+  "I am sitting down on your feet now. That is not for you, I am only tired. You may stay like this as long as you like."
+ ],
+ "mira_sorrow": [
+  "Sit down. Here is soup. You do not have to say anything, and you do not have to finish it."
  ]
 }

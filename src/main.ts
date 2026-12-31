@@ -81,6 +81,7 @@ async function show(e: Event) {
   if (e.type === 'thing') { if (story.state.place === 'party') sound('flare'); const [x, y] = stage.pointOf(e.item); magic.sparks(x || 200, y || 200, 26, '#ffe3ab'); await stage.appear(e.item); sound('cup'); }
   if (e.type === 'use') { await stage.step(e.item); sound('cup'); }
   if (e.type === 'cat') stage.catMood(e.mood);
+  if (e.type === 'care') { const p = entry('cat'), [before, after] = e.text.split('{link}'); p.append(before!, Object.assign(document.createElement('a'), { href: `https://${e.link}`, target: '_blank', rel: 'noopener', textContent: e.link }), after ?? ''); follow(); toRead(e.text, 330); } // somebody may be in danger: all at once, and the link can be tapped
   if (e.type === 'mira') stage.miraFace(e.face);
   if (e.type === 'mood') { stage.mood(e.mood); if (e.mood === 'likes') sound('chime'); if (e.mood === 'fears') sound('knock'); }
   if (e.type === 'solved') await solved(e);

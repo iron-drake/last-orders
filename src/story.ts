@@ -4,7 +4,7 @@ import type { Model } from './model';
 import { FORMS, type Role } from './roles';
 import pairs from '../data/pairs.txt';
 import proper from '../data/proper.txt';
-import { ABOUT, ALL, ASKED, asksSomething, AWAY, BEST, COMPLAINS, CRUEL, DOOM, FEELS, foreign, gibberish, GODS, HELP, HONOUR, INSULT, KIND, LOVE, MACHINE, MEMORY, MORE, MOVES, NEWS, PASS, PLAY, PRESENT, REAL, rubbish, RUDE, SORRY, speaks, spell, THANKS, VERBS, WHERE } from './speech';
+import { ABOUT, ALL, ASKED, asksSomething, AWAY, BEST, COMPLAINS, CRUEL, DOOM, FEELS, foreign, gibberish, GODS, GRIEF, HELP, HONOUR, INSULT, KIND, LOVE, MACHINE, MEMORY, MORE, MOVES, NEWS, PASS, PLAY, PRESENT, REAL, rubbish, RUDE, SORROW, SORRY, speaks, spell, THANKS, TROUBLE, VERBS, WHERE } from './speech';
 import { emojisIn, key, plain, Things, type Found, type Moves, type Reaction, type Sort, type Thing, type Trait } from './things';
 
 export type Lines = Record<string, string[]>;
@@ -21,7 +21,7 @@ export type Ending = { id: string; won: boolean; title: string; text: string };
 export type Event =
   | { type: 'say'; who: Voice; text: string } | { type: 'write'; who: Voice } | { type: 'words'; text: string } | { type: 'written'; text: string }
   | { type: 'strip'; left: number } | { type: 'thing'; item: Item } | { type: 'use'; item: Item } | { type: 'bag' } | { type: 'cat'; mood: CatMood }
-  | { type: 'mira'; face: 'pleased' | 'annoyed' | 'suspicious' | 'laughing' | 'surprised' | 'neutral' } | { type: 'mood'; mood: Mood } | { type: 'solved'; place: Place; way: Way; item: Item } | { type: 'go'; to: Place } | { type: 'ideas'; list: string[] } | { type: 'end'; ending: Ending };
+  | { type: 'mira'; face: 'pleased' | 'annoyed' | 'suspicious' | 'laughing' | 'surprised' | 'neutral' } | { type: 'mood'; mood: Mood } | { type: 'solved'; place: Place; way: Way; item: Item } | { type: 'go'; to: Place } | { type: 'ideas'; list: string[] } | { type: 'care'; text: string; link: string } | { type: 'end'; ending: Ending };
 export type Step = { place: Place; line: string; item?: string; emoji?: string; form?: Record<string, string>; told?: string; way?: Way | 'none' | 'nice' | 'talk' | 'refused'; need?: string };
 export type State = { place: Place; strips: number; left: number; needs: string[]; met: string[]; told: string[]; free: boolean; hurt: boolean; question: string; evening: number; items: Item[]; ordered: string[]; ways: { place: Place; emoji: string; label: string; way: Way }[]; misses: number; talks: number; hints: number; asked: number; pleas: number; over: boolean; used: Record<string, number[]>; log: Step[] };
 /** Every way to the end needs five things that fit; kind words can save two of them. Six strips forgive a mistake, three are only enough for somebody who also talks to people. */
@@ -162,6 +162,9 @@ export class Story {
 
   private async *order(typed: string, step: Step): AsyncGenerator<Event> {
     const s = this.state, listed = this.things.exact(typed), line = listed ? typed : spell(typed);
+    // when it is no game any more: no joke, no model, and the words are not kept
+    if (!listed && TROUBLE.test(line)) { step.way = 'talk'; step.line = '(not kept)'; yield { type: 'cat', mood: 'bored' }; yield { type: 'care', text: this.lines.care![0]!, link: 'findahelpline.com' }; return; }
+    if (!listed && (GRIEF.test(line) || SORROW.test(line))) { const p = s.place, toCat = /^\W*(hey |hello |hi |dear |ok |so )?(cat|kitty)\b/i.test(line), me = toCat || !isWho(p) && p !== 'inn' && p !== 'party' ? 'cat' : isWho(p) ? p : 'mira'; step.way = 'talk'; step.line = '(not kept)'; yield { type: 'cat', mood: 'bored' }; yield* this.say(`${me}_${GRIEF.test(line) ? 'grief' : 'sorrow'}`, me === 'cat' ? 'cat' : isWho(p) ? SOMEBODY[p].voice : 'mira'); return; }
     if (/\b1743\b/.test(line) && line.split(/\s+/).length < 8 && !this.things.orders(line) && (/^\W*1743\W*$/.test(line) || /\b(bell|number|year|date|what|why)\b/i.test(line))) { yield* this.talk(line, step); return; }
     if (foreign(line)) { yield* this.refuse(/[\u3040-\u30ff\u4e00-\u9fff]/.test(line) ? 'japanese' : 'foreign', step, 'bored'); return; }
     if (!listed) { if (gibberish(line) || !emojisIn(line).length && rubbish(line, (w) => this.things.knows(w))) { yield* this.refuse('unclear', step, 'bored'); return; } if (CRUEL.test(line)) { yield* this.refuse('no_cruel', step); return; } if (MORE.test(line)) { yield* this.refuse('no_strips', step, 'laughing'); return; } if (DOOM.test(line)) { yield* this.refuse('no_end', step, 'shocked'); return; } if (ALL.test(line)) { yield* this.refuse('no_all', step, 'bored'); return; } if (REAL.test(line)) { yield* this.refuse('no_real', step, 'annoyed'); return; } if (GODS.test(line)) { yield* this.refuse('no_god', step); return; } }
