@@ -46,3 +46,7 @@ Every push to `main` is tested, built and sent to the server by `.github/workflo
 | `licenses.txt` | whose work the game builds on. The build adds the notices of bitgpu |
 
 To add a thing: one line in `data/more.txt`, its emoji in the fitting lines of `data/kinds.txt`, then `python3 data/build.py` and `npm test`.
+
+## Licence
+
+MIT, see [LICENSE](LICENSE). The model, the engine, the word list and the names of the emojis are the work of others and have their own licences, see [licenses.txt](licenses.txt).

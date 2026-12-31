@@ -1,6 +1,7 @@
 {
   "name": "last-orders",
   "private": true,
+  "license": "MIT",
   "type": "module",
   "scripts": {
     "build": "node build.mjs",
