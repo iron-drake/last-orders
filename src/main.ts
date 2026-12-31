@@ -3,7 +3,7 @@ import list from '../data/things.txt';
 import alias from '../data/alias.txt';
 import english from '../data/english.txt';
 import { calm, Magic } from './magic';
-import { DOWNLOAD, download, Phone, stored, unable, type Model } from './model';
+import { DOWNLOAD, download, NoRoom, Phone, stored, unable, type Model } from './model';
 import { pretend } from './pretend';
 import { ROLES } from './roles';
 import { play as sound, setSound, startSound, wakeSound } from './sound';
@@ -56,7 +56,7 @@ const KEY = 'orders-evening', PAPER = 'orders-strips', SEEN = 'orders-places', F
 const remember = <T>(name: string, other: T): T => { try { return JSON.parse(localStorage.getItem(name)!) as T ?? other; } catch { return other; } }, keep = (name: string, what: unknown) => { try { localStorage.setItem(name, JSON.stringify(what)); } catch { /* a private tab: then without saving */ } }, forget = (name: string) => { try { localStorage.removeItem(name); } catch { /* the same */ } };
 let story!: Story, model!: Model & { recover?: () => Promise<void> }, busy = false, offered: Event | null = null, typing: Typing | null = null;
 const tell = (kind: string, data: object = {}) => { if (TEST) void fetch('result', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ run, kind, at: new Date().toISOString(), ...data }) }).catch(() => {}); };
-const save = () => keep(KEY, { state: story.state, offered, said: [...talk.children].slice(-14).map((p) => [p.className.split(' ')[0], p.textContent]) });
+const save = () => keep(KEY, { state: story.state, offered, said: [...talk.children].filter((p) => !p.classList.contains('private')).slice(-14).map((p) => [p.className.split(' ')[0], p.textContent]) });
 const party = () => story.state.place === 'party' ? story.state.items.slice(-9) : story.state.items.filter((i) => !i.used);
 
 function clock(burns = false) {
@@ -69,8 +69,10 @@ const soon = (does: () => void) => async (e: globalThis.Event) => { const b = e.
 function choose(list: { text: string; go: (e: MouseEvent) => void }[], title = '') { const label = title ? [Object.assign(document.createElement('span'), { textContent: title })] : []; choices.replaceChildren(...label, ...list.map(({ text, go }) => { const b = document.createElement('button'); b.type = 'button'; b.textContent = text; b.addEventListener('click', go); return b; })); if (title) choices.scrollLeft = 0; follow(); }
 const bag = () => choose(story.bag().map((i) => ({ text: `${i.emoji} ${i.label.length > 18 ? `${i.label.slice(0, 17)}…` : i.label}`, go: soon(() => void say({ again: i.id }, i)) })), story.bag().length ? 'Try again:' : '');
 
+/** The Old Year explains the bell, and then the bell covers his words. So they stay long enough, even if the player has hurried before; only a new tap goes on at once. */
+const lastWords = () => { skip = false; readBy = Math.max(readBy, performance.now() + Math.max(2500, 35 * (talk.lastElementChild?.textContent?.length ?? 0)) / PACE); return read(); };
 async function show(e: Event) {
-  if (e.type !== 'bag' && e.type !== 'ideas') await read();
+  if (e.type === 'end' && e.ending.won && e.ending.id !== 'win_boom') await lastWords(); else if (e.type !== 'bag' && e.type !== 'ideas') await read();
   if (e.type === 'say') { const t = new Typing(entry(e.who), e.who); t.set(e.text, true); await t.whole(); toRead(e.text, e.who === 'story' ? 330 : 260); }
   if (e.type === 'write') typing = new Typing(entry(e.who), e.who);
   if (e.type === 'written') { typing?.set(e.text, true); await typing?.whole(); typing = null; if (e.text) toRead(e.text, 330); }
@@ -93,18 +95,21 @@ async function solved(e: Event & { type: 'solved' }) {
   if (item.sort === 'boom') { sound('rocket'); magic.sparks(...who, 90); } await stage.helps(item, way); if (place === 'foot') { if (way === 'through') stage.open(); sound('door'); } magic.burst(way === 'likes' ? '💛' : item.emoji, ...who, way === 'likes' ? 9 : 7, 0.7); await wait(420);
 }
 
+let gone = false; // was the page in the background? Then iOS has stopped the magic, and that is no failure
 /** One line of the player, or a thing from the bag. If the phone took the GPU away meanwhile, the model is started again and the line is played once more. */
 async function say(what: string | { again: number }, item?: Item) {
   if (busy || typeof what === 'string' && !what.trim()) return; speaking(); offered = null; choices.replaceChildren(); const mine = entry('you', typeof what === 'string' ? what.trim() : `${item!.emoji} ${item!.label}, once more`); input.blur(); const before = structuredClone(story.state), t = performance.now();
   for (let attempt = 1; ; attempt++) {
+    gone = document.hidden;
     try {
       for await (const e of story.play(what)) await show(e); const last = story.state.log.at(-1); tell('turn', { ...last, left: story.state.left, next: story.state.place, ms: Math.round(performance.now() - t), times: (model as Phone).times?.splice(0) }); break;
     } catch (e) {
       tell('problem', { line: what, message: String((e as Error)?.message ?? e), attempt }); typing?.set('', true); typing = null; readBy = 0; while (talk.lastElementChild && talk.lastElementChild !== mine) talk.lastElementChild.remove(); choices.replaceChildren(); Object.assign(story.state, structuredClone(before)); stage.show(story.state.place, party()); clock();
-      const note = entry('note', attempt < 3 ? 'The magic was interrupted. One moment …' : 'The magic does not work any more. Please load the page again: the evening goes on where it was.'); while (document.hidden) await wait(500); if (attempt >= 3) { if (typeof what === 'string') input.value = what; else bag(); silent(); return; }
+      const note = entry('note', gone || attempt < 3 ? 'The magic was interrupted. One moment …' : 'The magic does not work any more. Please load the page again: the evening goes on where it was.'); while (document.hidden) await wait(500); if (gone) attempt--; else if (attempt >= 3) { if (typeof what === 'string') input.value = what; else bag(); silent(); return; }
       await model.recover?.().catch((x) => tell('problem', { message: `start: ${x?.message ?? x}` })); note.remove();
     }
   }
+  if (story.state.log.at(-1)?.line === '(not kept)') for (let x: Element | null = mine; x; x = x.nextElementSibling) x.classList.add('private'); // somebody was serious: that is nobody's business
   if (!story.state.over) save(); silent();
 }
 const speaking = () => { busy = true; skip = back = false; finger = null; readBy = 0; ready(); }, silent = () => { busy = false; ready(); };
@@ -116,7 +121,7 @@ input.addEventListener('input', () => { grow(); ready(); }); input.addEventListe
 const send = async () => { const typed = !!input.value.trim(); if (busy) { hurry(); if (!typed) return; const at = story.state.place, me = ++asked; $('send').classList.add('asked'); while (busy) await wait(50); $('send').classList.remove('asked'); if (me !== asked || story.state.place !== at || story.state.over) return; } const text = input.value; if (!text.trim() || input.disabled) return; input.value = ''; grow(); void say(text); };
 input.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); void send(); } });
 $('say').addEventListener('submit', (e) => { e.preventDefault(); void send(); }); $('send').addEventListener('pointerdown', (e) => e.preventDefault());
-document.addEventListener('visibilitychange', () => { if (!document.hidden) { wakeSound(); void stayAwake(); } });
+document.addEventListener('visibilitychange', () => { if (document.hidden) gone = true; else { wakeSound(); void stayAwake(); } });
 
 // ---------------------------------------------------------------- the end
 const ENDINGS = Object.keys(lines).filter((k) => /^(win|lose)_.*_title$/.test(k)).map((k) => k.replace('_title', ''));
@@ -135,8 +140,8 @@ async function ending(e: Ending) {
 }
 /** The player rings: every tap is a stroke, however fast they come. If nobody taps for a while, the bell strikes by itself, so nobody gets stuck here. */
 async function midnight() {
-  const ring = $('ring'), count = $('count'), small = calm.matches ? 1 : 0.6; let stroke = () => {}; ring.onpointerdown = () => stroke(); ring.onclick = (e) => { if (!e.detail) stroke(); }; // a click without a finger comes from VoiceOver
-  const number = (text: string, stays = false) => { count.textContent = text; for (const a of count.getAnimations()) a.cancel(); count.animate([{ opacity: 0, scale: small }, { opacity: 1, scale: 1, offset: 0.12 }, { opacity: 1, scale: 1, offset: 0.55 }, { opacity: stays ? 1 : 0, scale: 1 }], { duration: 1100 / PACE, fill: 'forwards' }); };
+  const ring = $('ring'), count = $('count'), small = calm.matches ? 1 : 0.6; let stroke = () => {}; const from = performance.now() + 450 / PACE; ring.onpointerdown = () => { if (performance.now() > from) stroke(); }; ring.onclick = (e) => { if (!e.detail) stroke(); }; // a second quick tap on the words is no stroke yet. A click without a finger comes from VoiceOver
+  const number = (text: string, stays = false) => { const first = !count.textContent; count.textContent = text; for (const a of count.getAnimations()) a.cancel(); count.animate([{ opacity: first ? 0 : 1, scale: first ? small : (1 + small) / 2 }, { opacity: 1, scale: 1, offset: 0.12 }, { opacity: 1, scale: 1, offset: 0.55 }, { opacity: stays ? 1 : 0, scale: 1 }], { duration: 1100 / PACE, fill: 'forwards' }); };
   count.textContent = ''; ring.classList.remove('done'); stage.glide(() => { game.classList.add('rings'); ring.hidden = false; fit(); });
   for (let n = 1; n <= 12; n++) {
     await new Promise<void>((r) => { stroke = r; setTimeout(r, PACE > 1 ? 10 : n > 1 ? 1800 : 2500); }); // the first time there is also something to read
@@ -177,17 +182,21 @@ let loading = false, lock: WakeLockSentinel | null = null; async function stayAw
 const phone = options.has('pretend') ? null : new Phone(ROLES); model = phone ?? pretend();
 async function open() {
   if (!phone) { offer(OPEN, begin); return; }
-  for (let text = `Load the magic (${Math.round(DOWNLOAD / 1e6)} MB, once)`; !(await stored()); text = 'Try again') {
+  let kept = true; for (let text = `Load the magic (${Math.round(DOWNLOAD / 1e6)} MB, once)`; !(await stored()); text = 'Try again') {
     await new Promise<void>((r) => offer(text, r)); start.disabled = true; load.classList.remove('bad'); loading = true; void stayAwake();
     const shows = (share: number) => { load.textContent = `Loading the magic … ${Math.round(share * 100)} %. Please keep this page open.`; }; shows(0);
-    try { await download(shows); } catch (e) { loading = false; void lock?.release(); problem(`The download has stopped (${(e as Error)?.message ?? e}). Please try again, and keep this page open until it is done.`); }
+    try { await download(shows); if (!(await stored())) throw new NoRoom('nothing was stored'); } catch (e) {
+      loading = false; void lock?.release(); if (!(e instanceof NoRoom)) { problem('The download has stopped. Please try again, and keep this page open until it is done.', e); continue; }
+      problem(`This browser cannot keep the magic (${Math.round(DOWNLOAD / 1e6)} MB): there is too little free storage, or this is a private window. Change that and load the page again. Or play anyway: then it is loaded once more, only for now.`, e);
+      await new Promise<void>((r) => offer('Play anyway', r)); start.disabled = true; load.classList.remove('bad'); loading = true; void stayAwake(); kept = false; break;
+    }
   }
-  offer(OPEN, begin); load.textContent = 'Waking up the magic …'; const t = performance.now(); await phone.start((share) => { load.textContent = share < 1 ? `Waking up the magic … ${Math.round(share * 100)} %` : ''; }); load.textContent = ''; tell('start', { ms: Math.round(performance.now() - t), agent: navigator.userAgent });
+  const does = kept ? 'Waking up the magic …' : 'Loading the magic …'; if (kept) offer(OPEN, begin); load.textContent = does; const t = performance.now(); await phone.start((share) => { load.textContent = share < 1 ? `${does} ${Math.round(share * 100)} %` : ''; }); load.textContent = ''; if (!kept) offer(OPEN, begin); tell('start', { ms: Math.round(performance.now() - t), agent: navigator.userAgent });
 }
-const problem = (text: string) => { load.classList.add('bad'); load.textContent = text; tell('problem', { message: `open: ${text}` }); };
-const wake = () => { start.disabled = true; load.classList.remove('bad'); open().catch((e) => { problem(String(e?.message ?? e)); if (!$('intro').hidden) offer('Try again', wake); /* later every order tries it again by itself */ }).finally(() => { loading = false; void lock?.release(); }); };
+const problem = (text: string, why?: unknown) => { load.classList.add('bad'); load.textContent = text; if (why) console.warn(why); tell('problem', { message: `open: ${text} ${(why as Error)?.message ?? why ?? ''}` }); };
+const wake = () => { start.disabled = true; load.classList.remove('bad'); open().catch((e) => { problem(`The magic did not wake up${e?.message ? ` (${String(e.message).replace(/https?:\S+/g, '…').slice(0, 90)})` : ''}. Please try again, or load the page again.`, e); if (!$('intro').hidden) offer('Try again', wake); /* later every order tries it again by itself */ }).finally(() => { loading = false; void lock?.release(); }); };
 const apple = /iPhone|iPad|iPod/.test(navigator.userAgent) || /Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1; // an iPad calls itself a Mac
-const WHY = { 'no-webgpu': apple ? 'The game needs WebGPU, which iPhones and iPads have from iOS 26 on. Please update yours, or play on a computer.' : 'The game needs WebGPU, and this browser does not have it. Please try a recent version of Chrome, Edge or Safari.', 'insecure-context': 'The game only works at an address that begins with https.', 'no-adapter': 'This browser finds no graphics card for the game. Please turn on hardware acceleration in its settings, or try another browser.', imitated: 'This browser only imitates a graphics card, and that is much too slow for the game. Please turn on hardware acceleration in its settings, or try another browser.', 'too-small': 'The language model of the game does not fit into the graphics memory of this device. Please try another one.' };
+const WHY = { 'no-webgpu': apple ? 'The game needs WebGPU, which iPhones and iPads have from iOS 26 on. If another app has opened this page, please open it in Safari. Otherwise update your device, or play on a computer.' : 'The game needs WebGPU, and this browser does not have it. Please try a recent version of Chrome, Edge or Safari.', 'insecure-context': 'The game only works at an address that begins with https.', 'no-adapter': 'This browser finds no graphics card for the game. Please turn on hardware acceleration in its settings, or try another browser.', imitated: 'This browser only imitates a graphics card, and that is much too slow for the game. Please turn on hardware acceleration in its settings, or try another browser.', 'too-small': 'The language model of the game does not fit into the graphics memory of this device. Please try another one.' };
 void (async () => { const why = phone && !options.has('anyway') ? await unable() : ''; if (why) { start.hidden = true; $('restart').hidden = true; problem(WHY[why]); } else wake(); })(); // ?anyway: for tests on an imitated graphics card
 if (saved?.ended) { const s = saved.state, e = saved.ended; story = new Story({ ...fresh(), ...s }, model, things, lines); game.classList.remove('intro'); $('intro').hidden = true; stage.show(s.place, []); if (e.id === 'win_boom') stage.falls(); else if (e.won && s.place === 'belfry') stage.mood('likes'); panel(e); } // iOS has thrown the page out of the memory at the end: the end is still there
 addEventListener('error', (e) => tell('problem', { message: `page: ${e.message} ${e.filename}:${e.lineno}` })); addEventListener('unhandledrejection', (e) => tell('problem', { message: `promise: ${e.reason?.message ?? e.reason}` }));

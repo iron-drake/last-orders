@@ -39,6 +39,7 @@ html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: non
 #site { position: absolute; z-index: 1700; top: max(12px, env(safe-area-inset-top)); left: max(14px, env(safe-area-inset-left)); right: max(14px, env(safe-area-inset-right)); display: none; align-items: center; gap: 18px; font: 600 14px ui-monospace, "SF Mono", Menlo, monospace; text-shadow: 0 1px 6px #14100f; } .intro #site, .over #site { display: flex; }
 #site a, #here { color: var(--cream); text-decoration: none; } #site a { padding: 8px 0; } #site a:first-child { margin-right: auto; letter-spacing: .06em; } #site a:first-child::before { content: ""; display: inline-block; width: 9px; height: 9px; margin-right: 8px; border-radius: 50%; background: #e8492d; }
 #here { display: flex; align-items: center; margin-left: auto; min-height: 36px; padding: 0 12px !important; font: 600 12px/1 ui-monospace, "SF Mono", Menlo, monospace; letter-spacing: .04em; } #here i { width: 8px; height: 8px; border-radius: 50%; background: #e8492d; margin-right: 7px; } #here ~ #sound, #here ~ #home { margin-left: 0; }
+.rings #here { display: none; } .free #here span { display: none; } .free #here i { margin: 0; } #home { white-space: nowrap; }
 #thanks { color: var(--soft); font-size: 12.5px; }
 
 /* the words */
@@ -76,7 +77,7 @@ html, body { margin: 0; height: 100%; overflow: hidden; overscroll-behavior: non
 .words { min-height: 0; overflow-y: auto; display: flex; flex-direction: column; gap: 12px; align-items: center; -webkit-overflow-scrolling: touch; -webkit-mask: linear-gradient(transparent, #000 var(--above, 0px), #000 calc(100% - var(--below, 0px)), transparent); mask: linear-gradient(transparent, #000 var(--above, 0px), #000 calc(100% - var(--below, 0px)), transparent); }
 #ending .words { flex: 1 1 auto; width: 100%; gap: 5px; justify-content: space-between; }
 h1 { margin: 0; font-size: 33px; line-height: 1.08; letter-spacing: -.01em; color: #ffe3ab; text-wrap: balance; } h2 { margin: 0; font-size: 22px; line-height: 1.15; color: #ffe3ab; text-wrap: balance; }
-#intro p, #ending p { margin: 0; max-width: 32em; text-wrap: pretty; } .small { font: 14.5px/1.4 system-ui, sans-serif; color: var(--soft); } #load.bad { color: #ffb59a; }
+#intro p, #ending p { margin: 0; max-width: 32em; text-wrap: pretty; } .small { font: 14.5px/1.4 system-ui, sans-serif; color: var(--soft); } #load.bad { color: #ffb59a; } #load { overflow-wrap: anywhere; }
 button { cursor: pointer; } .main, #restart, #share, #anew { font: 600 18px/1.2 system-ui, sans-serif; border-radius: 14px; min-height: 50px; padding: 12px 22px; width: 100%; max-width: 360px; }
 .main { background: var(--gold); color: #2a1608; border: 0; } #restart, #share, #anew { background: transparent; color: var(--cream); border: 1px solid var(--line); } #intro button:disabled { opacity: .45; cursor: default; }
 .intro #talk, .intro #say, .intro #choices, .over #talk, .over #say, .over #choices { visibility: hidden; }
@@ -91,12 +92,14 @@ button { cursor: pointer; } .main, #restart, #share, #anew { font: 600 18px/1.2 
   #game { --pic: 46%; max-width: none; grid-template: minmax(0, 1fr) auto auto / var(--pic) minmax(0, 1fr); }
   #stage, .intro #stage, .rings #stage, .over #stage { position: relative; inset: auto; height: auto; grid-area: 1 / 1 / 4 / 2; } #stage::after { inset: 0 0 0 auto; width: 26px; height: auto; background: linear-gradient(90deg, transparent, var(--wood)); }
   #talk { grid-area: 1 / 2; } #choices { grid-area: 2 / 2; } #say { grid-area: 3 / 2; } #talk, #choices, #say { padding-right: max(14px, env(safe-area-inset-right)); }
-  #top { left: max(12px, env(safe-area-inset-left)); right: calc(100% - var(--pic) + 8px); }
+  #top { left: max(12px, env(safe-area-inset-left)); right: calc(100% - var(--pic) + 8px); } #here span { display: none; } #here i { margin: 0; }
   #site ~ #intro, #site ~ #ending { padding-top: 54px; } #intro, #ending { left: var(--pic); top: 0; padding: 14px max(22px, env(safe-area-inset-right)) max(14px, env(safe-area-inset-bottom)) 14px; background: var(--wood); } #intro { display: grid; grid-template: minmax(0, 1fr) auto auto / 1fr 1fr; align-items: stretch; } #intro .words, #load, #start:has(+ [hidden]), #thanks { grid-column: 1 / -1; } #thanks { justify-self: center; } #intro button { font-size: 16px; padding-inline: 8px; } h1 { font-size: 27px; } #year { font-size: 34px; }
   #magic { width: var(--pic); } #ring { grid-template: 100% / var(--pic) 1fr; padding-right: env(safe-area-inset-right); } #count { font-size: 96px; }
 }
 /* on a computer the whole picture fits, and there is room for larger words */
 @media (min-width: 860px) and (min-height: 501px) and (min-aspect-ratio: 11/10) {
+  #here span { display: inline; } #here i { margin-right: 7px; }
   #game { --pic: 52%; max-width: min(1200px, 146vh); } h1 { font-size: 40px; } #intro { align-content: center; grid-template-rows: auto auto auto; } #intro .words { overflow: visible; -webkit-mask: none; mask: none; } #intro button { font-size: 18px; justify-self: center; } #year { font-size: 46px; } #ending { font-size: 16.5px; }
 }
+@media (max-width: 389px) { #here span { display: none; } #here i { margin: 0; } }
 @media (prefers-reduced-motion: reduce) { .shake, .thing .body, #flakes, #ring p, #ending { animation: none; } }

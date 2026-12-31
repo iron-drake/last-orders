@@ -27,11 +27,13 @@ export async function unable(): Promise<'no-webgpu' | 'insecure-context' | 'no-a
 }
 export async function stored() { const cache = await openModelCache({ namespace: FILES }); return (await Promise.all(urls.map((u) => cache.has(u)))).every(Boolean); }
 const hidden = () => typeof document !== 'undefined' && document.hidden, seen = async () => { while (hidden()) await new Promise((r) => setTimeout(r, 300)); };
+/** The browser cannot keep the file: too little storage, or a private window. */
+export class NoRoom extends Error {}
 let away = false; if (typeof document !== 'undefined') document.addEventListener('visibilitychange', () => { away ||= hidden(); });
 /** iOS breaks a download off when the phone is locked or another app is opened, and the file has to begin again. This may happen as often as it likes: only what breaks off in front of the player's eyes counts. */
 export async function download(progress: (share: number) => void) {
   const cache = await openModelCache({ namespace: FILES, persist: true }); let before = 0;
-  if (cache.backend === 'none') throw new Error('This browser keeps no files here. Is it a private tab?');
+  if (cache.backend === 'none') throw new NoRoom('this browser keeps no files here');
   for (const u of urls) for (let attempt = 1; !(await cache.has(u));) {
     let bytes = 0; await seen(); away = false;
     try {
