@@ -175,7 +175,7 @@
   "No. Something else, please. There are guests."
  ],
  "there": [
-  "There it is: {thing}.",
+  "There {it is/they are}: {thing}.",
   "The doll delivers: {thing}."
  ],
  "machine": [
@@ -738,46 +738,46 @@
  "inn_over_how": [
   "The snow sees {thing} coming and moves aside.",
   "With {thing} you get through the snow, somehow. Nobody can explain it afterwards.",
-  "{thing} makes a way, and you and the cat walk behind it as if you had paid for it.",
+  "{thing} {makes/make} a way, and you and the cat walk behind {it/them} as if you had paid for it.",
   "The snow does its best. Against {thing} it has no chance."
  ],
  "inn_under_how": [
-  "{thing} disappears into the snow, and behind it there is a hole, just big enough for you and a proud cat.",
-  "{thing} finds the old cellar door that nobody has thought of.",
+  "{thing} {disappears/disappear} into the snow, and behind {it/them} there is a hole, just big enough for you and a proud cat.",
+  "{thing} {finds/find} the old cellar door that nobody has thought of.",
   "A lot of snow flies into the room. Then there is a tunnel, and Mira needs a broom."
  ],
  "inn_air_how": [
   "With {thing} you go up, through the hole where the chimney smoke goes. The cat is black now.",
   "Mira opens the roof window. “Close it behind you,” she says, and then you are in the air.",
-  "{thing} lifts you up as if you weighed nothing. The cat weighs something, it says, but that is only fur."
+  "{thing} {lifts/lift} you up as if you weighed nothing. The cat weighs something, it says, but that is only fur."
  ],
  "inn_door_how": [
-  "You put {thing} against the wall, and it opens.",
-  "{thing} leads somewhere else. Nobody has ever thought of that."
+  "You put {thing} against the wall, and {it opens/one of them opens}.",
+  "{thing} {leads/lead} somewhere else. Nobody has ever thought of that."
  ],
  "foot_up_how": [
   "With {thing} you get up, higher and higher, past two pigeons who are asleep.",
-  "{thing} brings you up to the window. Do not look down. The cat looks down.",
+  "{thing} {brings/bring} you up to the window. Do not look down. The cat looks down.",
   "It takes three tries and one very bad word from the cat, and then you hold on to the window."
  ],
  "foot_through_how": [
   "{thing} against the door: the ice says crack, and then the wood does.",
   "The door has held for 280 years. It holds for three seconds more.",
-  "{thing} does it on the second try. The note “back in January” flies away."
+  "{thing} {does/do} it on the second try. The note “back in January” flies away."
  ],
  "bell_rings_how": [
-  "{thing} takes a good run at the bell.",
-  "You count to three. {thing} starts at two.",
-  "{thing} does exactly what one should never do in a tower."
+  "{thing} {takes/take} a good run at the bell.",
+  "You count to three. {thing} {starts/start} at two.",
+  "{thing} {does/do} exactly what one should never do in a tower."
  ],
  "works": [
   "It works. Do not ask how."
  ],
  "from_bag": [
-  "{thing} gets a second chance.",
-  "{thing} comes out of the bag, a little crumpled.",
-  "{thing} again. It has prepared itself this time.",
-  "{thing} has waited in the bag for this moment."
+  "{thing} {gets/get} a second chance.",
+  "{thing} {comes/come} out of the bag, a little crumpled.",
+  "{thing} again. {It has prepared itself/They have prepared themselves} this time.",
+  "{thing} {has/have} waited in the bag for this moment."
  ],
  "nice_but": [
   "A nice present. But {he} is {needs}, and it does not help against that.",
@@ -1202,5 +1202,55 @@
  ],
  "mira_sorrow": [
   "Sit down. Here is soup. You do not have to say anything, and you do not have to finish it."
+ ],
+ "danger": [
+  "This is not for a game. If you are in danger, or somebody is hurt, please call for help now: 112, 911 or 999, in Japan 110 or 119. You are not bothering anybody. And if you would like to talk to somebody, {link} has the number for your country. The bell can wait."
+ ],
+ "no_topic": [
+  "House rule: everybody is welcome here, and nobody is a topic.",
+  "Not at this table. Mira's grandmother lost two good chairs that way."
+ ],
+ "mira_flirt": [
+  "That is not on the menu."
+ ],
+ "cat_flirt": [
+  "That is not on the menu. It has never been on the menu.",
+  "I will pretend that was the wind."
+ ],
+ "swears": [
+  "Mira has a jar for words like that. The bell ringer has paid for half the roof with it.",
+  "The doll knows that word. It has decided not to know it."
+ ],
+ "parrot": [
+  "I am a cat, not a parrot. A parrot costs one strip.",
+  "I only take instructions from myself. And then I ignore them."
+ ],
+ "believe": [
+  "I believe in warm places. Everything else I leave to people with chairs."
+ ],
+ "not_stupid": [
+  "That is not true. And I never say anything nice without a reason."
+ ],
+ "one_more": [
+  "Wait. Under the doll there was one more strip. It has seen what you did."
+ ],
+ "words_paid": [
+  "It was not the thing. It was what you said with it. Next time you can leave out the thing."
+ ],
+ "party_how": [
+  "Tired and happy. Do not tell anybody."
+ ],
+ "party_age": [
+  "One year older than an hour ago."
+ ],
+ "party_love": [
+  "Now you may say it. The bell has rung."
+ ],
+ "party_talks": [
+  "I hear nothing, the music is too loud. But I agree.",
+  "Tell me tomorrow. Tomorrow exists again."
+ ],
+ "advice": [
+  "Ask somebody who knows you, and who has a chair with a diploma behind it. I only know where it is warm."
  ]
 }

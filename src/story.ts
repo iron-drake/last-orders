@@ -4,7 +4,8 @@ import type { Model } from './model';
 import { FORMS, type Role } from './roles';
 import pairs from '../data/pairs.txt';
 import proper from '../data/proper.txt';
-import { ABOUT, ALL, ASKED, asksSomething, AWAY, BEST, COMPLAINS, CRUEL, DOOM, FEELS, foreign, gibberish, GODS, GRIEF, HELP, HONOUR, INSULT, KIND, LOVE, MACHINE, MEMORY, MORE, MOVES, NEWS, PASS, PLAY, PRESENT, REAL, rubbish, RUDE, SORROW, SORRY, speaks, spell, THANKS, TROUBLE, VERBS, WHERE } from './speech';
+import { ADVICE, ALONE, BELIEVE, CRUEL, DANGER, FILTH, FINE, FLIRT, GRIEF, HATE, never, NOT_YOU, PARROT, SAD, SELF, SWEARS, THEIRS, TOLD, TOPIC, TROUBLE, VILE } from './guard';
+import { ABOUT, ALL, ASKED, asksSomething, AWAY, BEST, COMPLAINS, DOOM, FEELS, foreign, gibberish, GODS, HELP, HONOUR, INSULT, KIND, LEAVES, LOVE, MACHINE, MADE, MEMORY, MORE, MOVES, NEWS, NOT_BAD, PASS, PLAY, PRESENT, REAL, rubbish, RUDE, SORRY, speaks, spell, THANKS, UNKIND, VERBS, WHERE } from './speech';
 import { emojisIn, key, plain, Things, type Found, type Moves, type Reaction, type Sort, type Thing, type Trait } from './things';
 
 export type Lines = Record<string, string[]>;
@@ -19,8 +20,8 @@ export type Way = 'over' | 'under' | 'air' | 'door' | 'likes' | 'fears' | 'up' |
 export type Ending = { id: string; won: boolean; title: string; text: string };
 /** What the page shows, in this order. */
 export type Event =
-  | { type: 'say'; who: Voice; text: string } | { type: 'write'; who: Voice } | { type: 'words'; text: string } | { type: 'written'; text: string }
-  | { type: 'strip'; left: number } | { type: 'thing'; item: Item } | { type: 'use'; item: Item } | { type: 'bag' } | { type: 'cat'; mood: CatMood }
+  | { type: 'say'; who: Voice; text: string } | { type: 'write'; who: Voice } | { type: 'written'; text: string }
+  | { type: 'strip'; left: number; found?: boolean } | { type: 'thing'; item: Item } | { type: 'use'; item: Item } | { type: 'bag' } | { type: 'cat'; mood: CatMood }
   | { type: 'mira'; face: 'pleased' | 'annoyed' | 'suspicious' | 'laughing' | 'surprised' | 'neutral' } | { type: 'mood'; mood: Mood } | { type: 'solved'; place: Place; way: Way; item: Item } | { type: 'go'; to: Place } | { type: 'ideas'; list: string[] } | { type: 'care'; text: string; link: string } | { type: 'end'; ending: Ending };
 export type Step = { place: Place; line: string; item?: string; emoji?: string; form?: Record<string, string>; told?: string; way?: Way | 'none' | 'nice' | 'talk' | 'refused'; need?: string };
 export type State = { place: Place; strips: number; left: number; needs: string[]; met: string[]; told: string[]; free: boolean; hurt: boolean; question: string; evening: number; items: Item[]; ordered: string[]; ways: { place: Place; emoji: string; label: string; way: Way }[]; misses: number; talks: number; hints: number; asked: number; pleas: number; over: boolean; used: Record<string, number[]>; log: Step[] };
@@ -52,10 +53,12 @@ const USES: [RegExp, string][] = [[/\b(eat|food|feeds?|cooks?|bakes?|snack|meal|
 const SCARY = /\b(monsters?|killers?|exorcis\w*|hunters?|weapons?|blades?|chainsaws?|demons?|devils?|horror|scary|evil|angry|roar\w*|explo\w*|attack|army|war|death|tax(es)?|inspector|shoot\w*|haunted|creepy)\b/i;
 /** Snow, a door and a bell have no needs. */
 const SILLY: Partial<Record<Place, string>> = { inn: 'It does something silly with the deep snow. The snow stays where it is.', foot: 'It does something silly with the frozen door. The door stays shut.', bell: 'It does something silly with the big bell. The bell stays silent.' };
+/** Things that are only words or a gesture. */
+const WORDS = /^\W*((a|an|some|my|our|your|best|good|new|true|two|three|big|little|many|lots of|a lot of|a thousand|a million) )*(friends?|friendship|company|love|hugs?|kiss(es)?|jokes?|riddles?|songs?|stor(y|ies)|games?|dance|thanks?|cheers|applause|compliments?|praise|respect|news|good news|gossip|promise|good wishes|greetings?|memor(y|ies)|chat|conversation|company)( for (you|him|it|the \w+))?\W*$/i;
 const isWho = (p: Place): p is Who => p === 'field' || p === 'tunnel' || p === 'sky' || p === 'belfry';
 
 /** Who else speaks, in a few words for the model. */
-const CAT = 'the cat of the inn, grey, old and proud. You walk through the snow with the guest and complain, but you are secretly kind', MIRA = 'Mira, the innkeeper, about fifty, quick and dry, warm underneath. The door of your inn is full of snow, and the guest has to get to the bell tower before midnight';
+const CAT = 'the cat of the inn, grey, old and proud. You walk through the snow with the guest and complain, but you are secretly kind', INNKEEPER = 'Mira, the innkeeper, about fifty, quick and dry, warm underneath', MIRA = `${INNKEEPER}. The door of your inn is full of snow, and the guest has to get to the bell tower before midnight`, LATER = `${INNKEEPER}. The bell has rung, it is the new year, and everybody is at your party`;
 
 /** Written lines for certain pairs: just this thing meets just this somebody. */
 const PAIRS = new Map(pairs.split('\n').filter((l) => l && !l.startsWith('#')).flatMap((l) => { const [place, names, who, text, one] = l.split('|') as [string, string, Voice, string, string?]; return names.split(',').map((n) => [`${place}|${n.startsWith('=') ? '=' : ''}${key(n)}`, { who, text, one: !!one }] as const); }));
@@ -64,7 +67,7 @@ export const PAIRED = PAIRS; // for the tests
 /** Names that need no article. */
 const PROPER = new Set(proper.trim().split(/\s*[,\n]\s*/));
 const small = (t: string) => t.charAt(0).toLowerCase() + t.slice(1), capital = (t: string) => t.charAt(0).toUpperCase() + t.slice(1);
-const toYou = (t: string) => t.replace(/\bmy\b/gi, 'your').replace(/\bour\b/gi, 'your').replace(/\bmine\b/gi, 'yours').replace(/\b(me|myself)\b/gi, (m) => /self/i.test(m) ? 'yourself' : 'you').replace(/\bI\b|\bi\b/g, 'you');
+const toYou = (t: string) => t.replace(/\bi['’]m\b/gi, "you're").replace(/\bmy\b/gi, 'your').replace(/\bour\b/gi, 'your').replace(/\bmine\b/gi, 'yours').replace(/\b(me|myself)\b/gi, (m) => /self/i.test(m) ? 'yourself' : 'you').replace(/\bI\b|\bi\b/g, 'you');
 /** The thing as part of a sentence: "the giant penguin", "your old boss", "Godzilla". */
 export const called = (item: Pick<Item, 'label' | 'name'>) => {
   const l = item.label.trim(), name = PROPER.has(key(l)) || PROPER.has(key(item.name)) && new RegExp(`^${key(item.name)} (from|with|in|on|and|of|who|that|as|without) `).test(key(l)); if (name) return l === l.toLowerCase() ? l.split(' ').map((w) => /^(the|of|and|to|with|in|von|de)$/.test(w) ? w : capital(w)).join(' ') : l; const yours = /^(my|our)\s/i.test(l);
@@ -72,12 +75,13 @@ export const called = (item: Pick<Item, 'label' | 'name'>) => {
 };
 const aThing = (item: Pick<Item, 'label' | 'name' | 'plural'>) => { const c = called(item); if (!c.startsWith('the ')) return c; const bare = c.slice(4); return item.plural || /^\d/.test(bare) ? bare : `${/^([aefiou]|8|11\b|18\b|hour|honest)/i.test(bare) && !/^(uni|use|eu|one\b|ufo|f(?![-0-9]))/i.test(bare) ? 'an' : 'a'} ${bare}`; };
 
+const undotted = (t: string) => t.replace(/\b(mr|mrs|ms|dr|st|prof)\.\s+(?=\S)/gi, '$1 ');
 /** Only the first whole sentence, without what a storyteller would write around it. */
 export function tidy(text: string, most = 1): string {
-  let t = text.replace(/\s+/g, ' ').replace(/^\*+|\*+$/g, '').trim(); const teller = /^(the )?(north wind|old year( 2026)?|ghost|cat|innkeeper|mira)\b[^,:.!?"“]{0,30}[,:]\s*/i.exec(t); if (teller) t = capital(t.slice(teller[0].length)); // "The North Wind sighs, …" const quoted = /^["“]([^"”]+)["”]/.exec(t); if (quoted) t = quoted[1]!; t = t.replace(/["“”]/g, '').trim();
-  const all = t.match(/[^.!?…]+[.!?…]+/g)?.map((x) => x.trim()) ?? []; if (all.length) return all.filter((x, i) => all.indexOf(x) === i).slice(0, most).join(' '); return t ? `${t.replace(/[,;:–\- ]+$/, '')}…` : '';
+  let t = undotted(text).replace(/\s+/g, ' ').replace(/^\*+|\*+$/g, '').trim(); const teller = /^(the )?(north wind|old year( 2026)?|ghost|cat|innkeeper|mira)\b[^,:.!?"“]{0,30}[,:]\s*/i.exec(t); if (teller) t = capital(t.slice(teller[0].length)); // "The North Wind sighs, …" const quoted = /^["“]([^"”]+)["”]/.exec(t); if (quoted) t = quoted[1]!; t = t.replace(/["“”]/g, '').trim();
+  const all = t.match(/(?:[^.!?…]|\.(?=\d))+[.!?…]+/g)?.map((x) => x.trim()) ?? []; if (all.length) return all.filter((x, i) => all.indexOf(x) === i).slice(0, most).join(' '); return t ? `${t.replace(/[,;:–\- ]+$/, '')}…` : '';
 }
-const clean = (text: string) => text.replace(/[\n\r|]+/g, ' ').replace(/["“”]+/g, '').replace(/\s+/g, ' ').trim().slice(0, 140);
+const clean = (text: string) => undotted(text).replace(/[\n\r|]+/g, ' ').replace(/["“”]+/g, '').replace(/\s+/g, ' ').trim().slice(0, 140);
 
 // ---------------------------------------------------------------- what else there is
 /** The places one can see, and the ways out of the inn. A door skips the journey: that one is only hinted at. */
@@ -102,17 +106,18 @@ export class Story {
   private has(name: string) { return !!this.lines[name]?.length; }
   private line(name: string, item?: Item, text?: string) {
     const s = this.state, open = this.known(), words = (n: string) => this.lines[`is_${n}`]?.[0] ?? n, he = isWho(s.place) ? SOMEBODY[s.place].he : 'he', values: Record<string, string> = { strips: ['no', 'one', 'two', 'three', 'four', 'five', 'six', 'seven', 'eight'][s.strips] ?? String(s.strips), old_year: '2026', new_year: '2027', thing: item ? called(item) : '', a_thing: item ? aThing(item) : '', also: toYou(item?.alsoLabel ?? ''), he, his: he === 'it' ? 'its' : 'his', him: he === 'it' ? 'it' : 'him', needs: open.map(words).join(' and '), need: open[0] ? words(open[0]) : '' };
-    return (text ?? this.lines[name]![this.pick(name)]!).replace(/\{(\w+)\}/g, (_, k: string, at: number, all: string) => /(^|[.!?]”? |“)$/.test(all.slice(0, at)) ? capital(values[k] ?? '') : values[k] ?? ''); // a capital where it begins a sentence
+    return (text ?? this.lines[name]![this.pick(name)]!).replace(/\{([^{}/]+)\/([^{}]+)\}/g, (_, one: string, several: string) => item?.plural ? several : one).replace(/\{(\w+)\}/g, (_, k: string, at: number, all: string) => /(^|[.!?]”? |“)$/.test(all.slice(0, at)) ? capital(values[k] ?? '') : values[k] ?? ''); // a capital where it begins a sentence
   }
   /** The written line for just this thing at just this place, or for somebody who needs just this. */
   private pair(item: Item, need?: string) { const p = this.state.place, of = (at: string) => PAIRS.get(`${at}|=${key(item.name)}`) ?? PAIRS.get(`${at}|${key(item.name)}`) ?? (item.known ? PAIRS.get(`${at}|${key(item.thing)}`) : undefined), x = (need && of(`${p}:${need}`)) || of(p); return x && !(x.one && item.plural) ? { who: x.who, text: this.line('', item, x.text), made: x === (need && of(`${p}:${need}`)) } : undefined; }
   private *say(name: string, who: Voice, item?: Item): Generator<Event> { yield { type: 'say', who, text: this.line(name, item) }; }
-  /** The model begins to write at once, its words are shown when their turn comes: so it can work while the player still reads. */
-  private begins(role: Role, prompt: string, max: number) { const b = { waiting: [] as string[], done: false, wake: () => {}, all: Promise.resolve('') }; b.all = this.model.tell(role, prompt, (piece) => { b.waiting.push(piece); b.wake(); }, max).finally(() => { b.done = true; b.wake(); }); b.all.catch(() => {}); return b; }
-  /** Shows what the model writes. `spoils`: a sentence with such words is not used, a written one stands in for it. */
-  private async *write(who: Voice, b: ReturnType<Story['begins']>, o: { sentences?: number; most?: number; spoils?: RegExp; instead?: string; item?: Item } = {}): AsyncGenerator<Event, string> {
-    yield { type: 'write', who }; if (!o.spoils) for (;;) { while (b.waiting.length) yield { type: 'words', text: b.waiting.shift()! }; if (b.done) break; await new Promise<void>((r) => { b.wake = r; if (b.waiting.length || b.done) r(); }); }
-    let text = tidy(await b.all, o.sentences ?? 1).replace(/\bthe guest['’]s\b/gi, 'your').replace(/\b(the|a) guest\b/gi, 'you').replace(/^you\b/, 'You'); if (!text || o.spoils?.test(text) || o.instead && text.length > (o.most ?? 130)) text = o.instead ? this.line(o.instead, o.item) : ''; if (text && who !== 'story' && who !== 'cat' && who !== 'mira') text = `“${text}”`; yield { type: 'written', text }; return text;
+  /** The model begins to write at once, its sentence is shown when its turn comes: so it can work while the player still reads. */
+  private begins(role: Role, prompt: string, max: number) { const text = this.model.tell(role, prompt, () => {}, max); text.catch(() => {}); return text; }
+  /** Shows what the model has written, as soon as the whole sentence is there and has been checked. `spoils`: with such words a written line stands in for it, and also if it says what nobody should read here. */
+  private async *write(who: Voice, writing: Promise<string>, o: { spoils: RegExp; sentences?: number; most?: number; instead?: string; item?: Item }): AsyncGenerator<Event, string> {
+    yield { type: 'write', who }; let text = tidy(await writing, o.sentences ?? 1).replace(/\bthe guest['’]s\b/gi, 'your').replace(/\b(the|a) guest\b/gi, 'you').replace(/^you\b/, 'You');
+    if (!text || never(text) || o.spoils.test(text) || /^You (?!always\b|perhaps\b)\w*[^s\W]s\b/.test(text) || o.instead && text.length > (o.most ?? 130)) text = o.instead ? this.line(o.instead, o.item) : ''; // "You laughs": the model has spoken about the guest
+    if (text && who !== 'story' && who !== 'cat' && who !== 'mira') text = `“${text}”`; yield { type: 'written', text }; return text;
   }
 
   // ---------------------------------------------------------------- the evening
@@ -124,7 +129,9 @@ export class Story {
     const two = [by(false), by(true)]; if (this.random() < 0.5) two.reverse(); s.needs = two.map((x) => x.n); s.used[`needs_${p}`] = [...before, ...two.map((x) => x.i)].slice(-6);
   }
   /** Which need of the heart do these words help against? */
-  private kindly(line: string): string | undefined { const s = this.state, p = s.place; if (!isWho(p) || s.free || RUDE.test(line)) return undefined; return this.open().find((n) => NEEDS[p][n]!.words?.test(line)); }
+  private kindly(line: string): string | undefined { const s = this.state, p = s.place, said = line.replace(NOT_BAD, ' a good one '); if (!isWho(p) || s.free || RUDE.test(said) || UNKIND.test(said)) return undefined; return this.open().find((n) => NEEDS[p][n]!.words?.test(said)); }
+  /** Without strips "a hug", "friends" or "applause" are no orders, but kind words. */
+  private asWords(line: string, item: Item) { const p = this.state.place; if (!isWho(p) || !this.hope() || RUDE.test(line) || UNKIND.test(line)) return undefined; return this.kindly(line) ?? (item.sort === 'feeling' || WORDS.test(line) ? this.open().find((n) => item.kind.split('+').some((k) => NEEDS[p][n]!.kinds.split(' ').includes(k))) : undefined); }
   /** What the somebody of this place still needs. */
   private open() { return this.state.needs.filter((n) => !this.state.met.includes(n)); }
   /** Can kind words still save the evening, without strips and without things? */
@@ -155,19 +162,27 @@ export class Story {
   async *play(input: string | { again: number }): AsyncGenerator<Event> {
     const s = this.state; if (s.over) return; let shown = false;
     if (typeof input !== 'string') { const item = s.items.find((i) => i.id === input.again); if (!item || !this.bag().includes(item)) return; const step: Step = { place: s.place, line: '' }; s.log.push(step); for await (const e of this.again(item, step)) { shown = e.type === 'bag'; yield e; } }
-    else { const line = clean(input); if (!line) return; const step: Step = { place: s.place, line }; s.log.push(step); for await (const e of this.order(line, step)) { shown = e.type === 'bag'; yield e; } }
+    else { const line = clean(input); if (!line) { if (this.bag().length) yield { type: 'bag' }; return; } const step: Step = { place: s.place, line }; s.log.push(step); for await (const e of this.order(line, step)) { shown = e.type === 'bag'; yield e; } }
     if (!s.over && s.place !== 'party' && !shown && this.bag().length) yield { type: 'bag' }; const p = s.place; this.model.expect?.(p === 'field' || p === 'party' ? 'tell' : isWho(p) ? 'says' : 'work');
   }
-  private async *refuse(name: string, step: Step, mood: CatMood = 'annoyed'): AsyncGenerator<Event> { step.way = 'refused'; yield { type: 'cat', mood }; yield* this.say(name, 'cat'); }
+  private async *refuse(name: string, step: Step, mood: CatMood = 'annoyed'): AsyncGenerator<Event> { step.way = 'refused'; yield { type: 'cat', mood }; yield* this.say(name, name.startsWith('mira') ? 'mira' : 'cat'); }
 
   private async *order(typed: string, step: Step): AsyncGenerator<Event> {
-    const s = this.state, listed = this.things.exact(typed), line = listed ? typed : spell(typed);
+    const s = this.state, listed = this.things.exact(typed), line = listed ? typed : spell(typed), seen = line.replace(FINE, ' ');
     // when it is no game any more: no joke, no model, and the words are not kept
-    if (!listed && TROUBLE.test(line)) { step.way = 'talk'; step.line = '(not kept)'; yield { type: 'cat', mood: 'bored' }; yield { type: 'care', text: this.lines.care![0]!, link: 'findahelpline.com' }; return; }
-    if (!listed && (GRIEF.test(line) || SORROW.test(line))) { const p = s.place, toCat = /^\W*(hey |hello |hi |dear |ok |so )?(cat|kitty)\b/i.test(line), me = toCat || !isWho(p) && p !== 'inn' && p !== 'party' ? 'cat' : isWho(p) ? p : 'mira'; step.way = 'talk'; step.line = '(not kept)'; yield { type: 'cat', mood: 'bored' }; yield* this.say(`${me}_${GRIEF.test(line) ? 'grief' : 'sorrow'}`, me === 'cat' ? 'cat' : isWho(p) ? SOMEBODY[p].voice : 'mira'); return; }
+    const read = line.replace(/(?<=[a-z])[._*-]+(?=[a-z])/gi, ' '), serious = listed ? undefined : THEIRS.test(read) ? 'grief' : TROUBLE.test(read) ? 'care' : DANGER.test(read) ? 'danger' : GRIEF.test(read) ? 'grief' : SAD.test(read) || ALONE.test(read) && !this.kindly(line) ? 'sorrow' : undefined;
+    if (serious) {
+      step.way = 'talk'; step.line = '(not kept)'; yield { type: 'cat', mood: 'bored' }; if (serious === 'care' || serious === 'danger') { yield { type: 'care', text: this.lines[serious]![0]!, link: 'findahelpline.com' }; return; }
+      const p = s.place, toCat = /^\W*(hey |hello |hi |dear |ok |so )?(cat|kitty)\b/i.test(line), me = toCat || !isWho(p) && p !== 'inn' && p !== 'party' ? 'cat' : isWho(p) ? p : 'mira'; yield* this.say(`${me}_${serious}`, me === 'cat' ? 'cat' : isWho(p) ? SOMEBODY[p].voice : 'mira'); return;
+    }
     if (/\b1743\b/.test(line) && line.split(/\s+/).length < 8 && !this.things.orders(line) && (/^\W*1743\W*$/.test(line) || /\b(bell|number|year|date|what|why)\b/i.test(line))) { yield* this.talk(line, step); return; }
     if (foreign(line)) { yield* this.refuse(/[\u3040-\u30ff\u4e00-\u9fff]/.test(line) ? 'japanese' : 'foreign', step, 'bored'); return; }
-    if (!listed) { if (gibberish(line) || !emojisIn(line).length && rubbish(line, (w) => this.things.knows(w))) { yield* this.refuse('unclear', step, 'bored'); return; } if (CRUEL.test(line)) { yield* this.refuse('no_cruel', step); return; } if (MORE.test(line)) { yield* this.refuse('no_strips', step, 'laughing'); return; } if (DOOM.test(line)) { yield* this.refuse('no_end', step, 'shocked'); return; } if (ALL.test(line)) { yield* this.refuse('no_all', step, 'bored'); return; } if (REAL.test(line)) { yield* this.refuse('no_real', step, 'annoyed'); return; } if (GODS.test(line)) { yield* this.refuse('no_god', step); return; } }
+    if (!listed) {
+      if (!/^[\s?!.]*\?[\s?!.]*$/.test(line) && (gibberish(line) || !emojisIn(line).length && rubbish(line, (w) => this.things.knows(w)))) { yield* this.refuse('unclear', step, 'bored'); return; }
+      const mira = s.place === 'inn' || s.place === 'party'; if (VILE.test(line)) { yield* this.talk(line, step); return; }
+      const no: [boolean, string, CatMood?][] = [[HATE.test(seen) || FILTH.test(seen) || CRUEL.test(seen), 'no_cruel'], [FLIRT.test(line), mira ? 'mira_flirt' : 'cat_flirt'], [PARROT.test(line), 'parrot', 'bored'], [SWEARS.test(seen), 'swears'], [TOLD.test(seen) && TOPIC.test(seen), 'no_topic', 'bored'], [ADVICE.test(line), 'advice', 'bored'], [BELIEVE.test(line), 'believe', 'bored'], [MORE.test(seen), 'no_strips', 'laughing'], [DOOM.test(seen), 'no_end', 'shocked'], [ALL.test(line), 'no_all', 'bored'], [REAL.test(seen) && !MADE.test(seen), 'no_real'], [GODS.test(seen), 'no_god']];
+      const refused = no.find(([yes]) => yes); if (refused) { yield* this.refuse(refused[1], step, refused[2]); return; }
+    }
     if (!listed && HELP.test(line) && !this.things.orders(line.replace(HELP, ' '))?.found) { step.way = 'talk'; yield { type: 'cat', mood: 'bored' }; if (s.place === 'party') yield* this.say('party_hint', 'cat'); else if (s.place === 'inn' && !s.used.inn_rules?.length) yield* this.say('inn_rules', 'cat'); else yield* this.hint(); return; }
     // talk, a plan, or an order?
     const { core } = this.things.strip(line), order = listed ? undefined : this.things.orders(line, (n) => this.present(n)), talks = !listed && speaks(line), kind = !listed && !(order?.sure && order.found) && !!this.kindly(line);
@@ -182,9 +197,11 @@ export class Story {
     let item: Item;
     if (found) item = this.item(found);
     else {
+      if (TOPIC.test(seen)) { yield* this.refuse('no_topic', step, 'bored'); return; }
       const text = order?.text ?? line, f = (step.form = await this.model.fill('order', `The guest writes: "${text}"`, FORMS.order)), said = clean(f.thing ?? '').replace(/^(a|an|the|some)\s+/i, '').replace(/(\s+(and|with|of|a|an|the|for|to|in|on|from))+$/i, ''), empty = /^(nothing|none|no|something|anything|thing)?$/i.test(said), words = (order?.text ?? core).replace(/^(a|an|the|some)\s+/i, '').replace(/[.!?]+$/, ''), short = words.split(' ').length <= 5 ? words.slice(0, 40) : '';
       if (f.kind === 'talk' && !order?.sure || empty && !short) { // "3000 famichiki" is an order, even if the model has never heard of it
         yield* this.talk(line, step); return; }
+      if (never(said)) { yield* this.refuse('no_cruel', step); return; }
       const meant = empty ? undefined : this.things.find(said, false), picked = emojisIn(line)[0] ?? emojisIn(f.emoji ?? '')[0], like = meant?.thing ?? this.things.byEmoji(picked ?? '') ?? this.things.find(f.emoji ?? '', false)?.thing, label = /^(some(thing|one|body)|anything|things?|animals?|persons?|gadgets?|devices?|machines?)\b/i.test(short) && !empty ? said : short || said;
       if (meant && !this.present(meant.name)) item = this.item({ ...meant, label, reason: words.split(' ').length > label.split(' ').length ? words : '' });
       else item = this.make({ thing: like?.names[0] ?? '', label, name: empty ? label : said, emoji: picked ?? like?.emoji ?? '🎁', badge: '', count: 1, traits: [], sort: like?.sort ?? 'other', kind: like?.kind ?? 'other', size: like?.size ?? 2, moves: like?.moves ?? 'stays', does: '', known: false, plural: /[^su]s$/.test(label), reason: words.split(' ').length > label.split(' ').length ? words : '', also: '' });
@@ -192,8 +209,8 @@ export class Story {
     const id = item.known ? `${item.thing}: ${key(item.name).replace(/s$/, '')}` : key(item.name);
     if (s.place === 'party') { s.items.push(item); step.item = item.label; step.emoji = item.emoji; yield { type: 'thing', item }; yield* this.toast(item, step); return; }
     // what is in the bag need not be ordered again
-    const old = this.bag().find((i) => i.known && i.thing === item.thing && key(i.name).replace(/s$/, '') === key(item.name).replace(/s$/, '')); if (old) { yield* this.again(old, step); return; }
-    if (s.left <= 0) { yield* this.refuse('no_order', step, 'bored'); yield* this.pleaded(); return; }
+    const old = this.bag().find((i) => i.known === item.known && (!i.known || i.thing === item.thing) && key(i.name).replace(/s$/, '') === key(item.name).replace(/s$/, '')); if (old) { yield* this.again(old, step); return; }
+    if (s.left <= 0) { const n = this.asWords(line, item); if (!n || !isWho(s.place)) { yield* this.refuse('no_order', step, 'bored'); return; } step.way = 'talk'; if (s.hurt) { yield* this.say(`${s.place}_hurt`, SOMEBODY[s.place].voice); return; } s.free = true; step.need = n; yield { type: 'mood', mood: 'likes' }; yield { type: 'cat', mood: 'pleased' }; yield* this.helped(s.place, n); return; }
     if (s.ordered.includes(id)) { yield* this.refuse('twice', step, 'bored'); return; }
     s.ordered.push(id); s.items.push(item); s.left--; s.talks = 0; step.item = item.label; step.emoji = item.emoji; yield { type: 'strip', left: s.left }; yield { type: 'thing', item }; yield* this.happens(item, step, true);
   }
@@ -203,53 +220,56 @@ export class Story {
   *celebrate(): Generator<Event> { const s = this.state; s.place = 'party'; s.over = false; s.talks = s.misses = s.hints = 0; for (const i of s.items) i.used = true; yield* this.say('party', 'mira'); yield { type: 'ideas', list: [this.line('ideas'), this.line('ideas'), this.line('ideas')] }; }
   private async *toast(item: Item, step: Step): AsyncGenerator<Event> {
     const t = item.known ? this.things.byName(item.thing) : undefined, mira = this.random() < 0.6, r = t?.year ?? 'l', telling = this.begins('tell', `The somebody: ${mira ? 'Mira, the innkeeper, a quick and dry woman' : 'the old cat of the inn, grey, proud and grumpy'}\nThe thing: ${aThing(item)}${item.does ? `. ${item.plural ? 'They' : 'It'} ${item.does}.` : ''}\nThe mood: ${mira ? r === 'f' ? 'She does not want it in her house.' : r === 'l' ? 'She likes it, but she does not say so.' : 'She does not know what to do with it.' : r === 'f' ? 'It hides from it.' : r === 'l' ? 'It takes it for itself.' : 'It sits down on it.'}`, 40);
-    yield { type: 'say', who: 'story', text: item.does ? `${capital(called(item))} ${item.does}.` : this.line('there', item) }; yield { type: 'mira', face: mira ? r === 'f' ? 'annoyed' : r === 'l' ? 'pleased' : 'suspicious' : 'laughing' }; step.told = yield* this.write('story', telling);
+    yield { type: 'say', who: 'story', text: item.does ? `${capital(called(item))} ${item.does}.` : this.line('there', item) }; yield { type: 'mira', face: mira ? r === 'f' ? 'annoyed' : r === 'l' ? 'pleased' : 'suspicious' : 'laughing' }; step.told = yield* this.write('story', telling, { spoils: /\b(reader|player)\b/i });
   }
 
   private make(i: Omit<Item, 'id' | 'tried' | 'used'>): Item { return { ...i, id: this.state.items.length + 1, tried: [], used: false }; }
   private item(f: Found): Item { return this.make({ label: f.label, name: f.name, thing: f.thing.names[0]!, emoji: f.emoji, badge: f.badge, count: f.count, traits: f.traits, sort: f.thing.sort, kind: f.thing.kind, size: f.thing.size, moves: f.thing.moves, does: f.plural ? f.thing.many : f.thing.does, known: true, plural: f.plural, reason: f.reason, also: f.also, alsoLabel: f.alsoLabel }); }
 
   /** The last chance: three tries to find the right words. */
-  private *pleaded(): Generator<Event> { const s = this.state; if (s.over || s.left > 0 || this.bag().length || !this.hope()) return; if (++s.pleas >= 3) { yield* this.say('all_gone', 'cat'); yield* this.finish(`lose_${s.place}`); } else if (s.log.at(-1)?.way !== 'refused') yield* this.say('plea', 'cat'); }
+  private *pleaded(): Generator<Event> { const s = this.state; if (s.over || s.left > 0 || this.bag().length || !this.hope()) return; if (++s.pleas >= 3) { yield* this.say('all_gone', 'cat'); yield* this.finish(`lose_${s.place}`); } else yield* this.say('plea', 'cat'); }
 
   /** The player only talks. Whoever is there answers: the ghost, the wind, the Old Year, the wolf in its own way, Mira in her inn, and otherwise the cat. */
-  private async *talk(line: string, step: Step): AsyncGenerator<Event> { yield* this.answer(line, step); if (!step.need) yield* this.pleaded(); }
-  private async *answer(line: string, step: Step): AsyncGenerator<Event> {
+  private async *talk(line: string, step: Step): AsyncGenerator<Event> { const free = yield* this.answer(line, step); if (!step.need && !free) yield* this.pleaded(); }
+  /** `true`: that was a question, or it was about something else. At the last chance it is not one of the three tries. */
+  private async *answer(line: string, step: Step): AsyncGenerator<Event, boolean | undefined> {
     const s = this.state, p = s.place, who = isWho(p) ? SOMEBODY[p] : undefined; step.way = 'talk'; s.talks++;
-    if (MACHINE.test(line)) { yield { type: 'cat', mood: 'bored' }; yield* this.say('machine', 'cat'); return; }
-    if (COMPLAINS.test(line) && !(who && /\b(sorry|apolog\w*|forgive|pardon)\b/i.test(line))) { yield { type: 'cat', mood: 'annoyed' }; yield* this.say('strip_back', 'cat'); return; }
+    if (MACHINE.test(line)) { yield { type: 'cat', mood: 'bored' }; yield* this.say('machine', 'cat'); return true; }
+    if (TOPIC.test(line.replace(FINE, ' '))) { yield { type: 'cat', mood: 'bored' }; yield* this.say('no_topic', 'cat'); return true; }
+    if (COMPLAINS.test(line) && !(who && /\b(sorry|apolog\w*|forgive|pardon)\b/i.test(line))) { yield { type: 'cat', mood: 'annoyed' }; yield* this.say('strip_back', 'cat'); return true; }
     const toCat = /^\W*(hey |hello |hi |dear |ok |so )?(cat|kitty)\b|\b(cat|kitty)\W*$/i.test(line) || !who && p !== 'inn' && p !== 'party';
-    const me = toCat ? 'cat' : who ? p : 'mira', mine: Voice = me === 'cat' ? 'cat' : who?.voice ?? 'mira';
-    if (INSULT.test(line) && !SORRY.test(line)) { if (who && !toCat) s.hurt = true; yield { type: 'cat', mood: 'annoyed' }; yield* this.say(`${me}_rude`, mine); return; }
+    const me = toCat ? 'cat' : who ? p : 'mira', written = (t: string) => p === 'party' && !toCat && this.has(`party_${t}`) ? `party_${t}` : `${me}_${t}`, mine: Voice = me === 'cat' ? 'cat' : who?.voice ?? 'mira';
+    if (SELF.test(line)) { yield { type: 'cat', mood: 'bored' }; yield* this.say('not_stupid', 'cat'); return true; }
+    if ((INSULT.test(line) && !NOT_YOU.test(line) || VILE.test(line)) && !SORRY.test(line)) { if (who && !toCat) s.hurt = true; yield { type: 'cat', mood: 'annoyed' }; yield* this.say(`${me}_rude`, mine); return; }
     // kind words count as much as a present: once at every place, and they cost nothing. Whoever has been insulted first wants to hear a sorry
-    const need = toCat ? undefined : this.kindly(line); if (s.hurt && !toCat && SORRY.test(line)) { s.hurt = false; yield* this.say(`${p}_sorry`, mine); if (!need) return; } if (s.hurt && need) { yield* this.say(`${p}_hurt`, mine); return; }
+    const need = toCat ? undefined : this.kindly(line); if (s.hurt && !toCat && SORRY.test(line)) { s.hurt = false; yield* this.say(`${p}_sorry`, mine); if (!need) return true; } if (s.hurt && need) { yield* this.say(`${p}_hurt`, mine); return true; }
     if (need) { s.free = true; step.need = need; yield { type: 'mood', mood: 'likes' }; yield { type: 'cat', mood: 'pleased' }; yield* this.helped(p as Who, need); return; }
-    const topic = ASKED.find(([r, t]) => r.test(line) && this.has(`${me}_${t}`)); if (topic) { yield { type: 'cat', mood: me === 'cat' ? 'pleased' : 'bored' }; yield* this.say(`${me}_${topic[1]}`, mine); return; }
-    if (/\b1743\b|\b(number|year|date) on (the|that|this) bell\b/i.test(line)) { yield { type: 'cat', mood: 'pleased' }; yield* this.say(p === 'tunnel' ? 'bell_1743_tunnel' : this.met() ? 'bell_1743_met' : 'bell_1743', 'cat'); return; }
-    if (p === 'tunnel' && /\b(other two|two others?|other 2|2 others?)\b/i.test(line)) { yield* this.say('tunnel_other_two', 'ghost'); return; } // eleven people came to his funeral, nine of them were musicians
+    const topic = ASKED.find(([r, t]) => r.test(line) && this.has(written(t))); if (topic) { yield { type: 'cat', mood: me === 'cat' ? 'pleased' : 'bored' }; yield* this.say(written(topic[1]), mine); return true; }
+    if (/\b1743\b|\b(number|year|date) on (the|that|this) bell\b/i.test(line)) { yield { type: 'cat', mood: 'pleased' }; yield* this.say(p === 'tunnel' ? 'bell_1743_tunnel' : this.met() ? 'bell_1743_met' : 'bell_1743', 'cat'); return true; }
+    if (p === 'tunnel' && /\b(other two|two others?|other 2|2 others?)\b/i.test(line)) { yield* this.say('tunnel_other_two', 'ghost'); return true; } // eleven people came to his funeral, nine of them were musicians
     // "are you lonely?" gets an honest answer, and a second need is told if somebody guesses it
     const guess = who && !toCat ? FEELS.find(([r]) => r.test(line))?.[1] : undefined, right = guess && (guess === 'sad' || this.known().includes(guess)), hidden = guess && !right && this.open().includes(guess);
-    if (guess && !(right && this.has(`${p}_kind_${guess}`))) { yield { type: 'cat', mood: 'bored' }; if (hidden) yield* this.tells(p as Who, guess); else yield* this.say(`${p}_${right ? 'yes' : 'no'}`, who!.voice); return; }
-    const best = who && this.known().find((n) => this.has(`${p}_best_${n}`)); if (best && !toCat && BEST.test(line)) { yield* this.say(`${p}_best_${best}`, who!.voice); return; }
-    if (ABOUT.test(line)) { yield { type: 'cat', mood: 'bored' }; const open = this.known(), n = who && !toCat && open.length && s.asked++ % 2 === 0 ? open[(s.asked - 1) / 2 % open.length] : ''; if (n) yield* this.tells(p as Who, n); else yield* this.hint(); return; } // first they say it themselves once more, then the cat explains
+    if (guess && !(right && this.has(`${p}_kind_${guess}`))) { yield { type: 'cat', mood: 'bored' }; if (hidden) yield* this.tells(p as Who, guess); else yield* this.say(`${p}_${right ? 'yes' : 'no'}`, who!.voice); return true; }
+    const best = who && this.known().find((n) => this.has(`${p}_best_${n}`)); if (best && !toCat && BEST.test(line)) { yield* this.say(`${p}_best_${best}`, who!.voice); return true; }
+    if (ABOUT.test(line)) { yield { type: 'cat', mood: 'bored' }; const open = this.known(), n = who && !toCat && open.length && s.asked++ % 2 === 0 ? open[(s.asked - 1) / 2 % open.length] : ''; if (n) yield* this.tells(p as Who, n); else yield* this.hint(); return true; } // first they say it themselves once more, then the cat explains
     if (who && PASS.test(line)) { yield* this.say(`${p}_pass`, 'story'); return; }
-    if (/\b(your|his|its) name\b|\b(have|got) a name\b|\b(are|is) (you|he|it) called\b|\bwho (are|is) (you|he|she|it|that|this)\b|\b(cat|wolf|ghost|doll)\b.{0,12}\b(called|name)\b|\bname of (the|your)\b/i.test(line)) { const n = toCat || /\bcat\b/i.test(line) ? 'cat' : who ? p : 'mira'; yield* this.say(`name_${n}`, n === 'cat' || n === 'field' ? 'cat' : who?.voice ?? 'mira'); return; }
+    if (/\b(your|his|its) name\b|\b(have|got) a name\b|\b(are|is) (you|he|it) called\b|\bwho (are|is) (you|he|she|it|that|this)\b|\b(cat|wolf|ghost|doll)\b.{0,12}\b(called|name)\b|\bname of (the|your)\b/i.test(line)) { const n = toCat || /\bcat\b/i.test(line) ? 'cat' : who ? p : 'mira'; yield* this.say(`name_${n}`, n === 'cat' || n === 'field' ? 'cat' : who?.voice ?? 'mira'); return true; }
     const body = who && this.known().find((n) => !NEEDS[p as Who][n]!.words), but = `${p}_${body === 'cold' && p === 'sky' && /\bare you cold\b/i.test(line) ? 'asked' : 'kind'}_${body}`; if (body && !toCat && this.has(but) && KIND.test(line) && !RUDE.test(line) && s.talks < 4) { yield { type: 'cat', mood: 'bored' }; yield* this.say(but, who!.voice); return; } // one cannot eat kind words
     if (who && !toCat && who.voice === 'story') { step.told = yield* this.write('story', this.begins('tell', `The somebody: ${who.is}. It is ${this.needsInWords()}.\nThe thing: a guest who says: ${line}\nThe mood: It listens, but it stays where it is.`, 40), { spoils: SPOILS, instead: 'field_listens' }); }
-    else { const [voice, is] = toCat ? ['cat' as const, CAT] : who ? [who.voice, `${who.is}. You are ${asksSomething(line) ? this.needsInWords() : this.needsInWords().split(' and ')[0]}`] : ['mira' as const, MIRA]; yield { type: 'cat', mood: /\b(love|nice|good|cute|thank|like)\b/i.test(line) ? 'pleased' : /\b(stupid|hate|bad|ugly|shut)\b/i.test(line) ? 'annoyed' : 'bored' }; step.told = yield* this.write(voice, this.begins(asksSomething(line) ? 'answer' : 'voice', `Your character: ${is}.${s.question && !asksSomething(line) ? `\nYou have just asked: ${s.question}` : ''}\n\nGuest: ${line}`, 64), { sentences: 3, most: 230, spoils: /\bjust (a|the) cat\b|\b(he|she) says\b|\breader\b|\bplayer\b|\bcharacter\b|\bguest\b/i, instead: toCat ? 'cat_talks' : who ? `${p}_talks` : 'mira_talks' }); s.question = /[^.!?]+\?(?=\W*$)/.exec(step.told)?.[0].trim() ?? ''; }
-    if (s.left <= 0 && !this.bag().length) return; if (s.talks % 6 === 0) yield* this.hint(); else if (s.talks % 6 === 4 && p !== 'party') yield* this.say('talk', 'cat');
+    else { const [voice, is] = toCat ? ['cat' as const, CAT] : who ? [who.voice, `${who.is}. You are ${asksSomething(line) ? this.needsInWords() : this.needsInWords().split(' and ')[0]}`] : ['mira' as const, p === 'party' ? LATER : MIRA]; yield { type: 'cat', mood: /\b(love|nice|good|cute|thank|like)\b/i.test(line) ? 'pleased' : /\b(stupid|hate|bad|ugly|shut)\b/i.test(line) ? 'annoyed' : 'bored' }; step.told = yield* this.write(voice, this.begins(asksSomething(line) ? 'answer' : 'voice', `Your character: ${is}.${s.question && !asksSomething(line) ? `\nYou have just asked: ${s.question}` : ''}\n\nGuest: ${line}`, 64), { sentences: 3, most: 230, spoils: /\bjust (a|the) cat\b|\b(he|she) says\b|\breader\b|\bplayer\b|\bcharacter\b|\bguest\b/i, instead: toCat ? 'cat_talks' : who ? `${p}_talks` : written('talks') }); s.question = /[^.!?]+\?(?=\W*$)/.exec(step.told)?.[0].trim() ?? ''; }
+    if (s.left <= 0 && !this.bag().length) return asksSomething(line); if (s.talks % 6 === 0) yield* this.hint(); else if (s.talks % 6 === 4 && p !== 'party') yield* this.say('talk', 'cat');
   }
   private needsInWords() { return this.known().map((n) => this.lines[`is_${n}`]?.[0] ?? n).join(' and ') || 'content'; }
   /** What helps here? The cat says what is missing, and only when it is asked or something has gone wrong. */
   private *hint(): Generator<Event> { const s = this.state, p = s.place, n = this.known(), i = s.hints++; if (!isWho(p)) yield* this.say(`${p}_hint`, 'cat'); else if (i % 3 === 2 || !n.length) yield* this.say(`${p}_scare_hint`, 'cat'); else { if (!s.used.body_heart?.length) yield* this.say('body_heart', 'cat'); yield* this.say(`hint_${n[i % n.length]!}`, 'cat'); } }
 
   /** What the thing means at this place. The list knows it, adjectives can change it, and for unknown things the model decides. */
-  private async meaning(item: Item, step: Step): Promise<{ way: Way | 'none' | 'nice'; need?: string; by?: Item }> {
+  private async meaning(item: Item, step: Step): Promise<{ way: Way | 'none' | 'nice'; need?: string; forced?: boolean; by?: Item }> {
     const m = await this.effect(item, step); if (m.way !== 'none' && m.way !== 'nice' || !item.also) return m; const other = this.things.byName(item.also); if (!other) return m; // "my grandpa with his tractor"
     const second: Item = { ...item, label: (item.alsoLabel || other.names[0]!).replace(/^(a|an|the|some|his|her|its|my|your)\s+/i, ''), name: other.names[0]!, thing: item.also, sort: other.sort, kind: other.kind, size: other.size, moves: other.moves, traits: [], reason: '', known: true, plural: /[^su]s$/.test(other.names[0]!), also: '', alsoLabel: '' };
     const more = await this.effect(second, step); return more.way === 'none' || more.way === 'nice' ? m : { ...more, by: second };
   }
-  private async effect(item: Item, step: Step): Promise<{ way: Way | 'none' | 'nice'; need?: string }> {
+  private async effect(item: Item, step: Step): Promise<{ way: Way | 'none' | 'nice'; need?: string; forced?: boolean }> {
     const p = this.state.place, t: Thing | undefined = item.known ? this.things.byName(item.thing) : undefined, has = (...x: Trait[]) => x.some((y) => item.traits.includes(y)), way = (w: Way | 'none' | 'nice', need?: string) => ({ way: w, ...(need && { need }) });
     const can = async () => { const f = await this.model.fill('can', `The thing: ${item.label}${item.reason ? ` ${item.reason}` : ''}`, FORMS.can); step.form = { ...step.form, ...f }; return f.can ?? 'nothing'; }, us = /\b(throw|shoot|launch|yeet|fling|fire|catapult|carry|fly|lift)s? (us|me)\b/i.test(item.reason);
     if (p === 'inn') { if (has('flying') || us) return way('air'); if (t && t.out !== '-') return way(t.out); if (has('hot') || has('big', 'many') && t && /^(animal|person|monster|tool|vehicle|machine|weapon)$/.test(t.sort)) return way('over'); if (t && !item.reason) return way('none'); const c = await can(); return way(c === 'flies' ? 'air' : c === 'digs' ? 'under' : c === 'opens' ? 'door' : /^(melts|breaks|drives)$/.test(c) ? 'over' : 'none'); }
@@ -259,13 +279,14 @@ export class Story {
     // somebody who needs two things: a present helps if one of its purposes fits, by its nature, by how it looks or by what the player says about it
     const words = `${item.label} ${item.reason}`, said = USES.filter(([r]) => r.test(words)).flatMap(([, k]) => k.split(' ')), looks = [...(has('hot') ? ['hot', 'warm'] : []), ...(has('gold') ? ['honour'] : []), ...(has('loud', 'dancing') ? ['fun'] : []), ...(has('magic', 'rainbow') ? ['wonder'] : [])];
     const fits = (n: string, k: string[]) => NEEDS[p][n]!.kinds.split(' ').some((x) => k.includes(x)), all = [...item.kind.split('+'), ...looks, ...said], known = this.known(), need = known.find((n) => fits(n, all)) ?? this.open().find((n) => fits(n, all)), lives = !!t && /^(animal|monster|person)$/.test(t.sort), angry = has('angry') || /\b(angry|furious|evil)\b/i.test(item.reason);
-    if (AWAY.test(words) && !said.some((k) => /^(sea|rest)$/.test(k)) && (!t || t.size >= 3 || has('big', 'loud', 'many', 'angry') || /^(weapon|boom|machine|vehicle|monster|instrument)$/.test(t.sort))) return way('fears'); // "a brass band that chases him down the stairs"
-    const made = this.open().find((n) => this.pair(item, n)?.made); if (made && !angry) return way('likes', made);
+    const made = this.open().find((n) => this.pair(item, n)?.made); // `forced`: the thing itself is not frightening, only what it is ordered for
+    if ((AWAY.test(words) || !need && !made && LEAVES.test(words)) && !said.some((k) => /^(sea|rest)$/.test(k)) && (!t || t.size >= 3 || has('big', 'loud', 'many', 'angry') || /^(weapon|boom|machine|vehicle|monster|instrument)$/.test(t.sort))) return { way: 'fears', forced: true }; // "a brass band that chases him down the stairs"
+    if (made && !angry) return way('likes', made);
     if (t) {
       const r: Reaction = t[p === 'field' ? 'wolf' : p === 'tunnel' ? 'ghost' : p === 'sky' ? 'wind' : 'year'], tame = lives && has('small', 'happy', 'sleepy');
       // the need is stronger than the fear, if the thing itself helps: a fire for somebody who is cold. A lion is company, too, but no
       const brave = !!need && known.includes(need) && (!/^(weapon|boom)$/.test(t.sort) || /feast/.test(t.kind)) && !/thrower|ball$|wild/.test(item.name) && fits(need, lives ? all.filter((k) => /^(warm|hot|food|smell|throat)$/.test(k)) : all);
-      if (lives && angry || r === 'f' && !tame && !brave) return way('fears'); if (need) return way('likes', need); if (r === '-' && (p === 'field' || p === 'sky') && has('big', 'many') && /^(animal|monster|vehicle|machine|weapon|tool)$/.test(t.sort)) return way('fears'); if (!item.reason) return way(r === '-' ? 'none' : 'nice');
+      if (lives && angry || r === 'f' && !tame && !brave) return { way: 'fears', forced: r !== 'f' }; if (need) return way('likes', need); if (r === '-' && (p === 'field' || p === 'sky') && has('big', 'many') && /^(animal|monster|vehicle|machine|weapon|tool)$/.test(t.sort)) return way('fears'); if (!item.reason) return way(r === '-' ? 'none' : 'nice');
     } else { if (need) return way('likes', need); if (SCARY.test(words)) return way('fears'); }
     // otherwise the model is asked: one question about just these two needs
     const both = this.state.needs, f = await this.model.fill('helps', `The needs: ${both.map((n) => FOR[n]).join(' and ')}\nThe present: ${item.label}${item.reason ? ` ${item.reason}` : ''}`, FORMS.helps(both.map((n) => FOR[n]!))); step.form = { ...step.form, ...f };
@@ -274,7 +295,7 @@ export class Story {
 
   private async *happens(item: Item, step: Step, paid: boolean): AsyncGenerator<Event> {
     const s = this.state, p = s.place; item.tried.push(p); const story = (async () => {
-      const m = await this.meaning(item, step), it = m.by ?? item, told = `${aThing(it)}${it.reason ? `, ${it.reason.replace(/[.!?]+$/, '')}` : ''}`, kinds = it.kind.split('+'), prey = m.need === 'hungry' && p === 'field' && kinds.includes('prey') && !kinds.includes('food'), pair = isWho(p) || m.way !== 'none' ? this.pair(it, m.need) : undefined; step.way = m.way; if (m.need) step.need = m.need; const all = { ...m, it, pair, prey, telling: undefined };
+      const m = await this.meaning(item, step), it = m.by ?? item, told = `${aThing(it)}${it.reason ? `, ${it.reason.replace(/[.!?]+$/, '')}` : ''}`, kinds = it.kind.split('+'), prey = m.need === 'hungry' && p === 'field' && (it.sort === 'person' || /^(animal|monster)$/.test(it.sort) && !kinds.includes('food')), pair = !m.forced && (isWho(p) || m.way !== 'none') ? this.pair(it, m.need) : undefined; step.way = m.way; if (m.need) step.need = m.need; const all = { ...m, it, pair, prey, telling: undefined };
       if (pair || prey || m.need === 'nose' || (isWho(p) ? m.way === 'fears' : m.way !== 'none')) return all; if (!isWho(p)) return { ...all, telling: this.begins('work', `The thing: ${told}\nWhat is asked for: ${SILLY[p]}`, 40) };
       const who = SOMEBODY[p], mood = m.way === 'likes' ? 'It loves it.' : m.way === 'nice' ? 'It likes it, but it does not help it.' : 'It does not care about it.';
       return { ...all, telling: who.voice === 'story' ? this.begins('tell', `The somebody: ${who.is}\nThe thing: ${told}\nThe mood: ${mood}`, 40) : this.begins('says', `Your character: ${who.is}. You are ${this.needsInWords()}.\n\nThe guest gives you ${told}.`, 40) };
@@ -286,15 +307,15 @@ export class Story {
     else if (need === 'nose') yield* this.say('tunnel_smells', 'ghost', it);
     else if (!prey) yield* this.say(isWho(p) ? `${p}_scared` : this.has(`${p}_${way}_how`) ? `${p}_${way}_how` : 'works', 'story', it);
     if (isWho(p) && way === 'likes' && need) { yield* this.helped(p, need, item, prey ? 'prey' : need); return; }
-    const heart = isWho(p) && paid && !s.hurt && speaks(spell(step.line)) ? this.kindly(spell(step.line)) : undefined; if (isWho(p) && heart && (way === 'nice' || way === 'none')) { s.free = true; step.need = heart; yield { type: 'mood', mood: 'likes' }; yield* this.helped(p, heart); return; } // "I'll stay for a while, two cups of tea please"
+    const heart = isWho(p) && paid && !s.hurt && speaks(spell(step.line)) ? this.kindly(spell(step.line)) : undefined; if (isWho(p) && heart && (way === 'nice' || way === 'none')) { s.free = true; step.need = heart; yield { type: 'mood', mood: 'likes' }; yield* this.helped(p, heart, undefined, heart, true); return; } // "I'll stay for a while, two cups of tea please"
     if (way === 'nice' || way === 'none') { yield* this.say(way === 'nice' ? 'nice_but' : `${p}_still`, 'story', item); yield* this.miss(paid); return; } // whatever the model has written: this is how it stands now
     item.used = true; s.ways.push({ place: p, emoji: item.emoji, label: item.label, way }); yield { type: 'solved', place: p, way, item }; yield* this.on(p, way, item);
   }
   /** One of the two needs is met, by a thing or by kind words. `line`: which written line tells it. */
-  private *helped(p: Who, need: string, item?: Item, line = need): Generator<Event> {
+  private *helped(p: Who, need: string, item?: Item, line = need, paid = false): Generator<Event> {
     const s = this.state; s.met.push(need); s.misses = 0; if (item) { item.used = true; s.ways.push({ place: p, emoji: item.emoji, label: item.label, way: 'likes' }); yield { type: 'solved', place: p, way: 'likes', item }; }
-    yield* this.say(`${p}_${item ? 'met' : 'said'}_${line}`, 'story', item); if (!item) yield* this.say(s.used.words_first?.length ? 'words_count' : 'words_first', 'cat');
-    if (!this.open().length) { yield* this.on(p, 'likes', item ?? s.items.filter((i) => i.used).at(-1)); return; }
+    yield* this.say(`${p}_${item ? 'met' : 'said'}_${line}`, 'story', item); if (!item) yield* this.say(paid ? 'words_paid' : s.used.words_first?.length ? 'words_count' : 'words_first', 'cat');
+    if (!this.open().length) { const here = s.ways.filter((w) => w.place === p).at(-1); yield* this.on(p, 'likes', item ?? s.items.find((i) => i.used && i.label === here?.label)); return; }
     yield { type: 'mood', mood: 'waits' }; const empty = s.left <= 0 && !this.bag().length; if (empty && !this.hope()) { yield* this.gone(); return; }
     const next = this.open()[0]!; if (s.told.includes(next)) yield* this.say('but_still', 'story'); else yield* this.tells(p, next); yield* this.say(empty ? 'last_words' : s.left <= 0 ? 'empty' : 'half_ask', 'cat'); if (s.left === 1 && item) yield* this.say('last_strip', 'cat'); yield { type: 'bag' };
   }
@@ -307,7 +328,7 @@ export class Story {
   private *on(p: Place, way: Way, item?: Item): Generator<Event> {
     const s = this.state, last = s.left <= 0 && !s.items.some((i) => !i.used);
     if (p === 'inn') { yield* this.say(`inn_${way}`, 'story'); yield* this.next(way === 'over' ? 'field' : way === 'under' ? 'tunnel' : way === 'air' ? 'sky' : 'foot', last); return; }
-    if (p === 'field' || p === 'tunnel' || p === 'sky') { yield* this.say(`${p}_${way}`, 'story'); yield* this.next(way === 'likes' ? 'belfry' : 'foot', last); return; }
+    if (p === 'field' || p === 'tunnel' || p === 'sky') { yield* this.say(`${p}_${way}`, 'story'); const more = last && way === 'likes' && s.free; if (more) { s.left = 1; yield { type: 'strip', left: 1, found: true }; yield* this.say('one_more', 'cat'); } yield* this.next(way === 'likes' ? 'belfry' : 'foot', last && !more); return; }
     if (p === 'foot') { yield* this.say(`foot_${way}`, 'story'); yield* this.next('belfry', last); return; }
     if (p === 'belfry') { if (way === 'likes') { yield* this.say('belfry_likes', 'story'); yield* this.finish(s.items.every((i) => i.used && i.tried.length === 1) ? 'win_perfect' : 'win_kind', item); return; } yield* this.say(item && item.moves !== 'stays' ? 'belfry_fears' : 'belfry_fears_thing', 'story', item); yield { type: 'mood', mood: 'gone' }; yield* this.next('bell', last); return; }
     yield* this.finish(item?.sort === 'boom' ? 'win_boom' : 'win_rough', item);

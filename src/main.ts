@@ -8,7 +8,7 @@ import { pretend } from './pretend';
 import { ROLES } from './roles';
 import { play as sound, setSound, startSound, wakeSound } from './sound';
 import * as stage from './stage';
-import { elsewhere, FEWEST, fresh, PLACES_IN_ALL, Story, STRIPS, stripsAfter, tidy, toMidnight, type Ending, type Event, type Item, type State } from './story';
+import { elsewhere, FEWEST, fresh, PLACES_IN_ALL, Story, STRIPS, stripsAfter, toMidnight, type Ending, type Event, type Item, type State } from './story';
 import { parse, Things } from './things';
 
 /** Only the test version tells its server what happens (see build.mjs). */
@@ -50,13 +50,11 @@ class Typing {
     if (this.ended && this.shown >= this.wanted.length) { this.p.textContent = this.wanted; this.p.classList.remove('waits'); speaks(this.who, false); if (!this.wanted) this.p.remove(); follow(); this.done(); } else requestAnimationFrame((x) => this.tick(x));
   }
 }
-/** Of words that are still being written, only the whole sentences: the last one may be cut off. */
-const settled = (text: string, most: number) => { const end = Math.max(...['. ', '! ', '? '].map((x) => text.lastIndexOf(x))); return end > 8 ? tidy(text.slice(0, end + 1), most) : ''; };
 
 // ---------------------------------------------------------------- the evening
 const KEY = 'orders-evening', PAPER = 'orders-strips', SEEN = 'orders-places', FOUND = 'orders-endings', LINES = 'orders-lines', EVENINGS = 'orders-evenings', HURRIED = 'orders-hurried', run = Math.random().toString(36).slice(2, 10);
 const remember = <T>(name: string, other: T): T => { try { return JSON.parse(localStorage.getItem(name)!) as T ?? other; } catch { return other; } }, keep = (name: string, what: unknown) => { try { localStorage.setItem(name, JSON.stringify(what)); } catch { /* a private tab: then without saving */ } }, forget = (name: string) => { try { localStorage.removeItem(name); } catch { /* the same */ } };
-let story!: Story, model!: Model & { recover?: () => Promise<void> }, busy = false, offered: Event | null = null, typing: Typing | null = null, writer: Who = 'story', raw = '';
+let story!: Story, model!: Model & { recover?: () => Promise<void> }, busy = false, offered: Event | null = null, typing: Typing | null = null;
 const tell = (kind: string, data: object = {}) => { if (TEST) void fetch('result', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ run, kind, at: new Date().toISOString(), ...data }) }).catch(() => {}); };
 const save = () => keep(KEY, { state: story.state, offered, said: [...talk.children].slice(-14).map((p) => [p.className.split(' ')[0], p.textContent]) });
 const party = () => story.state.place === 'party' ? story.state.items.slice(-9) : story.state.items.filter((i) => !i.used);
@@ -74,10 +72,9 @@ const bag = () => choose(story.bag().map((i) => ({ text: `${i.emoji} ${i.label.l
 async function show(e: Event) {
   if (e.type !== 'bag' && e.type !== 'ideas') await read();
   if (e.type === 'say') { const t = new Typing(entry(e.who), e.who); t.set(e.text, true); await t.whole(); toRead(e.text, e.who === 'story' ? 330 : 260); }
-  if (e.type === 'write') { raw = ''; writer = e.who; typing = new Typing(entry(e.who), e.who); }
-  if (e.type === 'words') { raw += e.text; typing?.set(settled(raw, writer === 'story' ? 1 : 2), false); }
+  if (e.type === 'write') typing = new Typing(entry(e.who), e.who);
   if (e.type === 'written') { typing?.set(e.text, true); await typing?.whole(); typing = null; if (e.text) toRead(e.text, 330); }
-  if (e.type === 'strip') { clock(true); sound('flare'); }
+  if (e.type === 'strip') { clock(!e.found); if (!e.found) sound('flare'); }
   if (e.type === 'thing') { if (story.state.place === 'party') sound('flare'); const [x, y] = stage.pointOf(e.item); magic.sparks(x || 200, y || 200, 26, '#ffe3ab'); await stage.appear(e.item); sound('cup'); }
   if (e.type === 'use') { await stage.step(e.item); sound('cup'); }
   if (e.type === 'cat') stage.catMood(e.mood);

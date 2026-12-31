@@ -31,6 +31,7 @@ Every push to `main` is tested, built and sent to the server by `.github/workflo
 |---|---|
 | `src/story.ts` | the rules: strips, places, needs, endings. Knows nothing about the page |
 | `src/speech.ts` | is a line an order, talk, or both? Kind words, questions, complaints, what the doll does not deliver |
+| `src/guard.ts` | people in trouble get help instead of jokes, what else does not belong into the game, and the last check of every sentence that the model writes |
 | `src/things.ts` | finds the ordered thing in the list, with number, adjectives and typos |
 | `src/roles.ts` | what Bonsai is told in each role, and the forms it fills in |
 | `src/lines.json` | all written lines, with variants |
@@ -42,6 +43,7 @@ Every push to `main` is tested, built and sent to the server by `.github/workflo
 | `data/pairs.txt` | written lines for certain pairs, for example the North Wind and the sun |
 | `data/build.py` | joins the list into `things.txt`. Run it after every change in `data/` |
 | `data/guesses`, `data/targeted`, `data/fresh` | what simulated players typed who did not know the list, for the tests. They are language models in the role of different people |
+| `data/strangers.json` | what strangers may type: lines that must get help, lines that must be refused, and harmless ones that must not |
 | `tests/rules.mjs` | the tests |
 | `licenses.txt` | whose work the game builds on. The build adds the notices of bitgpu |
 
