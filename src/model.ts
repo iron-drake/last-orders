@@ -1,6 +1,7 @@
 // Bonsai on the phone. It plays several roles (judge, referee, storyteller, Mira). Each role has a fixed prompt that is read once at the start;
 // its memory is kept and put back before every request, so that only the few new words have to be read. No role remembers a conversation:
 // in the tests this small model began to repeat itself as soon as it saw its own earlier answers.
+import { checkModelFit, checkWebGPU } from 'bitgpu';
 import type { ChatSnapshot } from 'bitgpu/chat';
 import { openModelCache } from 'bitgpu/cache';
 import { chatOptions, engineOptions, preset } from 'bitgpu/models';
@@ -19,7 +20,11 @@ export interface Model {
 
 const FILES = 'phone-test', p = preset('ternary-bonsai-2-2b'); // the folder of the phone test: a phone that has run it needs no download
 const urls = [...Object.values(engineOptions(p)), ...Object.values(chatOptions(p))];
-export const DOWNLOAD = p.downloadBytes;
+export const DOWNLOAD = p.downloadBytes, WINDOW = 2048; // so many tokens are the most that a role ever needs, prompt and answer together
+/** Why the model cannot run here, or nothing. Asked before the download: nobody should load 429 MB for nothing. */
+export async function unable(): Promise<'no-webgpu' | 'insecure-context' | 'no-adapter' | 'imitated' | 'too-small' | ''> {
+  const s = await checkWebGPU(); if (!s.available) return s.reason ?? 'no-adapter'; return checkModelFit(s, p, { maxSeqLen: WINDOW }).fits === 'no' ? 'too-small' : s.isFallback ? 'imitated' : '';
+}
 export async function stored() { const cache = await openModelCache({ namespace: FILES }); return (await Promise.all(urls.map((u) => cache.has(u)))).every(Boolean); }
 const hidden = () => typeof document !== 'undefined' && document.hidden, seen = async () => { while (hidden()) await new Promise((r) => setTimeout(r, 300)); };
 let away = false; if (typeof document !== 'undefined') document.addEventListener('visibilitychange', () => { away ||= hidden(); });
@@ -59,7 +64,7 @@ export class Phone implements Model {
   private async boot(progress: (share: number) => void) {
     this.client?.dispose(); this.memories.clear(); this.ready = ''; this.spoiled = false; this.healthy = false;
     const client = connectWorker(new Worker(new URL('./worker.js', import.meta.url), { type: 'module', name: 'bonsai' })); this.client = client;
-    this.chat = await this.gpu(() => client.load({ engine: { ...engineOptions(p), maxSeqLen: 2048, ...(this.quick && { tune: false }) }, chat: chatOptions(p), cache: { namespace: FILES }, onProgress: (x) => progress(x.total ? 0.6 * (x.loaded ?? 0) / x.total : 0) }));
+    this.chat = await this.gpu(() => client.load({ engine: { ...engineOptions(p), maxSeqLen: WINDOW, ...(this.quick && { tune: false }) }, chat: chatOptions(p), cache: { namespace: FILES }, onProgress: (x) => progress(x.total ? 0.6 * (x.loaded ?? 0) / x.total : 0) }));
     void client.lost.then(() => { if (this.client === client) this.healthy = false; });
     const names = Object.keys(this.roles), first = names.slice(0, 2); // the evening can begin with two roles, the others are read while the player reads and types
     for (const [i, role] of first.entries()) { await this.learn(role); progress(0.6 + 0.4 * (i + 1) / first.length); }

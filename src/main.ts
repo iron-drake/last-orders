@@ -3,7 +3,7 @@ import list from '../data/things.txt';
 import alias from '../data/alias.txt';
 import english from '../data/english.txt';
 import { calm, Magic } from './magic';
-import { DOWNLOAD, download, Phone, stored, type Model } from './model';
+import { DOWNLOAD, download, Phone, stored, unable, type Model } from './model';
 import { pretend } from './pretend';
 import { ROLES } from './roles';
 import { play as sound, setSound, startSound, wakeSound } from './sound';
@@ -32,7 +32,7 @@ for (const w of document.querySelectorAll<HTMLElement>('.words')) { const look =
 
 // ---------------------------------------------------------------- words appear as if somebody spoke them
 type Who = 'story' | 'cat' | 'mira' | 'ghost' | 'wind' | 'year' | 'you' | 'note';
-let skip = false, readBy = 0, onward = () => {}; const hurry = () => { skip = true; onward(); }; talk.addEventListener('click', hurry);
+let skip = false, readBy = 0, onward = () => {}; const hurry = () => { skip = true; onward(); if (!remember(HURRIED, false)) keep(HURRIED, true); }; talk.addEventListener('click', hurry);
 /** The longer a bubble is, the longer nothing else happens after it. At the end of a turn nobody has to wait for this, and a tap on the words ends it. */
 const toRead = (text: string, ms: number) => { readBy = performance.now() + (ms + Math.min(1600, 14 * text.length)) / PACE; }, read = () => { const ms = readBy - performance.now(); return ms > 0 ? Promise.race([new Promise<void>((r) => setTimeout(r, skip ? Math.min(60, ms) : ms)), new Promise<void>((r) => { onward = r; })]) : Promise.resolve(); };
 function entry(kind: Who, text = '') { const p = document.createElement('p'); p.className = kind; p.textContent = text; talk.append(p); while (talk.children.length > 60) talk.firstElementChild!.remove(); follow(); return p; }
@@ -54,7 +54,7 @@ class Typing {
 const settled = (text: string, most: number) => { const end = Math.max(...['. ', '! ', '? '].map((x) => text.lastIndexOf(x))); return end > 8 ? tidy(text.slice(0, end + 1), most) : ''; };
 
 // ---------------------------------------------------------------- the evening
-const KEY = 'orders-evening', PAPER = 'orders-strips', SEEN = 'orders-places', FOUND = 'orders-endings', LINES = 'orders-lines', EVENINGS = 'orders-evenings', run = Math.random().toString(36).slice(2, 10);
+const KEY = 'orders-evening', PAPER = 'orders-strips', SEEN = 'orders-places', FOUND = 'orders-endings', LINES = 'orders-lines', EVENINGS = 'orders-evenings', HURRIED = 'orders-hurried', run = Math.random().toString(36).slice(2, 10);
 const remember = <T>(name: string, other: T): T => { try { return JSON.parse(localStorage.getItem(name)!) as T ?? other; } catch { return other; } }, keep = (name: string, what: unknown) => { try { localStorage.setItem(name, JSON.stringify(what)); } catch { /* a private tab: then without saving */ } }, forget = (name: string) => { try { localStorage.removeItem(name); } catch { /* the same */ } };
 let story!: Story, model!: Model & { recover?: () => Promise<void> }, busy = false, offered: Event | null = null, typing: Typing | null = null, writer: Who = 'story', raw = '';
 const tell = (kind: string, data: object = {}) => { if (TEST) void fetch('result', { method: 'POST', headers: { 'content-type': 'application/json' }, body: JSON.stringify({ run, kind, at: new Date().toISOString(), ...data }) }).catch(() => {}); };
@@ -111,12 +111,13 @@ async function say(what: string | { again: number }, item?: Item) {
 }
 const speaking = () => { busy = true; skip = back = false; finger = null; readBy = 0; ready(); }, silent = () => { busy = false; ready(); };
 /** Without strips one can still say something kind, as long as that may help. */
-const ready = () => { const none = !!story && !story.mayWrite(), empty = !!story && story.state.left <= 0 && story.state.place !== 'party'; $<HTMLButtonElement>('send').disabled = busy || !input.value.trim() || none; input.disabled = none; input.placeholder = none ? 'No strips left' : empty ? 'Say something nice' : 'Order anything'; };
+const ready = () => { const none = !!story && !story.mayWrite(), empty = !!story && story.state.left <= 0 && story.state.place !== 'party'; $<HTMLButtonElement>('send').disabled = busy || !input.value.trim() || none; input.disabled = none; input.placeholder = none ? 'No strips left' : busy && !remember(HURRIED, false) ? matchMedia('(pointer: coarse)').matches ? 'Tap the words: faster' : 'Enter: faster' : empty ? 'Say something nice' : 'Order anything'; };
 const grow = () => { input.style.height = 'auto'; input.style.height = `${Math.min(74, input.scrollHeight + 2)}px`; follow(); };
 input.addEventListener('input', () => { grow(); ready(); }); input.addEventListener('focus', () => setTimeout(fit, 60)); input.addEventListener('blur', () => setTimeout(fit, 60));
-const send = () => { const text = input.value; if (busy || !text.trim()) return; input.value = ''; grow(); void say(text); };
-input.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); send(); } });
-$('say').addEventListener('submit', (e) => { e.preventDefault(); send(); }); $('send').addEventListener('pointerdown', (e) => e.preventDefault());
+/** Enter while somebody still speaks: they hurry, and then the line is sent, unless the story has gone on to another place meanwhile. Then the player should read first. */
+const send = async () => { const typed = !!input.value.trim(); if (busy) { hurry(); if (!typed) return; const at = story.state.place, me = ++asked; $('send').classList.add('asked'); while (busy) await wait(50); $('send').classList.remove('asked'); if (me !== asked || story.state.place !== at || story.state.over) return; } const text = input.value; if (!text.trim() || input.disabled) return; input.value = ''; grow(); void say(text); };
+input.addEventListener('keydown', (e) => { if (e.key === 'Enter' && !e.shiftKey && !e.isComposing) { e.preventDefault(); void send(); } });
+$('say').addEventListener('submit', (e) => { e.preventDefault(); void send(); }); $('send').addEventListener('pointerdown', (e) => e.preventDefault());
 document.addEventListener('visibilitychange', () => { if (!document.hidden) { wakeSound(); void stayAwake(); } });
 
 // ---------------------------------------------------------------- the end
@@ -187,7 +188,9 @@ async function open() {
 }
 const problem = (text: string) => { load.classList.add('bad'); load.textContent = text; tell('problem', { message: `open: ${text}` }); };
 const wake = () => { start.disabled = true; load.classList.remove('bad'); open().catch((e) => { problem(String(e?.message ?? e)); if (!$('intro').hidden) offer('Try again', wake); /* later every order tries it again by itself */ }).finally(() => { loading = false; void lock?.release(); }); };
-if (phone && !navigator.gpu) { start.hidden = true; $('restart').hidden = true; problem('This browser has no WebGPU. Please open the page in Safari on iOS 26 or later.'); } else wake();
+const apple = /iPhone|iPad|iPod/.test(navigator.userAgent) || /Macintosh/.test(navigator.userAgent) && navigator.maxTouchPoints > 1; // an iPad calls itself a Mac
+const WHY = { 'no-webgpu': apple ? 'The game needs WebGPU, which iPhones and iPads have from iOS 26 on. Please update yours, or play on a computer.' : 'The game needs WebGPU, and this browser does not have it. Please try a recent version of Chrome, Edge or Safari.', 'insecure-context': 'The game only works at an address that begins with https.', 'no-adapter': 'This browser finds no graphics card for the game. Please turn on hardware acceleration in its settings, or try another browser.', imitated: 'This browser only imitates a graphics card, and that is much too slow for the game. Please turn on hardware acceleration in its settings, or try another browser.', 'too-small': 'The language model of the game does not fit into the graphics memory of this device. Please try another one.' };
+void (async () => { const why = phone && !options.has('anyway') ? await unable() : ''; if (why) { start.hidden = true; $('restart').hidden = true; problem(WHY[why]); } else wake(); })(); // ?anyway: for tests on an imitated graphics card
 if (saved?.ended) { const s = saved.state, e = saved.ended; story = new Story({ ...fresh(), ...s }, model, things, lines); game.classList.remove('intro'); $('intro').hidden = true; stage.show(s.place, []); if (e.id === 'win_boom') stage.falls(); else if (e.won && s.place === 'belfry') stage.mood('likes'); panel(e); } // iOS has thrown the page out of the memory at the end: the end is still there
 addEventListener('error', (e) => tell('problem', { message: `page: ${e.message} ${e.filename}:${e.lineno}` })); addEventListener('unhandledrejection', (e) => tell('problem', { message: `promise: ${e.reason?.message ?? e.reason}` }));
 fit(); ready();
