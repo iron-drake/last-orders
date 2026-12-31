@@ -1,0 +1,123 @@
+/* The inn on New Year's Eve: what is visible in scene.svg, and the quiet movement in it.
+   The attributes belong on the svg element. It may stand inside an element with the id "scene" or carry that id itself:
+   data-mira = neutral | pleased | annoyed | suspicious | laughing | surprised, data-talking = mira, data-cat = awake,
+   data-eyes = 1 | 2, data-magic, data-bowl, data-flare, data-bell (optional: the bell in the tower rings).
+   Only transform and opacity move, in poses on one common beat of 200 ms, like a film drawn by hand. That is on purpose: a browser repaints the svg
+   for every change, and beside a language model there should be few and small repaints. Please keep durations and delays on multiples of the beat. */
+
+/* ---- what is visible ---- */
+/* The expressions are only invisible, not gone, so that all mouths and eyes keep the same rhythm when the expression changes while she speaks. */
+#scene :is(#mira-pleased, #mira-annoyed, #mira-suspicious, #mira-laughing, #mira-surprised) { visibility: hidden; }
+#scene [data-mira="pleased"] #mira-pleased, #scene[data-mira="pleased"] #mira-pleased,
+#scene [data-mira="annoyed"] #mira-annoyed, #scene[data-mira="annoyed"] #mira-annoyed,
+#scene [data-mira="suspicious"] #mira-suspicious, #scene[data-mira="suspicious"] #mira-suspicious,
+#scene [data-mira="laughing"] #mira-laughing, #scene[data-mira="laughing"] #mira-laughing,
+#scene [data-mira="surprised"] #mira-surprised, #scene[data-mira="surprised"] #mira-surprised { visibility: visible; }
+#scene :is([data-mira="pleased"], [data-mira="annoyed"], [data-mira="suspicious"], [data-mira="laughing"], [data-mira="surprised"]) #mira-neutral,
+#scene:is([data-mira="pleased"], [data-mira="annoyed"], [data-mira="suspicious"], [data-mira="laughing"], [data-mira="surprised"]) #mira-neutral { visibility: hidden; }
+#scene #cat-awake, #scene [data-cat="awake"] #cat-asleep, #scene[data-cat="awake"] #cat-asleep { display: none; }
+#scene [data-cat="awake"] #cat-awake, #scene[data-cat="awake"] #cat-awake { display: inline; }
+
+#scene #bowl, #scene #doll-glow, #scene #fire-flare, #scene #doll-eye-1, #scene #doll-eye-2 { opacity: 0; visibility: hidden; transition: opacity .6s, transform .6s, visibility 0s .6s; }
+#scene [data-bowl] #bowl, #scene[data-bowl] #bowl,
+#scene [data-magic] #doll-glow, #scene[data-magic] #doll-glow,
+#scene [data-flare] #fire-flare, #scene[data-flare] #fire-flare,
+#scene [data-eyes="1"] #doll-eye-1, #scene[data-eyes="1"] #doll-eye-1,
+#scene [data-eyes="2"] #doll-eye-1, #scene[data-eyes="2"] #doll-eye-1,
+#scene [data-eyes="2"] #doll-eye-2, #scene[data-eyes="2"] #doll-eye-2 { opacity: 1; visibility: visible; transform: none; transition: opacity .35s, transform .5s cubic-bezier(.3, 1.6, .5, 1); }
+#scene #doll-eye-1, #scene #doll-eye-2 { transform-box: fill-box; transform-origin: center; transform: scale(.2); }
+#scene #fire-flare { transform-box: fill-box; transform-origin: 50% 100%; transform: scaleY(.35); }
+
+/* ---- things that float when there is magic: the page moves them ---- */
+#scene .loose { transform-box: fill-box; transform-origin: center; }
+
+/* ---- Mira ---- */
+#scene #mira-head { transform-box: fill-box; transform-origin: 45% 96%; transition: transform .35s ease-out; }
+#scene .mira-lean { transform-box: fill-box; transform-origin: 50% 100%; transition: transform .45s ease-out; }
+#scene [data-mira="pleased"] #mira-head, #scene[data-mira="pleased"] #mira-head { transform: rotate(3deg); }
+#scene [data-mira="annoyed"] #mira-head, #scene[data-mira="annoyed"] #mira-head { transform: translateY(2px) rotate(-2.5deg); }
+#scene [data-mira="suspicious"] #mira-head, #scene[data-mira="suspicious"] #mira-head { transform: translate(1px, .5px) rotate(5deg); }
+#scene [data-mira="laughing"] #mira-head, #scene[data-mira="laughing"] #mira-head { transform: translateY(-1px) rotate(-6deg); }
+#scene [data-mira="surprised"] #mira-head, #scene[data-mira="surprised"] #mira-head { transform: translateY(-2px); }
+#scene [data-mira="pleased"] .mira-lean, #scene[data-mira="pleased"] .mira-lean { transform: skewX(.7deg); }
+#scene [data-mira="annoyed"] .mira-lean, #scene[data-mira="annoyed"] .mira-lean { transform: scaleY(1.008) skewX(.6deg); }
+#scene [data-mira="suspicious"] .mira-lean, #scene[data-mira="suspicious"] .mira-lean { transform: skewX(-1.4deg); }
+#scene [data-mira="surprised"] .mira-lean, #scene[data-mira="surprised"] .mira-lean { transform: scaleY(1.012); }
+#scene [data-mira="laughing"] .mira-lean, #scene[data-mira="laughing"] .mira-lean { animation: scene-laugh .8s step-end infinite; }
+#scene .mira-breath { transform-box: fill-box; transform-origin: 50% 100%; animation: scene-breath 4.8s step-end infinite; }
+#scene .mira-lift { animation: scene-lift 4.8s step-end infinite; }
+#scene .mira-nod { transform-box: fill-box; transform-origin: 45% 96%; }
+#scene #mira-blink { opacity: 0; animation: scene-blink 9.6s step-end infinite; }
+#scene .eyes { animation: scene-eyes 9.6s step-end infinite; }
+#scene [data-mira="laughing"] #mira-blink, #scene[data-mira="laughing"] #mira-blink { visibility: hidden; }
+#scene #mira-talk { opacity: 0; transform-box: fill-box; transform-origin: 50% 15%; }
+#scene [data-talking="mira"] #mira-talk, #scene[data-talking="mira"] #mira-talk { animation: scene-talk 2s step-end infinite; }
+#scene [data-talking="mira"] .mouth, #scene[data-talking="mira"] .mouth { animation: scene-mouth 2s step-end infinite; }
+#scene [data-talking="mira"] .mira-nod, #scene[data-talking="mira"] .mira-nod { --a: .9deg; animation: scene-sway 1.6s step-end infinite alternate; }
+
+/* ---- the room ---- */
+#scene :is(.flame, .lamp-sway, .strip, .paper-lamp, .cat-tail, .cat-eyes, .purr, .bell) { transform-box: fill-box; }
+#scene .flame { transform-origin: 50% 100%; animation: scene-flame 1s step-end infinite; }
+#scene .f2 { animation-delay: -.4s; animation-direction: reverse; }
+#scene :is(.f3, .f4) { animation-duration: .5s; }
+#scene .f4 { animation-direction: reverse; }
+#scene .candle { animation-delay: -.6s; animation-direction: reverse; }
+#scene .glow { animation: scene-glow 1.6s step-end infinite; }
+#scene .spark { opacity: 0; animation: scene-spark 2.4s steps(4) infinite; }
+#scene .s2 { animation-duration: 3.2s; animation-delay: -1.2s; }
+#scene .s3 { animation-duration: 1.6s; animation-delay: -.6s; }
+#scene .lamp-sway { --a: 1.7deg; transform-origin: 52% 0; animation: scene-sway 3.2s steps(4) infinite alternate; }
+#scene .strip { --a: 1.5deg; transform-origin: 50% 0; animation: scene-sway 2.4s steps(3) infinite alternate; }
+#scene :is(.w2, .w5) { --a: -2.2deg; animation-duration: 3.2s; animation-timing-function: steps(4); animation-delay: -1.4s; }
+#scene :is(.w3, .w6) { --a: 1.9deg; animation-duration: 4s; animation-timing-function: steps(5); animation-delay: -2.2s; }
+#scene .paper-lamp { --a: -1.6deg; transform-origin: 50% 0; animation: scene-sway 3.2s steps(4) infinite alternate; }
+#scene .l2 { --a: 2.2deg; animation-duration: 2.4s; animation-timing-function: steps(3); animation-delay: -.8s; }
+#scene .snow { animation: scene-fall 6s steps(60) infinite; }
+#scene .snow.far { animation: scene-fall 10s steps(50) infinite; }
+#scene .snowdrift { animation: scene-drift 4s infinite alternate; }
+#scene .bell { transform-origin: 50% 0; }
+#scene .ice { opacity: 0; transform: translateY(16px); transition: opacity .8s .1s, transform .9s cubic-bezier(.5, 0, 1, .6); }
+#scene [data-ice] .ice, #scene[data-ice] .ice { opacity: .94; transform: none; transition: none; }
+#scene [data-bell] .bell, #scene[data-bell] .bell { --a: 20deg; animation: scene-sway .8s step-end infinite alternate; }
+
+/* ---- the cat ---- */
+#scene .purr { transform-origin: 50% 100%; animation: scene-purr 2s infinite alternate; }
+#scene .cat-tail { --a: 7deg; transform-origin: 50% 0; animation: scene-sway 1.6s steps(2) infinite alternate; }
+#scene .cat-eyes { transform-origin: center; animation: scene-catblink 6.4s step-end infinite; }
+
+/* ---- magic and the bowl ---- */
+#scene [data-magic] .halo, #scene[data-magic] .halo { animation: scene-halo 1.6s infinite alternate; }
+#scene [data-magic] .mote, #scene[data-magic] .mote { animation: scene-mote 2.4s steps(4) infinite; }
+#scene :is(.o2, .o5) { animation-delay: -1s !important; }
+#scene :is(.o3, .o4) { animation-delay: -1.8s !important; }
+#scene [data-magic] #doll, #scene[data-magic] #doll { --a: 1.8deg; transform-box: fill-box; transform-origin: 50% 97%; animation: scene-sway .8s step-end infinite alternate; }
+#scene [data-bowl] .steam path, #scene[data-bowl] .steam path { animation: scene-steam 3.2s infinite; }
+#scene .steam .steam2 { animation-delay: -1s !important; }
+#scene .steam .steam3 { animation-delay: -2.2s !important; }
+
+@keyframes scene-breath { 0%, 100% { transform: scaleY(1); } 12.5%, 87.5% { transform: scaleY(1.002); } 25%, 75% { transform: scaleY(1.007); } 37.5%, 62.5% { transform: scaleY(1.012); } 50% { transform: scaleY(1.014); } }
+@keyframes scene-lift { 0%, 100% { transform: translateY(0); } 12.5%, 87.5% { transform: translateY(-.2px); } 25%, 75% { transform: translateY(-.7px); } 37.5%, 62.5% { transform: translateY(-1.2px); } 50% { transform: translateY(-1.4px); } }
+@keyframes scene-laugh { 0%, 50% { transform: none; } 25% { transform: scaleY(1.012); } 75% { transform: scaleY(1.007); } }
+@keyframes scene-blink { 0%, 100% { opacity: 0; } 31.25% { opacity: 1; } 32.8% { opacity: 0; } 70.83% { opacity: 1; } 72.4% { opacity: 0; } 75% { opacity: 1; } 76.3% { opacity: 0; } }
+@keyframes scene-eyes { 0%, 100% { opacity: 1; } 31.25% { opacity: 0; } 32.8% { opacity: 1; } 70.83% { opacity: 0; } 72.4% { opacity: 1; } 75% { opacity: 0; } 76.3% { opacity: 1; } }
+@keyframes scene-talk { 0% { opacity: 1; transform: scaleY(.7); } 5% { transform: scaleY(1.05); } 15% { transform: scale(.94, .6); } 20% { opacity: 0; } 30% { opacity: 1; transform: scale(.9, .85); } 35% { transform: scaleY(1.15); } 45% { transform: scale(.95, .5); } 50% { opacity: 0; } 60% { opacity: 1; transform: scale(.82, 1); } 70% { transform: scaleY(.6); } 75% { transform: scaleY(1); } 85% { transform: scale(.95, .5); } 90%, 100% { opacity: 0; } }
+@keyframes scene-mouth { 0%, 30%, 60% { opacity: 0; } 20%, 50%, 90%, 100% { opacity: 1; } }
+@keyframes scene-sway { 0% { transform: rotate(calc(var(--a) * -1)); } 25% { transform: rotate(calc(var(--a) * -.7)); } 50% { transform: rotate(0deg); } 75% { transform: rotate(calc(var(--a) * .7)); } 100% { transform: rotate(var(--a)); } }
+@keyframes scene-flame { 0%, 100% { transform: none; } 20% { transform: scale(.97, 1.07) skewX(-2deg); } 40% { transform: scale(1.02, .95) skewX(2deg); } 60% { transform: scale(.96, 1.04) skewX(3deg); } 80% { transform: scale(1.02, .98) skewX(-2deg); } }
+@keyframes scene-glow { 0%, 100% { opacity: 1; } 25% { opacity: .84; } 50% { opacity: .94; } 75% { opacity: .8; } }
+@keyframes scene-spark { 0% { opacity: 0; transform: none; } 16.67% { opacity: 1; } 100% { opacity: 0; transform: translate(-5px, -30px); } }
+@keyframes scene-fall { to { transform: translateY(75px); } }
+@keyframes scene-drift { 0% { transform: translateX(-2.5px); animation-timing-function: steps(10); } 50% { transform: translateX(0); animation-timing-function: steps(10); } 100% { transform: translateX(2.5px); } }
+@keyframes scene-purr { 0% { transform: none; animation-timing-function: steps(5); } 100% { transform: scale(1.01, 1.045); } }
+@keyframes scene-catblink { 0%, 100% { transform: none; } 50% { transform: scaleY(.1); } 53.125% { transform: none; } }
+@keyframes scene-halo { 0% { opacity: .75; animation-timing-function: steps(4); } 100% { opacity: 1; } }
+@keyframes scene-mote { 0% { opacity: 0; transform: translateY(8px); } 30% { opacity: 1; } 100% { opacity: 0; transform: translateY(-16px); } }
+@keyframes scene-steam { 0% { opacity: 0; transform: translateY(6px); animation-timing-function: steps(4); } 25% { opacity: 1; animation-timing-function: steps(12); } 100% { opacity: 0; transform: translate(2px, -9px); } }
+
+@media (prefers-reduced-motion: reduce) {
+  #scene :is(.flame, .glow, .lamp-sway, .strip, .paper-lamp, .snow, .snowdrift, .bell, .purr, .cat-tail, .cat-eyes, .halo, .mote, .mira-lean, .mira-breath, .mira-lift, .mira-nod, .mouth, .eyes, #mira-blink, #mira-talk, #doll, .steam path) { animation: none !important; }
+  #scene .spark { animation: none; }
+  #scene #mira-head, #scene .mira-lean, #scene #bowl, #scene #doll-glow, #scene #fire-flare, #scene #doll-eye-1, #scene #doll-eye-2 { transition: none !important; }
+  #scene [data-talking="mira"] #mira-talk, #scene[data-talking="mira"] #mira-talk { opacity: 1; }
+  #scene [data-talking="mira"] .mouth, #scene[data-talking="mira"] .mouth { opacity: 0; }
+}

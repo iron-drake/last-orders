@@ -1,0 +1,876 @@
+[
+{
+"id": "field_hungry",
+"orders": [
+{
+"typed": "steak",
+"how": "wolves eat meat"
+},
+{
+"typed": "a big sausage",
+"how": "fills the stomach"
+},
+{
+"typed": "bone",
+"how": "something to chew on"
+},
+{
+"typed": "döner",
+"how": "lots of meat, always helps"
+},
+{
+"typed": "raclette",
+"how": "typical new years eve dinner"
+},
+{
+"typed": "10 kg of mett",
+"how": "raw meat, perfect for a wolf"
+},
+{
+"typed": "grandma with cake and wine",
+"how": "red riding hood joke, she feeds him"
+},
+{
+"typed": "all you can eat buffet",
+"how": "even a wolf gets full"
+},
+{
+"typed": "snickers",
+"how": "you're not you when you're hungry"
+}
+],
+"words": [
+"was that your stomach? don't worry, mine does that too",
+"you don't have to pretend, everybody gets hungry",
+"come with me, there is food at the party"
+]
+},
+{
+"id": "field_cold",
+"orders": [
+{
+"typed": "blanket",
+"how": "keeps him warm"
+},
+{
+"typed": "campfire",
+"how": "warms him and melts the ice"
+},
+{
+"typed": "wool sweater",
+"how": "warm clothes for the wolf"
+},
+{
+"typed": "hot water bottle",
+"how": "warm to cuddle with"
+},
+{
+"typed": "hair dryer",
+"how": "melts the ice in the fur"
+},
+{
+"typed": "sauna",
+"how": "very warm, ice is gone"
+},
+{
+"typed": "glühwein",
+"how": "warms from inside"
+},
+{
+"typed": "sheeps clothing",
+"how": "wool is warm, and wolf joke"
+},
+{
+"typed": "a tauntaun",
+"how": "star wars, sleep inside for warmth"
+}
+],
+"words": [
+"you are shivering, do you want my scarf?",
+"i saw nothing, but you can warm up here",
+"it's ok to be cold, even for a big wolf"
+]
+},
+{
+"id": "field_lonely",
+"orders": [
+{
+"typed": "another wolf",
+"how": "company of his own kind"
+},
+{
+"typed": "a wolf pack",
+"how": "he belongs to somebody again"
+},
+{
+"typed": "she-wolf",
+"how": "maybe he falls in love"
+},
+{
+"typed": "puppy",
+"how": "nobody is lonely with a puppy"
+},
+{
+"typed": "telephone",
+"how": "he can call the other wolves"
+},
+{
+"typed": "megaphone",
+"how": "the others hear his howl"
+},
+{
+"typed": "mogli",
+"how": "grew up with wolves, good friend"
+},
+{
+"typed": "wolfgang petry",
+"how": "wolf in the name, sings along"
+},
+{
+"typed": "invitation to the pack party",
+"how": "finally somebody has called him"
+}
+],
+"words": [
+"hey wolf, i'm calling you. awooo!",
+"maybe they are waiting for you to howl first",
+"you can come with me if you like"
+]
+},
+{
+"id": "field_bored",
+"orders": [
+{
+"typed": "ball",
+"how": "he can play fetch"
+},
+{
+"typed": "stick",
+"how": "canines love chasing it"
+},
+{
+"typed": "frisbee",
+"how": "running and catching is fun"
+},
+{
+"typed": "nintendo switch",
+"how": "games against boredom"
+},
+{
+"typed": "a good book",
+"how": "something to read in the forest"
+},
+{
+"typed": "rubber duck",
+"how": "squeaks when he bites it"
+},
+{
+"typed": "three little pigs",
+"how": "he knows the game already"
+},
+{
+"typed": "laser pointer",
+"how": "chases the red dot for hours"
+},
+{
+"typed": "werewolf card game",
+"how": "the party game, he plays himself"
+}
+],
+"words": [
+"and how many trees are there?",
+"wanna play tag? you're it",
+"i bet you missed one tree"
+]
+},
+{
+"id": "tunnel_bored",
+"orders": [
+{
+"typed": "chess board",
+"how": "a game for two"
+},
+{
+"typed": "uno",
+"how": "cards, but with other people"
+},
+{
+"typed": "playstation 5",
+"how": "many new games to play"
+},
+{
+"typed": "three friends for skat",
+"how": "finally real opponents for cards"
+},
+{
+"typed": "tv with netflix",
+"how": "280 years of series to watch"
+},
+{
+"typed": "monopoly",
+"how": "takes forever, he has time"
+},
+{
+"typed": "rubiks cube",
+"how": "keeps him busy for years"
+},
+{
+"typed": "gameboy with tetris",
+"how": "never ends, needs no opponent"
+},
+{
+"typed": "pacman machine",
+"how": "he can play the ghosts"
+}
+],
+"words": [
+"ok one round, but i deal",
+"who won most of the time, you or you?",
+"102000 times? and i thought solitaire at work was bad"
+]
+},
+{
+"id": "tunnel_lonely",
+"orders": [
+{
+"typed": "another ghost",
+"how": "company that stays forever"
+},
+{
+"typed": "cat",
+"how": "keeps him company in the tunnel"
+},
+{
+"typed": "ghost dog",
+"how": "loyal and also never dies"
+},
+{
+"typed": "casper",
+"how": "the friendly ghost, a friend"
+},
+{
+"typed": "smartphone with whatsapp",
+"how": "he can write with people"
+},
+{
+"typed": "guest book",
+"how": "visitors leave something behind"
+},
+{
+"typed": "tourist group",
+"how": "visitors every day from now on"
+},
+{
+"typed": "hui buh",
+"how": "german castle ghost, good company"
+},
+{
+"typed": "tamagotchi",
+"how": "needs him all the time"
+}
+],
+"words": [
+"i'll come back tomorrow, promise",
+"come upstairs with me, there is a party",
+"i can stay for a few minutes, tell me about you"
+]
+},
+{
+"id": "tunnel_curious",
+"orders": [
+{
+"typed": "history book",
+"how": "everything since 1743 is inside"
+},
+{
+"typed": "wikipedia",
+"how": "really leaves nothing out"
+},
+{
+"typed": "history teacher",
+"how": "starts at the beginning, never stops"
+},
+{
+"typed": "laptop with internet",
+"how": "he can look up everything"
+},
+{
+"typed": "stack of old newspapers",
+"how": "news of 280 years"
+},
+{
+"typed": "museum",
+"how": "shows all the things since then"
+},
+{
+"typed": "guido knopp",
+"how": "german tv history guy explains everything"
+},
+{
+"typed": "we didn't start the fire cd",
+"how": "billy joel sings the short version"
+},
+{
+"typed": "time machine",
+"how": "he can look for himself"
+}
+],
+"words": [
+"uff. so, first there was a revolution in france",
+"short version: we were on the moon and have cat videos",
+"sit down, this will take a while"
+]
+},
+{
+"id": "tunnel_proud",
+"orders": [
+{
+"typed": "gravestone with his name",
+"how": "exactly the stone that is missing"
+},
+{
+"typed": "a statue of him",
+"how": "even better than a stone"
+},
+{
+"typed": "stonemason",
+"how": "can carve the name"
+},
+{
+"typed": "golden plaque",
+"how": "everybody reads who was first"
+},
+{
+"typed": "hammer and chisel",
+"how": "write the name into the wall"
+},
+{
+"typed": "trophy for first bell ringer",
+"how": "honours him for being first"
+},
+{
+"typed": "star on the walk of fame",
+"how": "a stone with his name"
+},
+{
+"typed": "wikipedia article about him",
+"how": "nobody forgets him any more"
+},
+{
+"typed": "a bell with his name",
+"how": "rings his name every day"
+}
+],
+"words": [
+"what's your name? i will tell everybody upstairs",
+"without you nobody would ring the bell today",
+"respect, you are the og bell ringer"
+]
+},
+{
+"id": "tunnel_nose",
+"orders": [
+{
+"typed": "fresh bread",
+"how": "best smell in the world"
+},
+{
+"typed": "coffee",
+"how": "smells even better than it tastes"
+},
+{
+"typed": "roses",
+"how": "flowers smell nice"
+},
+{
+"typed": "perfume",
+"how": "made only for the nose"
+},
+{
+"typed": "cinnamon rolls",
+"how": "smells like christmas and bakery"
+},
+{
+"typed": "scented candle",
+"how": "good smell for many hours"
+},
+{
+"typed": "roasted almonds",
+"how": "smells like christmas market"
+},
+{
+"typed": "bacon in a pan",
+"how": "everybody loves this smell"
+},
+{
+"typed": "new car smell tree",
+"how": "a smell he can't know yet"
+}
+],
+"words": [
+"what did you like to smell the most back then?",
+"280 years only wet stone, i'm so sorry",
+"wait, i had garlic bread, smell my jacket"
+]
+},
+{
+"id": "sky_cold",
+"orders": [
+{
+"typed": "huge scarf",
+"how": "warm around the cloud"
+},
+{
+"typed": "hot chocolate",
+"how": "warms him from inside"
+},
+{
+"typed": "a giant blanket",
+"how": "big enough for a cloud"
+},
+{
+"typed": "heater",
+"how": "makes it warm up there"
+},
+{
+"typed": "the sun",
+"how": "warmest thing in the sky"
+},
+{
+"typed": "wool hat",
+"how": "keeps the cloud head warm"
+},
+{
+"typed": "volcano",
+"how": "heating in his size"
+},
+{
+"typed": "hot air balloon",
+"how": "brings hot air up to him"
+},
+{
+"typed": "calcifer",
+"how": "fire demon from ghibli, warm friend"
+}
+],
+"words": [
+"are you cold?",
+"sorry that nobody asked. come here, i'll hug you",
+"you can come in, we leave the door open"
+]
+},
+{
+"id": "sky_bored",
+"orders": [
+{
+"typed": "kite",
+"how": "wind can play with it"
+},
+{
+"typed": "wind turbine",
+"how": "blowing is good for something"
+},
+{
+"typed": "fireworks",
+"how": "something to watch tonight"
+},
+{
+"typed": "saxophone",
+"how": "blowing, but with music"
+},
+{
+"typed": "soap bubbles",
+"how": "blowing is fun again"
+},
+{
+"typed": "sailing boat",
+"how": "he can race it around"
+},
+{
+"typed": "ticket to mallorca",
+"how": "holiday from blowing"
+},
+{
+"typed": "vuvuzela",
+"how": "blows and annoys everybody"
+},
+{
+"typed": "nintendo ds",
+"how": "games where you blow the microphone"
+}
+],
+"words": [
+"take the night off, it's new year's eve",
+"come to our party, you can blow out the candles",
+"a million years without holiday? you need a union"
+]
+},
+{
+"id": "sky_lonely",
+"orders": [
+{
+"typed": "a friend",
+"how": "somebody who stays with him"
+},
+{
+"typed": "another cloud",
+"how": "company up in the sky"
+},
+{
+"typed": "kids with kites",
+"how": "they are happy when he comes"
+},
+{
+"typed": "surfers",
+"how": "they wait for the wind"
+},
+{
+"typed": "a flock of birds",
+"how": "they fly with him"
+},
+{
+"typed": "snowman",
+"how": "likes the cold, never goes inside"
+},
+{
+"typed": "penguins",
+"how": "they don't mind cold wind"
+},
+{
+"typed": "people from hamburg",
+"how": "they don't even notice the wind"
+},
+{
+"typed": "elsa",
+"how": "the cold never bothered her anyway"
+}
+],
+"words": [
+"i'm still outside, see?",
+"in summer everybody wishes you were here",
+"i like wind, you can stay with me"
+]
+},
+{
+"id": "sky_hoarse",
+"orders": [
+{
+"typed": "cough drops",
+"how": "good for the throat"
+},
+{
+"typed": "tea with honey",
+"how": "classic against a sore throat"
+},
+{
+"typed": "scarf",
+"how": "keeps the throat warm"
+},
+{
+"typed": "ricola",
+"how": "who invented it? swiss herb candy"
+},
+{
+"typed": "cough syrup",
+"how": "stops the coughing"
+},
+{
+"typed": "chicken soup",
+"how": "grandmas medicine for a cold"
+},
+{
+"typed": "doctor",
+"how": "looks into his throat"
+},
+{
+"typed": "giant fan",
+"how": "blows for him while he rests"
+},
+{
+"typed": "wick vaporub",
+"how": "helps breathing, smells like childhood"
+}
+],
+"words": [
+"get well soon, and don't talk so much",
+"take a break, nobody needs wind tonight",
+"since october? you should be on sick leave"
+]
+},
+{
+"id": "belfry_forgotten",
+"orders": [
+{
+"typed": "photo album",
+"how": "keeps the memories of the year"
+},
+{
+"typed": "a diary of 2026",
+"how": "every day is written down"
+},
+{
+"typed": "camera",
+"how": "a photo so nobody forgets"
+},
+{
+"typed": "statue of 2026",
+"how": "stands there forever"
+},
+{
+"typed": "2026 calendar",
+"how": "hangs on the wall for longer"
+},
+{
+"typed": "t-shirt with 2026",
+"how": "people wear him on"
+},
+{
+"typed": "tattoo with 2026",
+"how": "never goes away again"
+},
+{
+"typed": "jahresrückblick on tv",
+"how": "whole country remembers the year"
+},
+{
+"typed": "an elephant",
+"how": "elephants never forget"
+}
+],
+"words": [
+"i won't forget you, i promise",
+"a lot of babies have you as their birth year",
+"we will write 2026 by mistake until march anyway"
+]
+},
+{
+"id": "belfry_unthanked",
+"orders": [
+{
+"typed": "thank you card",
+"how": "finally somebody says it"
+},
+{
+"typed": "flowers",
+"how": "that's how you say thanks"
+},
+{
+"typed": "a medal",
+"how": "for 365 days of work"
+},
+{
+"typed": "cake with danke on it",
+"how": "thanks, and it tastes good"
+},
+{
+"typed": "box of merci",
+"how": "chocolate that says thank you"
+},
+{
+"typed": "trophy",
+"how": "best year award"
+},
+{
+"typed": "applauding crowd",
+"how": "everybody claps for him"
+},
+{
+"typed": "a choir",
+"how": "sings thank you for him"
+},
+{
+"typed": "golden watch",
+"how": "classic present for retirement"
+}
+],
+"words": [
+"thank you for everything, old year",
+"danke! really, for every single day",
+"you did a good job, even the mondays"
+]
+},
+{
+"id": "belfry_tired",
+"orders": [
+{
+"typed": "armchair",
+"how": "he can finally sit comfortably"
+},
+{
+"typed": "foot bath",
+"how": "good for hurting feet"
+},
+{
+"typed": "slippers",
+"how": "soft for the feet"
+},
+{
+"typed": "bed",
+"how": "rest after 365 days"
+},
+{
+"typed": "foot massage",
+"how": "the pain goes away"
+},
+{
+"typed": "elevator",
+"how": "no 199 steps down again"
+},
+{
+"typed": "birkenstocks",
+"how": "healthy german shoes for old feet"
+},
+{
+"typed": "e-scooter",
+"how": "never has to walk again"
+},
+{
+"typed": "great eagles from lotr",
+"how": "fly him home, no walking"
+}
+],
+"words": [
+"sit down, you have walked enough",
+"only a few hours, then you can rest",
+"199 steps, i know, my legs hurt too"
+]
+},
+{
+"id": "belfry_longing",
+"orders": [
+{
+"typed": "the sea",
+"how": "exactly what he wants to see"
+},
+{
+"typed": "ticket to the north sea",
+"how": "he can still go there"
+},
+{
+"typed": "beach",
+"how": "sand, waves, everything he missed"
+},
+{
+"typed": "a seashell",
+"how": "he hears the sea inside"
+},
+{
+"typed": "ship",
+"how": "takes him out on the water"
+},
+{
+"typed": "strandkorb",
+"how": "sits like at the baltic sea"
+},
+{
+"typed": "helicopter",
+"how": "at the sea before midnight"
+},
+{
+"typed": "vr headset with ocean",
+"how": "sees the sea from the tower"
+},
+{
+"typed": "moana",
+"how": "knows the way across the ocean"
+}
+],
+"words": [
+"come on, we go to the sea together",
+"close your eyes, it sounds like wind but bigger",
+"it's not over yet, there are still some hours"
+]
+},
+{
+"id": "belfry_lonely",
+"orders": [
+{
+"typed": "a hug",
+"how": "he gets one before midnight"
+},
+{
+"typed": "teddy bear",
+"how": "something to hug"
+},
+{
+"typed": "my grandma",
+"how": "hugs everybody, gives the best hugs"
+},
+{
+"typed": "free hugs sign",
+"how": "people come and hug him"
+},
+{
+"typed": "party with friends",
+"how": "everybody hugs him before he goes"
+},
+{
+"typed": "clock that runs slow",
+"how": "he can stay after midnight"
+},
+{
+"typed": "golden retriever",
+"how": "loves everybody immediately"
+},
+{
+"typed": "baymax",
+"how": "big soft robot made for hugs"
+},
+{
+"typed": "olaf",
+"how": "he likes warm hugs"
+}
+],
+"words": [
+"come here, i hug you now",
+"we can just do midnight a bit earlier",
+"happy new year, old man. you're the first one"
+]
+},
+{
+"id": "belfry_hungry",
+"orders": [
+{
+"typed": "raclette",
+"how": "what everybody eats tonight"
+},
+{
+"typed": "christmas goose with dumplings",
+"how": "the dinner he only watched"
+},
+{
+"typed": "berliner",
+"how": "typical new years eve sweets"
+},
+{
+"typed": "pizza",
+"how": "always works"
+},
+{
+"typed": "cheese fondue",
+"how": "eating together on new years eve"
+},
+{
+"typed": "plate of christmas cookies",
+"how": "he missed them at christmas"
+},
+{
+"typed": "kartoffelsalat with sausages",
+"how": "german christmas eve classic"
+},
+{
+"typed": "dinner for one",
+"how": "same procedure as every year"
+},
+{
+"typed": "tischlein deck dich",
+"how": "fairy tale table, always full"
+}
+],
+"words": [
+"come down and eat with us, there's enough",
+"today you eat and we watch",
+"what looked the best? i'll get you that"
+]
+}
+]

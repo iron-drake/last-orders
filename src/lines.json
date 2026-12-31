@@ -1,0 +1,1167 @@
+{
+ "inn": [
+  "The bell in the tower has to ring at midnight, or {old_year} stays. The bell ringer has a cold. So you go. Take the cat, tonight it talks.",
+  "At midnight somebody has to ring the bell in the tower, or {old_year} stays. Our bell ringer is in bed with tea. You have shoes on, so it is you. Take the cat, tonight it talks."
+ ],
+ "inn_ask": [
+  "The door is full of snow. Write anything on a strip, and my doll delivers it. There are only {strips} strips. Over the snow, under it or through the air: how do you get out?",
+  "But the snow is up to the roof. My doll delivers whatever you write on a strip, and I have {strips} strips. Over it, under it, through the air: how do you get out?"
+ ],
+ "inn_hint": [
+  "The snow is up to the roof. We go over it, under it or through the air. You decide, I only complain.",
+  "Something that digs, something that flies, something hot, or something with a big engine.",
+  "Everybody orders a shovel. Nobody ever orders a door."
+ ],
+ "inn_over": [
+  "You are outside. Cold air, a lot of stars, and far away on the hill the tower.",
+  "Then you stand in the snow, under more stars than you have ever seen. Far away on the hill is the tower."
+ ],
+ "inn_under": [
+  "You climb down into the dark. Old stones, old barrels, an old smell. In that direction must be the tower.",
+  "Under the inn is an old tunnel. It smells of wine and of 280 years. Somewhere at its end must be the tower."
+ ],
+ "inn_air": [
+  "The roof gets smaller and smaller. The cat holds on to your sleeve and says nothing. That is new.",
+  "Below you the inn becomes a small light. The cat has all its claws in your coat and says that this is only for your safety."
+ ],
+ "inn_door": [
+  "You open the door, and behind it stands the tower. The cat pretends that it expected this."
+ ],
+ "field": [
+  "In the middle of the path sits a wolf, a big one, and looks down at you along its nose.",
+  "The path goes around a corner, and behind the corner sits a wolf. It fills the path completely.",
+  "Something big sits on the path and does not move. It is not a rock, rocks do not have ears. It is a wolf."
+ ],
+ "field_ask": [
+  "It lets nobody pass. We can give it what it needs, that takes two things. Or we scare it, that takes one, but then we walk. What do you order?"
+ ],
+ "field_likes": [
+  "The wolf lies down and lets you climb onto its back. It knows a shortcut, right up into the tower.",
+  "“Get on,” says the look of the wolf. It runs so fast that the cat closes its eyes, and it stops only under the bell."
+ ],
+ "field_fears": [
+  "The wolf is gone, and so is the only one who knew the shortcut. You walk through deep snow to the foot of the tower.",
+  "The path is free. You walk, and you walk, and you walk. The cat counts every step aloud. Then you stand at the foot of the tower."
+ ],
+ "tunnel": [
+  "Something glows in the dark. It is a ghost with a big moustache: the first bell ringer of the tower. He plays cards with himself, and he is losing.",
+  "In the middle of the tunnel floats a ghost in an old uniform. He was the first bell ringer here. Dead since 1743, bored since 1744."
+ ],
+ "tunnel_ask": [
+  "He lets nobody pass. We can give him what he needs, that takes two things. Or we scare him, that takes one, but then the light is gone, too. What do you order?"
+ ],
+ "tunnel_likes": [
+  "The ghost claps his hands, without a sound. Then he shows you his secret stairs. They end right under the bell.",
+  "“For friends,” says the ghost and pushes a stone. Behind it are stairs that nobody has used since 1743. They lead right up to the bell."
+ ],
+ "tunnel_fears": [
+  "The ghost goes through the wall and takes the light with him. You find the way out with your hands. Above you stands the tower.",
+  "It is dark. You follow the cat, and the cat follows its nose. Then you feel snow again, and in front of you stands the tower."
+ ],
+ "sky": [
+  "High above the roofs a cloud has a face. It is the North Wind. He puffs up his cheeks and blows you back.",
+  "A cloud turns around, and it has a beard. The North Wind takes a deep breath and blows you back to where you came from."
+ ],
+ "sky_ask": [
+  "He lets nobody pass. We can give him what he needs, that takes two things. Or we bring something that is stronger than wind, that takes one, but then we fall. Quickly, please. What do you order?"
+ ],
+ "sky_likes": [
+  "The North Wind laughs until his beard drips. He takes you in his big cold hand and puts you down right under the bell.",
+  "“Hold on to your hats,” says the North Wind. He carries you up, more carefully than he has ever carried anything, and puts you down under the bell."
+ ],
+ "sky_fears": [
+  "The North Wind flies away. Without wind you fall, down to the foot of the tower. The snow there is soft. The cat says it is not.",
+  "The wind is gone. For a moment you stand in the air, and then you do not. You land in the snow at the foot of the tower, all of you, and the cat on top."
+ ],
+ "foot": [
+  "The tower. Its door is frozen shut, and a note on it says: back in January. High above your head, one small window stands open.",
+  "You stand at the foot of the tower. The door has more ice than wood. Far above it, somebody has forgotten to close a window."
+ ],
+ "foot_ask": [
+  "Through the door or up to the window. I could jump, of course. I do not want to. What do you order?"
+ ],
+ "foot_hint": [
+  "Something that opens, breaks or melts a door. Or something tall.",
+  "How do people get into a house without a key? Do not look at me like that.",
+  "The window is open. It is only very high."
+ ],
+ "foot_up": [
+  "You climb in through the window. The cat is already there and asks where you have been."
+ ],
+ "foot_through": [
+  "The door gives up. Behind it wait 199 steps. The cat counts them aloud and complains about every single one."
+ ],
+ "belfry": [
+  "Under the bell sits an old man in a long coat full of calendar pages. It is {old_year}, the Old Year. He sits on the bell rope and holds on to it with both hands.",
+  "At the top somebody is waiting: a thin old man with a hat that says {old_year}. He sits on the bell rope, and he does not look as if he wants to leave."
+ ],
+ "belfry_ask": [
+  "He does not want to go. We can give him what he needs, that takes two things. Or we throw him out, that takes one, but he will take the rope with him. What do you order?"
+ ],
+ "belfry_fears": [
+  "The Old Year runs down the stairs, with {thing} right behind him, saying sorry all the way. The rope is gone, and the clapper, too. Now the bell is only a very big cup.",
+  "The Old Year is gone, and the rope with him, and the clapper, just to be mean. Far below one can hear {thing}, asking if everything is all right."
+ ],
+ "bell_ask": [
+  "No rope, no clapper, and midnight does not wait. Something has to hit it, shake it or shout at it. What do you order?"
+ ],
+ "bell_hint": [
+  "Hit it. With anything hard. I have seen it done with a frozen fish.",
+  "Something heavy, something strong or something terribly loud."
+ ],
+ "first_miss": [
+  "That did not help. But it climbs into your bag and comes along. You never know.",
+  "Wrong place for it. It goes into the bag, maybe it fits somewhere else. That is free."
+ ],
+ "miss": [
+  "Good. Now there are more of us, and we are still here.",
+  "I carry nothing. Just so that you know.",
+  "That was a whole strip. It is gone now.",
+  "I would have ordered tuna.",
+  "Read it aloud before you send it. That helps.",
+  "Nice. And now something that works?",
+  "I have seen worse ideas. Not many.",
+  "It is trying. That counts at school, not here.",
+  "Mira would have a word for this. Not a nice one.",
+  "The doll is laughing. It has no mouth, but I can hear it."
+ ],
+ "last_strip": [
+  "That is the last strip. No pressure.",
+  "One strip left. Think first. Or do not think at all, that also worked once."
+ ],
+ "empty": [
+  "No strips left. But we still have all this stuff. Try some of it.",
+  "That was the last strip. Look into the bag, maybe something in there wants to help."
+ ],
+ "talk": [
+  "Nice talk. But my paws are getting cold. What do you order?",
+  "You can say what you like here. It only does not open any doors.",
+  "I like listening. It is almost like sleeping."
+ ],
+ "unclear": [
+  "I cannot read that. The doll cannot read that. Write it again.",
+  "Is that a thing, or did somebody walk over the keys? It was not me."
+ ],
+ "foreign": [
+  "The doll reads only English. It says it is sorry, but it does not look sorry."
+ ],
+ "japanese": [
+  "人形は英語しか読めません。すみませんが、英語で書いてください。 The doll reads only English."
+ ],
+ "twice": [
+  "We had that already. It has done its part and gone home.",
+  "Again? The doll never writes the same word twice, it is an artist."
+ ],
+ "no_god": [
+  "No gods, no genies, no other dolls. It does not work with the competition.",
+  "The doll shakes its head. It does not deliver anybody who is above it.",
+  "It has asked up there. Nobody has time tonight."
+ ],
+ "no_strips": [
+  "Nice try. Strips are the one thing it does not deliver.",
+  "The doll has read that twice. No."
+ ],
+ "no_all": [
+  "That does not fit on one strip. Choose one thing.",
+  "Too big. The doll has one eye on you. One thing, please."
+ ],
+ "no_end": [
+  "The doll does not deliver the end of the world. Not on a holiday.",
+  "That would also be the end of the soup. No.",
+  "Too big, too loud, and Mira would have to clean up. No."
+ ],
+ "no_cruel": [
+  "The doll has turned its back to you. Not that.",
+  "No. Something else, please. There are guests."
+ ],
+ "there": [
+  "There it is: {thing}.",
+  "The doll delivers: {thing}."
+ ],
+ "machine": [
+  "I run on fish and stubbornness.",
+  "There is a small machine in there that does my voice. It does its best."
+ ],
+ "win_kind_title": [
+  "You ring it together",
+  "He goes home"
+ ],
+ "win_kind": [
+  "Twelve strokes, one for every month, and the Old Year has counted aloud. Now he puts on his hat, takes {thing} and goes down the stairs. It is {new_year}.",
+  "Twelve strokes, and the whole valley has heard them. The Old Year has counted along, from January to December. At the door he turns around once more, with {thing}, and waves. It is {new_year}."
+ ],
+ "win_rough_title": [
+  "Rung with {thing}"
+ ],
+ "win_rough": [
+  "The bell has rung so loud that the snow falls off every roof in the valley. It is {new_year}. Down on the stairs the Old Year says a word that is on no calendar.",
+  "Twelve strokes, without a rope and without a clapper. Nobody will believe that. It is {new_year}, and far below the Old Year goes home without saying goodbye."
+ ],
+ "win_boom_title": [
+  "The bell is in the pond now"
+ ],
+ "win_boom": [
+  "It rings. Once, very loud, on its way down. It is {new_year}. The bell lies in the pond, the fish are awake, and the tower has a nice view in all directions."
+ ],
+ "lose_inn_title": [
+  "Snowed in"
+ ],
+ "lose_inn": [
+  "The snow stays, and so do you. Behind the windows midnight passes without a sound. It is 32 December {old_year}. Mira puts one more bowl on the counter. There is soup until March."
+ ],
+ "lose_field_title": [
+  "You have a wolf now"
+ ],
+ "lose_field": [
+  "The wolf sighs, lies down on your feet and falls asleep. It is warm, but midnight passes without a bell. It is 32 December {old_year}, and you have a wolf."
+ ],
+ "lose_tunnel_title": [
+  "The ghost deals the cards"
+ ],
+ "lose_tunnel": [
+  "The ghost deals the cards. You win twice, he wins the year. No bell rings, and it is 32 December {old_year}. He asks if you have time tomorrow. Every day is tomorrow now."
+ ],
+ "lose_sky_title": [
+  "Back through the chimney"
+ ],
+ "lose_sky": [
+  "The North Wind blows you in a big circle, back into the chimney of the inn. Midnight passes without a sound. It is 32 December {old_year}. The view was nice, says the cat, with black ears."
+ ],
+ "lose_foot_title": [
+  "Back in January"
+ ],
+ "lose_foot": [
+  "You knock. Nobody is back before January, and January does not come. It is 32 December {old_year}. Mira brings soup to the foot of the tower, and a second pair of socks."
+ ],
+ "lose_belfry_title": [
+  "He stays"
+ ],
+ "lose_belfry": [
+  "The Old Year makes himself comfortable and begins to tell you about January. All of it, day by day. Midnight passes. It is 32 December {old_year}, and he has only reached the ninth."
+ ],
+ "lose_bell_title": [
+  "Pock"
+ ],
+ "lose_bell": [
+  "You hit the bell with your bare hand. It says: pock. Midnight has not heard it. It is 32 December {old_year}, and your hand hurts."
+ ],
+ "ideas": [
+  "a mole with a helmet",
+  "a polite dragon",
+  "200 hamsters",
+  "a hair dryer",
+  "a hot air balloon",
+  "my uncle with a shovel",
+  "a snow plough",
+  "a flying carpet",
+  "an elephant on skis",
+  "a drill",
+  "a dog sledge",
+  "a jetpack",
+  "an igloo builder",
+  "a barbecue",
+  "a rubber boat",
+  "a catapult"
+ ],
+ "inn_still": [
+  "A moment later it snows again, and everything is as before.",
+  "The snow does not take it personally. It stays.",
+  "Then the snow closes the hole, as if nothing had happened."
+ ],
+ "field_still": [
+  "Then the wolf sits down again, right in the middle of the path.",
+  "The wolf yawns. It is still in the way.",
+  "The wolf looks at the moon until you have finished."
+ ],
+ "tunnel_still": [
+  "Then the ghost goes back to his cards.",
+  "The ghost sighs, without any air. He stays where he is.",
+  "The ghost says something polite and does not move."
+ ],
+ "sky_still": [
+  "Then the North Wind takes a deep breath, and you are back where you were.",
+  "The North Wind shrugs, and that alone blows you back.",
+  "The North Wind looks past you, as if you were a small cloud."
+ ],
+ "foot_still": [
+  "Then the door freezes shut again. It is very quick.",
+  "The door stays shut. It has time until January."
+ ],
+ "belfry_still": [
+  "The Old Year sits down again, harder than before.",
+  "The Old Year looks the other way. He stays.",
+  "The Old Year waits until it is over. He has had practice, all year long."
+ ],
+ "bell_still": [
+  "The bell itself says nothing.",
+  "The bell stays silent, like an uncle after dinner."
+ ],
+ "verbs": [
+  "The doll delivers things, not verbs. What could do that for us?",
+  "Good plan. And with what? The doll needs a thing.",
+  "I am a cat, I do not do plans. Order something that does it."
+ ],
+ "no_real": [
+  "The doll does not deliver people who have not been asked. It was sued once.",
+  "That person is busy tonight. The doll has checked. Something else, please."
+ ],
+ "party": [
+  "Happy new year. The doll has a new roll of paper, so order whatever you like. Nothing has to make sense any more.",
+  "{new_year}, and everybody is here. The doll has found a whole box of strips. Order as much as you want, I will clean up in February."
+ ],
+ "party_hint": [
+  "You do not have to solve anything now. Order something nice. Or something stupid."
+ ],
+ "bell_1743": [
+  "1743, it says on the bell. The first man who rang it is still down in the tunnel under the snow. It was a little too loud for him.",
+  "The bell is from 1743. So is the ghost in the tunnel, he was the first to ring it. Go under the snow one day and say hello, he never has visitors."
+ ],
+ "bell_1743_met": [
+  "1743, you see? That was his bell. He rang it once, and it was a little too loud for him.",
+  "There it is, 1743. That is the bell of our ghost. He was the first to ring it, and he stood too close."
+ ],
+ "win_perfect_title": [
+  "Not one wrong order"
+ ],
+ "win_perfect": [
+  "Twelve strokes, and the Old Year has hummed along. He goes down the stairs with {thing} and takes two steps at a time. The doll counts its strips: not one was wasted. It is {new_year}, and the new one is very small and very loud.",
+  "The bell is still humming when the Old Year says goodbye, first to you, then to the cat, then to {thing}, which he takes along. The doll looks for a mistake in your orders and finds none. It is {new_year}."
+ ],
+ "half_ask": [
+  "That was half of it. And now? What do you order?",
+  "It works. One more. What do you order?",
+  "Halfway. Listen to {him}, and then order something.",
+  "Good. I did not expect that. What do you order?"
+ ],
+ "miss_free": [
+  "That did not work either. At least it was free.",
+  "It has tried. It goes back into the bag.",
+  "No. But it cost nothing, so I say nothing."
+ ],
+ "all_gone": [
+  "And that was the last strip, and there is nothing left that could help. I can hear midnight.",
+  "No strips, no bag, no idea. I can hear midnight coming."
+ ],
+ "bell_1743_tunnel": [
+  "1743, that is his year. The bell up in the tower is just as old. He was the first to ring it, and he still talks about it."
+ ],
+ "is_hungry": [
+  "hungry"
+ ],
+ "is_cold": [
+  "cold"
+ ],
+ "is_lonely": [
+  "lonely"
+ ],
+ "is_bored": [
+  "bored"
+ ],
+ "is_curious": [
+  "curious what has happened since 1743"
+ ],
+ "is_proud": [
+  "sad that nobody honours him"
+ ],
+ "is_nose": [
+  "longing for the smell of good food"
+ ],
+ "is_hoarse": [
+  "hoarse"
+ ],
+ "is_forgotten": [
+  "afraid that everybody forgets him"
+ ],
+ "is_unthanked": [
+  "waiting for a thank-you"
+ ],
+ "is_tired": [
+  "tired"
+ ],
+ "is_longing": [
+  "dreaming of a holiday by the sea"
+ ],
+ "hint_hungry": [
+  "Hungry. I do not know how one could say it more clearly.",
+  "Something to eat. Not me."
+ ],
+ "hint_cold": [
+  "Cold is easy. What do you do when you are cold?",
+  "Something warm. A coat, a blanket, a hot soup. You have been cold before, I hope."
+ ],
+ "hint_lonely": [
+  "Lonely. That needs somebody, or something for the heart. Sometimes a few nice words are enough.",
+  "Who is alone needs company. I am not available."
+ ],
+ "hint_bored": [
+  "Bored. Something to play with, something to listen to, something to laugh about.",
+  "What do you do on a Sunday when it rains? Something like that."
+ ],
+ "hint_curious": [
+  "He has missed everything since 1743. Show him something new, or give him something to read.",
+  "He wants news. All of it."
+ ],
+ "hint_proud": [
+  "He would like to be honoured. A medal, a crown, a stone with his name. Men are like that.",
+  "Nobody has ever said that he was good at his job. You could. Or you order something that shines."
+ ],
+ "hint_nose": [
+  "He cannot eat any more, but he can still smell. So order something that smells good.",
+  "Something from a kitchen. For his nose."
+ ],
+ "hint_hoarse": [
+  "He has a sore throat. What did your grandmother give you for that?",
+  "Something to drink, something sweet, something for the throat."
+ ],
+ "hint_forgotten": [
+  "He is afraid that nobody will remember him. What helps you to remember?",
+  "Photos, books, monuments. Or you simply tell him that you will not forget him."
+ ],
+ "hint_unthanked": [
+  "Nobody has said thank you. You could do that, it costs nothing. Or order something that says it.",
+  "What do people get when they have done a good job?"
+ ],
+ "hint_tired": [
+  "His feet hurt. A chair, a bed, slippers. I am an expert on this subject.",
+  "He has been on his feet for twelve months. Let him sit down."
+ ],
+ "hint_longing": [
+  "He wants to see the world. How do people get to the sea?",
+  "He dreams of a journey. I do not understand it, there is a sofa at home."
+ ],
+ "field_hungry": [
+  "Its stomach says something. The wolf pretends that it was the snow.",
+  "It looks at your sandwich. You do not have a sandwich. It looks anyway."
+ ],
+ "field_cold": [
+  "There is ice in its fur, and it shivers when it thinks that nobody is looking.",
+  "Its teeth are chattering. It says that this is just how wolves smile."
+ ],
+ "field_lonely": [
+  "Somewhere far away other wolves howl. This one does not answer. Nobody has called it.",
+  "Next to it in the snow is a second place, nice and flat. Nobody is sitting there."
+ ],
+ "field_bored": [
+  "It has already counted all the trees. Twice.",
+  "It has rolled a snowball, all alone, and looks at it. The snowball does not do anything."
+ ],
+ "field_ask_later": [
+  "You know how this works. Look at it, and then order something.",
+  "A wolf, but not the wolf from last time. Look closely.",
+  "Every wolf has its own problems. What do you order?"
+ ],
+ "field_met_hungry": [
+  "The wolf licks its lips, and then your hand, by mistake.",
+  "It is gone in one bite. The wolf looks under your shoe if there is more."
+ ],
+ "field_met_cold": [
+  "The wolf stops shivering. A small white cloud comes out of its nose.",
+  "The wolf gets warm, and the snow around it melts in the shape of a wolf."
+ ],
+ "field_met_lonely": [
+  "The wolf moves a little to the side, so that there is room for two.",
+  "The wolf wags its tail, once, and looks around if anybody has seen it."
+ ],
+ "field_met_bored": [
+  "The wolf jumps around like a puppy. Then it remembers that it is a wolf, and sits down very straight.",
+  "For a whole minute the wolf forgets to look dangerous."
+ ],
+ "field_said_lonely": [
+  "Nobody has ever said that to the wolf. It moves a little to the side, so that there is room for two."
+ ],
+ "field_said_bored": [
+  "The wolf puts its head on one side. Then it runs around you, three times, and the snow flies up to your ears."
+ ],
+ "field_scared": [
+  "The wolf looks at {thing}, then at you, then at its own tail. The tail is already running.",
+  "The wolf remembers an appointment. In another forest.",
+  "The wolf says something like “eep” when it sees {thing}. It will never admit that."
+ ],
+ "field_told": [
+  "The wolf puts one paw on {thing}, very carefully.",
+  "The wolf walks around {thing} and pretends that it does not care.",
+  "The wolf sniffs at {thing} for a long time. That is its way of reading."
+ ],
+ "field_listens": [
+  "The wolf turns one ear in your direction. The other ear stays at work.",
+  "The wolf listens. It understands everything, but it only speaks wolf.",
+  "The wolf looks at you as if you were going to say something important now."
+ ],
+ "field_pass": [
+  "You take one step to the left. The wolf takes one step to the left. You both do that for a while.",
+  "The wolf does not move. It has a very large bottom, and it is sitting on the only path."
+ ],
+ "field_scare_hint": [
+  "If you do not want to be nice, scare it. Something loud, burning or very big. But then we walk."
+ ],
+ "tunnel_bored": [
+  "“Do you know how often one can play cards against oneself?” he asks. “One hundred and two thousand times. I have lost most of them.”",
+  "“Finally!” he says. “Do something. Anything. I have been looking at this wall since 1744.”"
+ ],
+ "tunnel_lonely": [
+  "“My first visitor in 280 years!” he says. “You cannot go now. Everybody always goes.”",
+  "“Stay a little,” he says. “Nobody ever stays. The last one was a mole, and he only wanted to pass.”"
+ ],
+ "tunnel_curious": [
+  "“What has happened since 1743?” he asks. “Begin at the beginning. And do not leave anything out.”",
+  "“Is there anything new?” he asks. “I still know how the king is. Not well.”"
+ ],
+ "tunnel_proud": [
+  "“I was the first who rang the bell,” he says. “There should be a stone with my name. There is no stone.”",
+  "“Eleven people came to my funeral,” he says. “Nine of them were musicians.”"
+ ],
+ "tunnel_nose": [
+  "“I cannot eat any more,” he says. “But I can still smell. In 280 years nobody has thought of that.”",
+  "“The last thing I smelled was cabbage,” he says. “That was in 1743. One should not end with cabbage.”"
+ ],
+ "tunnel_ask_later": [
+  "You have heard him. What do you order?",
+  "He talks a lot today. Listen, and then order something.",
+  "Ghosts say what they want. That is the nice thing about them."
+ ],
+ "tunnel_met_bored": [
+  "The ghost wins, for the first time since 1744. He wants to have it in writing.",
+  "The ghost laughs so loud that dust falls from the ceiling. He apologizes to the dust."
+ ],
+ "tunnel_met_lonely": [
+  "The ghost shakes hands with everybody. It feels like a cold draft, but a friendly one.",
+  "The ghost tells his whole life. It takes two minutes. He tells it again."
+ ],
+ "tunnel_met_curious": [
+  "“Unbelievable,” says the ghost, again and again. “And I was dead the whole time!”",
+  "The ghost wants to know if there is still war. You say something nice about dentists instead."
+ ],
+ "tunnel_met_proud": [
+  "The ghost is so proud that he shines twice as bright. Now one can see the whole tunnel. It is not very tidy.",
+  "The ghost stands to attention. His moustache does, too."
+ ],
+ "tunnel_met_nose": [
+  "The ghost closes his eyes and breathes in. He does not have to breathe, he does it only for this.",
+  "“Ah,” says the ghost, and then he says nothing for a very long time."
+ ],
+ "tunnel_said_bored": [
+  "“You want to play? With me?” The ghost deals the cards before you can change your mind. You lose. He is very happy."
+ ],
+ "tunnel_said_lonely": [
+  "The ghost has to blow his nose. It goes through his hand. “Nobody has said that to me since I died,” he says."
+ ],
+ "tunnel_said_curious": [
+  "“No!” says the ghost. “Really?” He wants to hear it again, but slower."
+ ],
+ "tunnel_said_proud": [
+  "“Say that again,” says the ghost, “but louder. The mole next door should hear it.”"
+ ],
+ "tunnel_scared": [
+  "The ghost sees {thing} and turns pale. For a ghost that means something.",
+  "The ghost pulls his cap over his eyes when he sees {thing}. It does not help, one can see through the cap.",
+  "“Not that!” calls the ghost. One should think that somebody who is dead is braver."
+ ],
+ "tunnel_told": [
+  "I have not seen anything like that in 280 years.",
+  "My hand goes through it. But it is a very nice thing to put a hand through.",
+  "I would have to sit down now, if I could sit."
+ ],
+ "tunnel_talks": [
+  "In my time people took off their hat first. But go on.",
+  "I will think about that. I have time.",
+  "You talk fast. Everybody talks so fast now."
+ ],
+ "tunnel_pass": [
+  "You try to walk through him. That works, but it is cold and impolite, and afterwards he stands in front of you again.",
+  "“Already?” says the ghost and floats exactly where you want to go."
+ ],
+ "tunnel_scare_hint": [
+  "Ghosts do not like bright light, priests and vacuum cleaners. If you do not want to be nice."
+ ],
+ "sky_cold": [
+  "“Everybody says: close the door, it is so cold,” he howls. “Has anybody ever asked if I am cold?”",
+  "He sneezes, and three icicles fall out of his beard. His nose is red, and it is not from laughing."
+ ],
+ "sky_bored": [
+  "“What are you doing tonight?” he asks. “I am blowing. I always blow. It was fun for the first million years.”",
+  "“Look,” he says and turns all the weathercocks in the valley at once. Nobody looks. He sighs."
+ ],
+ "sky_lonely": [
+  "“Wherever I come, everybody goes inside,” he says. Somewhere below a door closes.",
+  "“Stay up here,” he says. “Everybody always wants to go down again. I do not understand it.”"
+ ],
+ "sky_hoarse": [
+  "“Hooo,” he says, and then he coughs. He has been blowing since October, and his throat hurts.",
+  "He wants to howl, but only a small squeak comes out. He looks around if somebody has heard it."
+ ],
+ "sky_ask_later": [
+  "You have heard him. Order something, before my ears fly off.",
+  "I would like to go down again soon. What do you order?",
+  "Weather with feelings. Wonderful. What do you order?"
+ ],
+ "sky_met_cold": [
+  "The North Wind gets a warm nose. It drips on a village.",
+  "“Oh,” says the North Wind. “So that is warm.” For the first time in years it stops snowing somewhere."
+ ],
+ "sky_met_bored": [
+  "The North Wind plays, and for a moment all the chimneys in the valley whistle the same song.",
+  "The North Wind laughs until two clouds fall out of him. Now they want to play, too."
+ ],
+ "sky_met_lonely": [
+  "The North Wind puts a very big, very careful arm around all of you. Only one hat is lost.",
+  "“Friends,” says the North Wind. He says it a few times, to see how it sounds."
+ ],
+ "sky_met_hoarse": [
+  "The North Wind clears his throat. Far away a cow falls over, but he sounds much better.",
+  "He swallows, tries a small howl, and then a big one. “I am back!” he calls. Three windows open and close again."
+ ],
+ "sky_said_bored": [
+  "“You want to play with me?” The North Wind blows your hat to the next village and brings it back. He finds this a very good game."
+ ],
+ "sky_said_lonely": [
+  "The North Wind stops blowing for a moment. “Nobody has ever said that to weather,” he says."
+ ],
+ "sky_scared": [
+  "The North Wind holds his breath when he sees {thing}. That has never happened before.",
+  "The North Wind sees {thing} and becomes a very small wind.",
+  "“I think somebody is calling me,” says the North Wind and looks away from {thing}. Nobody has called."
+ ],
+ "sky_told": [
+  "I will blow it once around the church and think about it.",
+  "That is small. Everything is small from up here.",
+  "Nobody has ever brought me something. I do not know where one puts it."
+ ],
+ "sky_talks": [
+  "What? You have to speak up, it is windy here.",
+  "I have heard better things. But not from so close.",
+  "Hm. I will think about it until the next storm."
+ ],
+ "sky_pass": [
+  "You try to fly past. He breathes out, and you are back where you were.",
+  "“Nobody gets past me,” he says. “That is the only thing I am good at.”"
+ ],
+ "sky_scare_hint": [
+  "Something that is stronger than wind works, too. But then we fall. I always land on my feet, and you?"
+ ],
+ "belfry_forgotten": [
+  "“Tomorrow you will all have forgotten me,” he says. “So there is no tomorrow.”",
+  "“Do you still know what you did in February?” he asks. “You see. That was me, too.”"
+ ],
+ "belfry_unthanked": [
+  "“Twelve months,” he says. “Every single day. And nobody has said thank you.”",
+  "“Twelve months ago you had fireworks for me,” he says. “And now nobody even says goodbye.”"
+ ],
+ "belfry_tired": [
+  "“My feet hurt,” he says. “365 days, all of them on foot. And then 199 steps.”",
+  "He tries to stand up, says “oh” and sits down again. It has been a long year for his back."
+ ],
+ "belfry_longing": [
+  "“I have never seen the sea,” he says. “I was always only here. And now it is supposed to be over?”",
+  "“Everybody went on holiday this year,” he says. “I had to be everywhere on the 31st.”"
+ ],
+ "belfry_lonely": [
+  "“At midnight everybody hugs everybody,” he says. “I have never seen that. I am always already gone.”",
+  "“The new one gets a party,” he says. “Do you know who comes to see the old one? You. And a cat.”"
+ ],
+ "belfry_hungry": [
+  "“All year long I have watched other people eat,” he says. “Christmas was the worst.”",
+  "His stomach says something. “That was October,” he says. “I missed lunch in October.”"
+ ],
+ "belfry_ask_later": [
+  "You have heard him. What do you order?",
+  "Every year the same. And every year something else. What do you order?",
+  "I like him. Do not tell him. What do you order?"
+ ],
+ "belfry_met_forgotten": [
+  "The Old Year looks at it for a long time. “So I was really here,” he says.",
+  "The Old Year finds himself in it, somewhere in the middle of May. He looks younger there."
+ ],
+ "belfry_met_unthanked": [
+  "The Old Year becomes red under his beard. “That was not necessary,” he says. It was very necessary.",
+  "The Old Year shows it to the bell, to the cat and to a pigeon. “For me,” he says each time."
+ ],
+ "belfry_met_tired": [
+  "The Old Year sighs like an old door. His shoes fall off, first one, then the other.",
+  "“Oh,” says the Old Year, and all his bones say it with him."
+ ],
+ "belfry_met_longing": [
+  "The Old Year closes his eyes. “I can hear the waves,” he says. It is only the snow on the roof, but nobody tells him.",
+  "“So that is what it looks like,” says the Old Year. He asks if one has to bring a towel."
+ ],
+ "belfry_met_lonely": [
+  "The Old Year does not know where to put his hands. Then he finds out how it works.",
+  "The Old Year moves to the side. There is room for two on the rope, and he has never known that."
+ ],
+ "belfry_met_hungry": [
+  "The Old Year eats, and it becomes quiet, as it does when something tastes good. There is a little of it in his beard now.",
+  "“January to December,” says the Old Year with his mouth full, “and nobody has told me about this.”"
+ ],
+ "belfry_said_forgotten": [
+  "“Say that again,” says the Old Year. You say it again. He does not cry. Old Years do not cry, it is only the wind."
+ ],
+ "belfry_said_unthanked": [
+  "The Old Year looks at his shoes. “You are welcome,” he says. He has practised it since January, and nobody has ever needed it."
+ ],
+ "belfry_said_lonely": [
+  "The Old Year looks at you, to see if you mean it. You mean it. He moves to the side, and there is room for two."
+ ],
+ "belfry_scared": [
+  "The Old Year looks at {thing}, and his hat jumps up all by itself.",
+  "“Help!” calls the Old Year. “And in December I thought that the worst was over!”",
+  "The Old Year sees {thing} and becomes faster than he was all year."
+ ],
+ "belfry_told": [
+  "In March I would have needed that.",
+  "Nobody gave me anything like that in twelve months.",
+  "I will put it next to the other things that I do not understand."
+ ],
+ "belfry_talks": [
+  "I am too old for this conversation. I am 365.",
+  "You sound like September. September also always talked.",
+  "I will think about it. Tomorrow. Oh."
+ ],
+ "belfry_pass": [
+  "You pull at the rope. The Old Year pulls back. He is stronger than he looks, he has carried twelve months.",
+  "“No,” says the Old Year. Even with his eyes closed he holds the rope with both hands."
+ ],
+ "belfry_scare_hint": [
+  "You can also throw him out, that needs only one thing. But he will take the rope with him, I know him."
+ ],
+ "belfry_fears_thing": [
+  "The Old Year runs down the stairs. He takes the rope with him, and the clapper, and {thing}, just to be mean. Now the bell is only a very big cup."
+ ],
+ "bell_ask_later": [
+  "No rope, no clapper. You know what a bell wants. What do you order?",
+  "It hangs there and says nothing. What do you order?",
+  "It is a bell. It wants to be hit. What do you order?"
+ ],
+ "foot_ask_later": [
+  "Cold feet, and nobody at home. What do you order?",
+  "There is always a way into a house. I am a cat, I know that. What do you order?",
+  "I will wait here until you have an idea. What do you order?"
+ ],
+ "inn_over_how": [
+  "The snow sees {thing} coming and moves aside.",
+  "With {thing} you get through the snow, somehow. Nobody can explain it afterwards.",
+  "{thing} makes a way, and you and the cat walk behind it as if you had paid for it.",
+  "The snow does its best. Against {thing} it has no chance."
+ ],
+ "inn_under_how": [
+  "{thing} disappears into the snow, and behind it there is a hole, just big enough for you and a proud cat.",
+  "{thing} finds the old cellar door that nobody has thought of.",
+  "A lot of snow flies into the room. Then there is a tunnel, and Mira needs a broom."
+ ],
+ "inn_air_how": [
+  "With {thing} you go up, through the hole where the chimney smoke goes. The cat is black now.",
+  "Mira opens the roof window. “Close it behind you,” she says, and then you are in the air.",
+  "{thing} lifts you up as if you weighed nothing. The cat weighs something, it says, but that is only fur."
+ ],
+ "inn_door_how": [
+  "You put {thing} against the wall, and it opens.",
+  "{thing} leads somewhere else. Nobody has ever thought of that."
+ ],
+ "foot_up_how": [
+  "With {thing} you get up, higher and higher, past two pigeons who are asleep.",
+  "{thing} brings you up to the window. Do not look down. The cat looks down.",
+  "It takes three tries and one very bad word from the cat, and then you hold on to the window."
+ ],
+ "foot_through_how": [
+  "{thing} against the door: the ice says crack, and then the wood does.",
+  "The door has held for 280 years. It holds for three seconds more.",
+  "{thing} does it on the second try. The note “back in January” flies away."
+ ],
+ "bell_rings_how": [
+  "{thing} takes a good run at the bell.",
+  "You count to three. {thing} starts at two.",
+  "{thing} does exactly what one should never do in a tower."
+ ],
+ "works": [
+  "It works. Do not ask how."
+ ],
+ "from_bag": [
+  "{thing} gets a second chance.",
+  "{thing} comes out of the bag, a little crumpled.",
+  "{thing} again. It has prepared itself this time.",
+  "{thing} has waited in the bag for this moment."
+ ],
+ "nice_but": [
+  "A nice present. But {he} is {needs}, and it does not help against that.",
+  "{he} likes it. But {he} is {needs}, and that has not changed.",
+  "That was kind. It is only not what {he} needs. {he} is {needs}.",
+  "{he} is happy about it for a moment. Then everything is as before.",
+  "A good present. For somebody else, or for another day.",
+  "{he} puts it carefully aside. That was not it, and {he} is too polite to say so."
+ ],
+ "but_still": [
+  "But {he} is still {need}, and {he} stays where {he} is.",
+  "It could be over now, if {he} was not still {need}."
+ ],
+ "words_count": [
+  "That did not cost a strip. Nice words never do.",
+  "Free of charge. Remember that.",
+  "And that was free. The doll has counted its strips, none is missing."
+ ],
+ "strip_back": [
+  "The doll has already eaten the strip. I told it that you did not mean it. It is still chewing.",
+  "Complaints are open on Tuesdays, from ten to ten past ten.",
+  "No refunds. That is on the back of the strip, very small."
+ ],
+ "name_cat": [
+  "I am the cat. Mira calls me Cat. We did not think about it for long."
+ ],
+ "name_field": [
+  "It is a wolf. It has a name, but only other wolves can say it.",
+  "I have asked it. It said something with a lot of O in it."
+ ],
+ "name_tunnel": [
+  "“My name? Nobody has asked since 1743. Give me a moment. It began with an H.”"
+ ],
+ "name_sky": [
+  "“North. My mother was a draft, and my father was a storm at sea.”"
+ ],
+ "name_belfry": [
+  "“{old_year}. It is written on my hat. I had it made in January, when I was still somebody.”"
+ ],
+ "name_mira": [
+  "Mira. This is my inn, that is my doll, and that was my soup."
+ ],
+ "cat_talks": [
+  "I have heard you. I have only decided not to say anything about it.",
+  "I am eleven years old, and nobody has ever asked me that.",
+  "That is a question for a dog.",
+  "Ask me again when my paws are warm.",
+  "Maybe. But without me.",
+  "I could answer that. But who would look mysterious then?"
+ ],
+ "mira_talks": [
+  "I have an inn full of snow and a doll with one eye. One thing after the other.",
+  "My mother always said: first the snow, then the talking.",
+  "That may be. But the bell does not ring by itself."
+ ],
+ "after_field_likes": [
+  "Down in the snow the wolf is waiting. It has decided that you should not walk home alone.",
+  "Outside a wolf howls along, and it is nearly in tune."
+ ],
+ "after_field_fears": [
+  "Somewhere in the forest a wolf tells everybody that it was not afraid."
+ ],
+ "after_tunnel_likes": [
+  "Deep under the snow a ghost deals the cards for tomorrow, for two.",
+  "Under the snow somebody claps his hands, without a sound."
+ ],
+ "after_tunnel_fears": [
+  "Under the snow a ghost comes back out of his wall, very carefully, and picks up his cards."
+ ],
+ "after_sky_likes": [
+  "High above the valley the North Wind turns all the weathercocks at once. This time somebody looks."
+ ],
+ "after_sky_fears": [
+  "Far away the North Wind tells the sea what you did to him. The sea is on his side."
+ ],
+ "after_door": [
+  "Outside a door stands alone in the snow. Nobody closes it."
+ ],
+ "belfry_likes": [
+  "The Old Year stands up, very slowly, and puts the end of the rope into your hand. “You pull,” he says, “I count.”",
+  "The Old Year climbs down from the rope, first one leg, then the other. “Well then,” he says and gives you the end. “But properly.”"
+ ],
+ "field_met_prey": [
+  "{thing} brought sandwiches, to be on the safe side. The wolf loves sandwiches.",
+  "{thing} brought cheese sandwiches. That was clever, and the wolf thinks so, too."
+ ],
+ "tunnel_cold": [
+  "“One can be dead and cold at the same time,” he says. “Nobody tells you that before.”",
+  "“There is a draft down here,” he says. “It goes right through me. I mean that literally.”"
+ ],
+ "tunnel_met_cold": [
+  "The ghost holds his hands close to it. One can see it through them, and it looks like Christmas.",
+  "“Warm,” says the ghost. He had forgotten the word."
+ ],
+ "field_kind_hungry": [
+  "The wolf listens very politely. Its stomach does not.",
+  "The wolf looks moved. Then it looks for the sausage."
+ ],
+ "field_kind_cold": [
+  "That was a warm sentence. The wolf is still shivering.",
+  "The wolf looks at you warmly. Everything else about it is cold."
+ ],
+ "tunnel_kind_nose": [
+  "“You say that so nicely,” he says and sniffs at your words. “But they smell of nothing.”",
+  "“Nearly,” he says with closed eyes. “But I need something that one can hold under a nose.”"
+ ],
+ "tunnel_kind_cold": [
+  "“Warm words,” he says and holds his hands over them. “No. One feels nothing.”"
+ ],
+ "sky_kind_cold": [
+  "“That is kind,” he says. “And it is still cold.”",
+  "“Nice words,” he says and tries them on. “But they have no sleeves.”"
+ ],
+ "sky_kind_hoarse": [
+  "“Thank you,” he whispers. It did not help his voice, but he will remember it.",
+  "He wants to say something nice, too, but only a squeak comes out. He points at his throat."
+ ],
+ "belfry_kind_hungry": [
+  "“That is very kind,” he says. “But one cannot eat it.”",
+  "“You are a good person,” he says. His stomach has another opinion."
+ ],
+ "belfry_kind_tired": [
+  "“Rest?” he says and looks around. “Where?”",
+  "“You are right,” he says. “But my feet do not believe you.”"
+ ],
+ "belfry_kind_longing": [
+  "“That sounds beautiful,” he says. “And how do I get there?”",
+  "“Yes,” he says. “Yes.” He looks out of the window, but there is only snow."
+ ],
+ "body_heart": [
+  "Everybody needs two things, one for the body and one for the heart. For the body we have the doll. For the heart, you could also just say something nice."
+ ],
+ "sky_asked_cold": [
+  "“Yes,” he says. And after a while: “Thank you for asking.” He is still cold, but he looks at you differently."
+ ],
+ "tunnel_best_nose": [
+  "“Fresh bread,” he says at once. “And flowers. And horses, but not too many.”"
+ ],
+ "belfry_best_hungry": [
+  "“The cake,” he says at once. “Every day somebody had a birthday, and every day there was cake.”"
+ ],
+ "field_best_hungry": [
+  "The wolf looks very hard at the place where other people carry their sausage."
+ ],
+ "belfry_best_longing": [
+  "“Water up to the sky,” he says. “And a ship. Or at least a shell.”"
+ ],
+ "belfry_best_tired": [
+  "“To sit,” he says. “On something soft. With my shoes next to me, not on me.”"
+ ],
+ "sky_best_hoarse": [
+  "“Tea,” he whispers. “Honey. Anything, but quietly.”"
+ ],
+ "sky_best_cold": [
+  "“A blanket,” he says. “But who has a blanket in my size?”"
+ ],
+ "tunnel_best_cold": [
+  "“A stove,” he says. “I used to have a stove. It was the best thing in the whole tower.”"
+ ],
+ "tunnel_smells": [
+  "“Closer,” he whispers. “No, closer.” It is already inside his nose.",
+  "“I can smell every single part of it,” he says. “Please, nobody move.”",
+  "“In 1743 that smelled different,” he says. “This is better. Do not tell anybody.”"
+ ],
+ "tunnel_other_two": [
+  "“My mother,” he says. “And somebody who was looking for the toilet.”"
+ ],
+ "last_words": [
+  "No strips, and the bag is empty. But talking still costs nothing. So say something nice.",
+  "That was everything we had. But you still have a mouth. Use it well."
+ ],
+ "no_order": [
+  "No strips left, the doll only shrugs. But talking is free.",
+  "The doll holds up its empty hands. Say something nice instead."
+ ],
+ "plea": [
+  "That was not it. Once more, and with feeling.",
+  "Nicer. Think of something that you would like to hear yourself."
+ ],
+ "cat_how": [
+  "I have a fur coat on, and I am still outside. How do you think I am?"
+ ],
+ "cat_age": [
+  "Eleven. In human years that is old enough to be right."
+ ],
+ "cat_from": [
+  "From the kitchen. I would like to go back there."
+ ],
+ "cat_love": [
+  "I know.",
+  "That is correct."
+ ],
+ "cat_pet": [
+  "I allow it. For eleven seconds."
+ ],
+ "mira_how": [
+  "My door is full of snow, and the soup is getting cold. Otherwise fine."
+ ],
+ "mira_age": [
+  "Old enough to know that you should be outside by now."
+ ],
+ "mira_from": [
+  "From here. Somebody has to be from here."
+ ],
+ "mira_love": [
+  "Tell me again when the bell has rung."
+ ],
+ "tunnel_how": [
+  "“Dead,” he says. “Otherwise fine.”"
+ ],
+ "tunnel_age": [
+  "“Seventy-one,” he says. “For 283 years now.”"
+ ],
+ "tunnel_died": [
+  "“It was the bell,” he says. “I wanted to hear it from very close.”"
+ ],
+ "tunnel_from": [
+  "“From up there,” he says and points at the tower. “It was a short way down.”"
+ ],
+ "tunnel_day": [
+  "“The day when the bell came,” he says. “Twelve horses, and it still arrived late.”"
+ ],
+ "sky_how": [
+  "“Windy,” he says. He finds this very funny. Nobody else does."
+ ],
+ "sky_age": [
+  "“Do you see that valley?” he asks. “When I was young, that was a mountain.”"
+ ],
+ "sky_from": [
+  "“From the north,” he says. “It is in the name.”"
+ ],
+ "belfry_how": [
+  "“Nearly over,” he says. “And you?”"
+ ],
+ "belfry_age": [
+  "“Three hundred and sixty-five,” he says. “Days. But I feel every single one.”"
+ ],
+ "belfry_from": [
+  "“From 2025,” he says. “We do not talk any more.”"
+ ],
+ "belfry_day": [
+  "“A Tuesday in May,” he says at once. “Nothing happened, the whole day long. It was wonderful.”"
+ ],
+ "belfry_worst": [
+  "“The first of April,” he says. “Nobody believed a word I said.”"
+ ],
+ "field_how": [
+  "The wolf thinks about it. Nobody has ever asked a wolf that."
+ ],
+ "field_age": [
+  "The wolf shows you its teeth. One is supposed to count them. Nobody has ever finished."
+ ],
+ "words_first": [
+  "And that was free. Nice words help the heart. For the stomach and for cold feet we need the doll."
+ ],
+ "inn_ask_less": [
+  "The door is full of snow, and this time the doll gives you only {strips} strips. Over the snow, under it or through the air: how do you get out?",
+  "The snow is up to the roof again. {strips} strips this time, says the doll, that has to be enough. Over it, under it, through the air: how do you get out?"
+ ],
+ "field_eats": [
+  "The wolf eats very politely, for two seconds. Then it eats like a wolf.",
+  "The wolf eats all of it, also the parts that one does not eat.",
+  "The wolf eats with its eyes closed, and its tail tells the whole story."
+ ],
+ "belfry_eats": [
+  "I will eat it slowly. No, I will not.",
+  "Please do not talk to me for a moment.",
+  "Nobody look, please. There will be crumbs."
+ ],
+ "field_yes": [
+  "The wolf looks at you as if you could read its mind.",
+  "The wolf looks at the snow between its paws. That is a yes."
+ ],
+ "field_no": [
+  "The wolf shakes its head. Snow flies in all directions.",
+  "The wolf thinks about it. No, that is not it."
+ ],
+ "tunnel_yes": [
+  "“Does one see it?” he asks. One sees everything, he is transparent.",
+  "“A little,” he says. “Since 1744.”"
+ ],
+ "tunnel_no": [
+  "“No,” he says. “That is one of the few things that I do not have.”"
+ ],
+ "sky_yes": [
+  "“You have noticed,” he says, and for a moment it is quite still.",
+  "“Yes,” he says, very quietly for a wind."
+ ],
+ "sky_no": [
+  "“Me?” he asks. “No. Not that.”"
+ ],
+ "belfry_yes": [
+  "“Who told you that?” he asks.",
+  "“Since about October,” he says."
+ ],
+ "belfry_no": [
+  "“No,” he says. “But it is nice that somebody asks.”"
+ ],
+ "inn_rules": [
+  "Write a thing on a strip, any thing at all, and the doll delivers it. It has to bring us out of the snow. Every strip costs five minutes. Talking is free."
+ ],
+ "field_rude": [
+  "The wolf sits down a little wider than before.",
+  "The wolf has understood you very well. It turns its back on you, and from behind it is even bigger."
+ ],
+ "field_hurt": [
+  "The wolf listens, but with only one ear. First somebody should say sorry."
+ ],
+ "field_sorry": [
+  "The wolf thinks about it. Then it nods, one slow, very big nod."
+ ],
+ "tunnel_rude": [
+  "“In 1743 people were slapped for that,” he says. He tries it, and his hand goes right through you.",
+  "“Hm,” says the ghost and becomes a little more transparent."
+ ],
+ "tunnel_hurt": [
+  "“Nice,” he says. “But a minute ago you said something else. In my time one said sorry first.”"
+ ],
+ "tunnel_sorry": [
+  "“Forgotten,” says the ghost. “I have forgotten worse things. I had 280 years.”"
+ ],
+ "sky_rude": [
+  "The North Wind takes your hat. He will think about whether you get it back.",
+  "“I have blown over churches for less,” he says."
+ ],
+ "sky_hurt": [
+  "“First you shout at me, and now this,” he says. “Say sorry, then we will see.”"
+ ],
+ "sky_sorry": [
+  "The North Wind puts your hat back on your head. The wrong way round, but still."
+ ],
+ "belfry_rude": [
+  "“I have heard worse,” says the Old Year. “In February.” He holds the rope a little tighter.",
+  "“That will also be in the calendar,” says the Old Year. He writes it down."
+ ],
+ "belfry_hurt": [
+  "“One moment,” he says and turns a page back. “Here it says that you were rude. Is there anything you would like to say?”"
+ ],
+ "belfry_sorry": [
+  "The Old Year crosses something out in his calendar. “It never happened,” he says."
+ ],
+ "cat_rude": [
+  "I will remember that. I have a very long memory and eighteen claws.",
+  "That was not very nice. I like you a little more now."
+ ],
+ "mira_rude": [
+  "Careful. I cook your soup."
+ ],
+ "tunnel_best_bored": [
+  "“Somebody who cheats at cards,” he says. “When I cheat, I always notice it.”"
+ ],
+ "tunnel_best_lonely": [
+  "“The man who brought the coal,” he says. “He always said good morning. Nobody says good morning to me any more.”"
+ ],
+ "tunnel_best_curious": [
+  "“The newspaper,” he says. “I was only on page two.”"
+ ],
+ "tunnel_best_proud": [
+  "“The applause,” he says. “There was none. But I miss it.”"
+ ],
+ "sky_best_bored": [
+  "“Kites,” he says. “People used to come up here with kites.”"
+ ],
+ "sky_best_lonely": [
+  "“Open windows,” he says. “And somebody who does not hold on to their hat.”"
+ ],
+ "belfry_best_forgotten": [
+  "“February,” he says. “It was short, and nobody talks about it any more.”"
+ ],
+ "belfry_best_unthanked": [
+  "“A thank-you,” he says. “It can be quite a small one.”"
+ ],
+ "belfry_best_lonely": [
+  "“Somebody who says: stay a little longer,” he says."
+ ],
+ "field_best_lonely": [
+  "The wolf looks to where the other wolves have howled."
+ ],
+ "field_best_bored": [
+  "The wolf looks at your pocket. A ball would fit in there."
+ ],
+ "and_also": [
+  "And {also} came along, too. The doll is generous tonight.",
+  "{also} is there as well. One strip, two things, do not tell anybody.",
+  "The doll has read to the end this time: {also} is also there."
+ ]
+}

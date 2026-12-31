@@ -1,0 +1,11 @@
+/* The cat that comes along. One face is visible, chosen by data-cat on the svg (bored if nothing else fits); data-talks lets it speak. */
+.face > g { visibility: hidden; }
+.face > #cat-c-bored { visibility: visible; }
+:is([data-cat="pleased"], [data-cat="shocked"], [data-cat="laughing"], [data-cat="annoyed"]) .face > #cat-c-bored { visibility: hidden; }
+[data-cat="pleased"] .face > #cat-c-pleased, [data-cat="shocked"] .face > #cat-c-shocked, [data-cat="laughing"] .face > #cat-c-laughing, [data-cat="annoyed"] .face > #cat-c-annoyed { visibility: visible; }
+/* The mouth of the face and the open mouth take turns, 200 ms each. */
+[data-talks] .face .mouth { animation: cat-c-shut .4s step-end infinite; }
+[data-talks] #cat-c-talk { animation: cat-c-open .4s step-end infinite; }
+@keyframes cat-c-shut { 0%, 100% { opacity: 1; } 50% { opacity: 0; } }
+@keyframes cat-c-open { 0%, 100% { opacity: 0; } 50% { opacity: 1; } }
+@media (prefers-reduced-motion: reduce) { [data-talks] .face .mouth, [data-talks] #cat-c-talk { animation: none; opacity: 0; } [data-talks] #cat-c-talk { opacity: 1; } }

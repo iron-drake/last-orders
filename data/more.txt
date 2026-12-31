@@ -1,0 +1,59 @@
+🔫+💨|hair dryer,hairdryer,giant hairdryer,blow dryer,hair drier,heat gun,blow-dryer|machine|1|floats|over|through|-|f|-|l|-|blows warm air at everybody and asks how it should be
+♨️+🔌|heater,radiator,electric heater,heating,space heater,heat lamp,central heating,underfloor heating,heating pad,hand warmer,hand warmers,kairo,oil heater,infrared lamp,heat pump,infrared heater,hokkairo,heat cannon,blow torch,blowtorch,gas burner,bunsen burner,welding torch,steam cleaner,hot iron,iron,steam iron,hot stones,warmth from a stove,oven,stove,wood stove,tiled stove,pizza oven,cooker,microwave,toaster,masonry heater,waffle iron|machine|2|stays|over|through|-|l|-|l|l|gets warm slowly and makes everybody hold out their hands
+🟥+✨|magic carpet,flying carpet,carpet,rug,persian carpet,aladdins carpet,persian rug,flying rug|vehicle|3|floats|air|up|-|l|l|l|l|lifts one corner politely, that means: please get on
+🎒+🔥|jetpack,jet pack,jet-pack,rocket boots,jet boots,rocket shoes,iron man suit,propeller hat,propeller,wingsuit,wing suit,flying machine,pocopter,propeller beanie,takecopter,take-copter,bamboo copter,flying shoes,flying suit|vehicle|2|flies|air|up|y|f|l|f|f|coughs, smokes and points at the ceiling
+🎈+🧺|hot air balloon,hot-air balloon,air balloon,zeppelin,airship,blimp,balloon ride,hindenburg,house with balloons,100 balloons,up house,thousand balloons,weather balloon,balloon house|vehicle|5|floats|air|up|-|-|l|l|l|breathes in fire, very slowly, and gets rounder and rounder
+🚁+📷|drone,drones,delivery drone,quadcopter,camera drone,flying drone,big drone|machine|2|flies|air|up|y|f|l|f|f|hums, hangs in the air and films your bad side
+🎡+💨|wind turbine,windmill,wind mill,pinwheel,wind power station,wind wheel,wind farm,wind generator,weather vane,weathercock|toy|4|stays|-|up|y|-|l|l|-|turns once, just to show that it can
+💧+🔥|hot water,boiling water,kettle with boiling water,bucket of hot water,hot water bucket|drink|2|stays|over|through|-|f|-|l|l|steams so much that nobody can see where it goes
+🔥+📦|matches,match,lighter,box of matches,zippo,torch lighter|light|1|stays|over|through|-|f|l|-|l|asks if anybody here has a cigarette
+🔴+✨|laser pointer,laser dot,red dot,laser pen|light|1|flies|-|-|-|l|l|l|-|runs along the wall, and the cat must not look, must not look
+✝️|cross,crucifix,ofuda,exorcism kit,big cross|other|2|stays|-|-|-|-|f|-|-|leans against the wall and is very old
+🟡+👄|pac-man,pacman,pac man,ms pacman|monster|2|rolls|-|through|-|f|f|-|-|says waka waka and eats a small dot
+🌀+🔌|electric fan,giant fan,big fan,ventilator,wind machine,leaf blower,industrial fan,mega fan,fan for him,gigantic fan,air blower|machine|3|stays|over|-|-|f|f|f|-|turns on, and all the hats are gone
+🛩️+📄|paper plane,paper planes,paper airplane,paper aeroplane,origami,origami crane,paper crane,thousand paper cranes,paper boat,balsa glider|toy|1|flies|-|-|-|l|l|l|l|makes one beautiful turn and lands in the soup
+🚜+💣|tank,army tank,battle tank,panzer|weapon|5|rolls|over|through|y|f|-|f|f|turns its nose slowly from left to right and says nothing
+💣+🛞|cannon,canon,howitzer,artillery,big cannon,snow cannon|weapon|4|rolls|air|through|y|f|-|f|f|coughs and shoots a single slipper over the roof
+🔫+🚩|gun,pistol,rifle,shotgun,revolver,hunting rifle,machine gun,airsoft gun,flare gun,starting pistol,cap gun,pepper spray,tear gas|weapon|1|stays|-|-|y|f|-|-|f|shoots a small flag that says: bang
+🎀+🐾|leash,dog leash,collar,dog collar,muzzle,dog harness|tool|1|stays|-|-|-|l|-|-|-|lies there and hopes for a walk
+🥎+⚡|pokeball,poke ball,master ball,pokemon ball,pokemon|toy|1|rolls|-|-|-|l|l|l|f|shakes three times and then goes click
+🐈+🚌|catbus,cat bus|animal|5|walks|over|up|y|f|l|l|l|smiles with too many teeth and opens a door in its side
+🦎+🔥|charmander,charmeleon,bulbasaur,fire salamander|animal|2|walks|over|through|-|f|l|l|l|holds its tail up, so that everybody can warm their hands
+👸+❄️|elsa,ice queen,snow queen,frozen elsa|person|3|walks|over|through|-|-|l|l|l|sings one line, and nobody can get it out of their head
+💡+🐾|pikachu,raichu|animal|2|hops|-|-|y|l|l|l|l|says its own name and all the hair in the room stands up
+🌳+😊|totoro,my neighbor totoro,my neighbour totoro|monster|4|flies|air|up|y|l|l|l|l|holds a leaf over its head and smiles from ear to ear
+🍽️+✨|table set for two,dinner for two,tischlein deck dich,table full of food,feast table,twelve courses,twelve course meal,twelve course dinner,five course meal,three course meal,all you can eat,all you can eat buffet,buffet,table set for him,table set just for him,set table|food|3|stays|-|-|-|l|l|l|l|lays itself, with candles and too many forks
+🎭+👕|costume,wolf costume,disguise,halloween costume,sheep costume,ghost costume,fake moustache,fake beard,wig|clothing|2|stays|-|-|-|l|l|l|l|fits perfectly, and nobody knows you any more
+🔥+🍖|barbecue,bbq,barbeque,grill,fire and meat|food|2|stays|over|through|-|l|-|l|l|smokes in every direction, but most of all in yours
+👼|angel,angels,guardian angel,cupid,cherub,icarus|person|3|flies|air|up|-|l|l|l|l|knocks over two cups with both wings and is very sorry
+🪨+🏹|catapult,trebuchet,slingshot,ballista,giant slingshot|weapon|4|stays|air|up|y|f|-|f|f|creaks, aims at the moon and nearly gets it
+🦖+🏙️|godzilla,gojira,mechagodzilla|monster|5|walks|over|through|y|f|f|f|f|asks for the way to Tokyo Tower
+🪵+🐾|stick,branch,twig,a stick to throw,stick to throw,throwing stick,wooden stick,stick to fetch|toy|1|stays|-|-|-|l|-|l|-|is the best stick for miles around
+🍬+😷|cough drops,cough drop,cough sweets,cough candy,throat drops,lozenges,throat lozenges,throat lozenge,throat spray,nose spray,nasal spray,cough syrup,cough medicine,cold medicine,vicks,ricola,vicks vaporub,echinacea,wick vaporub,wick,vapo rub,vaporub,sage tea,gargle solution,lemsip,strepsils,throat pastilles,pastilles,beechams|food|1|rolls|-|-|-|-|l|l|l|smells of herbs and of staying at home
+🕰️+⚡|time machine,tardis,delorean,flux capacitor|machine|4|stays|door|through|-|-|l|l|l|hums, and for a moment it is last Tuesday
+👻+🚫|ghostbusters,ghostbuster,ghost busters,ghost buster,proton pack|person|3|walks|-|-|-|-|f|-|-|asks who has called, and nobody wants to say it
+🧽+👀|spongebob,sponge bob,spongebob squarepants,patrick star|monster|2|hops|-|-|-|l|l|l|l|laughs much longer than the joke was
+🦫+⛏️|mole,moles,giant mole,little mole,star-nosed mole,maulwurf,diglett,mole machine,mole man|animal|1|crawls|under|through|-|l|l|-|-|puts on a very small helmet
+💐+💨|perfume,cologne,fragrance,eau de toilette,air freshener,deodorant,potpourri,chanel,chanel no 5,chanel number 5,eau de parfum,aftershave|other|1|stays|-|-|-|-|l|l|l|smells of somebody who has just left the room
+🌴+💤|hammock,hammocks|furniture|3|stays|-|-|-|l|l|l|l|swings a little, although nobody is lying in it
+☃️+⚪|snowball,snow ball,snowballs,snowball fight|toy|1|flies|-|-|-|l|l|l|l|hits exactly the one who did not want to play
+🧣+💧|towel,towels,bath towel,beach towel,tea towel,warm towel,hand towel|clothing|2|stays|-|-|-|l|-|l|l|always knows where it is
+🌊+🐚|sea,ocean,the sea,the ocean,pacific,pacific ocean,atlantic,atlantic ocean,seaside,sea side,sea view|nature|5|stays|-|-|-|-|l|l|l|comes, goes away again and comes back, all day long
+🔥+🪵|campfire,camp fire,bonfire,fireplace,open fire,fire pit,log fire,cozy fire,cosy fire,fire place|light|2|stays|over|through|-|l|l|l|l|crackles, and everybody moves a little closer
+🥬+💨|cabbage,cabbages,sauerkraut,kimchi,cabbage soup,cabbage stew,boiled cabbage|food|1|stays|-|-|-|-|f|-|-|can be smelled before one can see it
+🛋️+♨️|kotatsu|furniture|3|stays|-|-|-|l|l|l|l|is warm underneath, and nobody who sits down ever gets up again
+🎵+💤|lullaby,lullabies,white noise,bedtime song|instrument|1|floats|-|-|-|l|l|l|l|has put three people to sleep before the second verse
+🔥+👀|calcifer|monster|1|floats|over|through|-|l|l|l|l|wants an egg first, and only then it burns
+🐱+🔔|doraemon|monster|3|walks|door|through|-|l|l|l|l|looks for something in its pocket and only finds bean cakes
+🐠+🫙|aquarium,fish tank,fish bowl,goldfish bowl|furniture|3|stays|-|-|-|l|l|-|l|bubbles, and everybody looks into it for longer than they wanted
+🗼+💡|lighthouse,light house|building|5|stays|-|up|-|-|l|l|l|turns its light slowly over all of you, one after the other
+🍾+✉️|message in a bottle,bottle post,letter in a bottle|paper|1|stays|-|-|-|-|l|-|l|is damp and begins with: to whoever finds this
+🦆+🛁|rubber duck,rubber ducky,rubber duckie,squeaky duck|toy|1|swims|-|-|-|l|l|l|l|squeaks, and nobody has touched it
+😷+🎭|face mask,surgical mask,medical mask,mouth mask,ffp2 mask,mask for him|clothing|1|stays|-|-|-|-|-|l|-|covers everything below the eyes and looks worried
+⛱️+🪑|strandkorb,beach basket,sun lounger,deck chair,deckchair,lounger|furniture|3|stays|-|-|-|l|l|l|l|creaks and has sand in every corner
+🟫+🍵|tatami,tatami mat,new tatami|furniture|3|stays|-|-|-|l|l|l|l|smells of green grass and asks for your shoes
+🪟+🧣|curtain,curtains,thick curtain,heavy curtain,draught excluder,draft excluder,draft stopper,draught stopper,door snake,insulation,blinds,roller blinds|furniture|3|stays|-|-|-|-|l|l|-|hangs down to the floor and hides somebody who is not there
+🐔+😂|rubber chicken,rubber chickens|toy|1|stays|-|-|-|l|l|l|l|makes a sound that a real chicken would never make
+🛏️+🧶|blanket,wool blanket,woollen blanket,woolly blanket,warm blanket,duvet,quilt,weighted blanket,electric blanket,throw blanket,cozy blanket,fluffy blanket,bedspread|furniture|2|stays|-|-|-|l|l|l|l|is so long that it begins here and ends in the next room
+🫕|fondue,cheese fondue,raclette,fondue set,raclette grill,chocolate fondue|food|2|stays|-|-|-|l|-|l|l|bubbles slowly, and somebody has already lost their bread in it
+🚇+🪛|tunnel boring machine,boring machine,drilling machine,tunnel borer,tunnel machine,tunnel drill|machine|5|crawls|under|through|y|f|-|f|f|moves forward very slowly and takes all of its breaks on time

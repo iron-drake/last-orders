@@ -1,0 +1,402 @@
+[
+{
+"id": "field_hungry",
+"orders": [
+"a ham sandwich",
+"massive steak",
+"20 chicken nuggets",
+"a greggs sausage roll, still warm",
+"a sandwich the size of a car"
+],
+"says": [
+"mate i havent got a sandwich i swear",
+"when did you last eat?",
+"pls dont eat me im mostly crisps",
+"you've got lovely eyes for someone so scary"
+],
+"both": [
+"here you go wolfie, a big fat sausage",
+"ok ok stop staring, have a cheese toastie 😂"
+]
+},
+{
+"id": "field_cold",
+"orders": [
+"a blanket",
+"woolly scarf",
+"hot chocolate with marshmallows",
+"a onesie for wolves",
+"portable sauna"
+],
+"says": [
+"thats not a smile mate you're freezing",
+"aw are you alright?",
+"my nana smiles like that too tbh",
+"how long have you been stood out here"
+],
+"both": [
+"he looks so cold bless him, get him a big coat",
+"sure you're smiling lol, heres a hot water bottle"
+]
+},
+{
+"id": "field_lonely",
+"orders": [
+"a friend",
+"another wolf",
+"a puppy",
+"a snowman with a wolf face",
+"tinder for wolves"
+],
+"says": [
+"is that seat taken?",
+"aw were you waiting for someone?",
+"i'll sit with you for a bit if you want",
+"wheres the rest of your pack mate"
+],
+"both": [
+"budge up wolfie, ive got us a bench",
+"nooo this is so sad 😭 give him a girlfriend"
+]
+},
+{
+"id": "field_bored",
+"orders": [
+"a football",
+"tennis ball",
+"a sledge",
+"a snowball that throws itself back",
+"nintendo switch with paw controllers"
+],
+"says": [
+"snowball fight?? you and me, now",
+"what were you expecting it to do lol",
+"nice snowball tho, very round",
+"bet you cant hit that tree"
+],
+"both": [
+"go on then fetch! heres a frisbee",
+"you look bored out your mind mate, have a squeaky toy"
+]
+},
+{
+"id": "tunnel_bored",
+"orders": [
+"a telly",
+"pack of cards",
+"a ps5",
+"a window for that wall",
+"disco ball and a smoke machine"
+],
+"says": [
+"what did you do in 1743 then, look at the other wall?",
+"knock knock",
+"wanna hear a joke about a ghost? its a bit see through",
+"is it at least a nice wall"
+],
+"both": [
+"280 years of wall omg, heres a rubiks cube",
+"right lets liven this place up, one karaoke machine please"
+]
+},
+{
+"id": "tunnel_lonely",
+"orders": [
+"a cat",
+"another ghost",
+"a teddy bear",
+"a mole that wants to stay",
+"a phone with a group chat"
+],
+"says": [
+"i can stay five minutes, whats your name?",
+"the mole sounds rude tbh",
+"do you miss anyone from back then?",
+"im here now arent i 🙂"
+],
+"both": [
+"aw dont be sad, heres a dog to keep you company",
+"ill stay for a brew, two cups of tea please"
+]
+},
+{
+"id": "tunnel_curious",
+"orders": [
+"todays newspaper",
+"an iphone",
+"history book",
+"a globe with all the new countries",
+"wikipedia but printed out"
+],
+"says": [
+"which king we talking about, theres been loads",
+"we went to the moon mate, no joke",
+"the king is a charles again, you missed a few",
+"where do i even start 😂"
+],
+"both": [
+"oh boy sit down, heres a newspaper",
+"you're gonna love this, its a smartphone, it has cats on it"
+]
+},
+{
+"id": "tunnel_proud",
+"orders": [
+"a trophy",
+"bunch of flowers",
+"a gold medal",
+"a statue of him ringing a bell",
+"a brass band"
+],
+"says": [
+"eleven is loads, i wouldnt get that many",
+"who were the other two?",
+"did they play anything good at least",
+"sounds like a proper good send off"
+],
+"both": [
+"legend, heres a crown for you",
+"nine musicians?? thats a festival mate, have a trumpet"
+]
+},
+{
+"id": "tunnel_nose",
+"orders": [
+"a rose",
+"fresh bread",
+"some nice perfume",
+"bacon butty with brown sauce",
+"a candle that smells of christmas"
+],
+"says": [
+"cabbage omg im so sorry",
+"what was your favourite smell when you were alive?",
+"could be worse, could be my flatmates socks",
+"can ghosts even smell stuff?"
+],
+"both": [
+"nobody deserves cabbage, heres a fresh coffee",
+"have a sniff of this mate, cinnamon bun straight out the oven"
+]
+},
+{
+"id": "tunnel_cold",
+"orders": [
+"a door",
+"thick jumper",
+"a radiator",
+"draught excluder shaped like a sausage dog",
+"a duvet made of ghost feathers"
+],
+"says": [
+"haha good one",
+"does it tickle when it goes through you?",
+"you should see my student house, same thing",
+"do ghosts actually get cold?"
+],
+"both": [
+"lol literally, heres a dressing gown",
+"someone shut that draught out, big heavy curtain for my ghost mate"
+]
+},
+{
+"id": "sky_cold",
+"orders": [
+"tissues",
+"a lemsip",
+"giant scarf",
+"a hairdryer for his beard",
+"a volcano to warm his feet"
+],
+"says": [
+"bless you!!",
+"wait how does the north wind get a cold",
+"you nearly got me with that icicle mate",
+"you ok big man? sounds nasty"
+],
+"both": [
+"bless you! heres a massive hanky",
+"poor thing hes got the sniffles, get him some chicken soup"
+]
+},
+{
+"id": "sky_bored",
+"orders": [
+"a kite",
+"a wind turbine",
+"loads of balloons",
+"a crowd that claps",
+"a million paper planes"
+],
+"says": [
+"i saw it! that was sick",
+"do it again do it again",
+"how do you get them all at once?",
+"tough crowd down there eh 😅"
+],
+"both": [
+"that was class mate, heres a kite to play with",
+"omg dont sigh, have some wind chimes"
+]
+},
+{
+"id": "sky_lonely",
+"orders": [
+"a hot air balloon",
+"another cloud",
+"a flock of birds",
+"a sofa for the sky",
+"a cloud wife called gail"
+],
+"says": [
+"its dead nice up here to be fair",
+"its not you, its just really high",
+"who do you normally talk to up here?",
+"ill come back and visit, promise"
+],
+"both": [
+"ill stay for one drink, two hot chocolates please",
+"aw big fella, heres a seagull mate for you"
+]
+},
+{
+"id": "sky_hoarse",
+"orders": [
+"honey",
+"cough sweets",
+"ginger tea with lemon",
+"a megaphone",
+"a wolf to teach him howling"
+],
+"says": [
+"i heard nothing, dont worry 🤐",
+"that was kinda cute ngl",
+"have you been shouting all week or what",
+"happens to me after every night out"
+],
+"both": [
+"your secrets safe with me, heres some strepsils",
+"aw he squeaked, get him a hot honey and lemon"
+]
+},
+{
+"id": "belfry_forgotten",
+"orders": [
+"a photo album",
+"a diary",
+"calendar with february circled",
+"a plaque that says best february ever",
+"a slideshow of 2026"
+],
+"says": [
+"erm i had exams i think?",
+"february was alright actually, it snowed",
+"i wont forget you mate",
+"what was your favourite day?"
+],
+"both": [
+"ok fair point, heres a scrapbook of all your best bits",
+"sorry old man 😬 have a framed photo of february"
+]
+},
+{
+"id": "belfry_unthanked",
+"orders": [
+"fireworks",
+"a thank you card",
+"a cake with 2026 on it",
+"a leaving do with buffet",
+"banner saying ta for everything"
+],
+"says": [
+"goodbye 2026, you were a good one",
+"thank you for everything, honestly",
+"people are rubbish at goodbyes mate",
+"i passed my driving test this year cos of you"
+],
+"both": [
+"thanks for the year pal, heres a box of chocolates",
+"thats so sad, one last firework just for him"
+]
+},
+{
+"id": "belfry_tired",
+"orders": [
+"a comfy armchair",
+"walking stick",
+"a hot water bottle",
+"a stairlift for the belfry",
+"a massage chair with cup holder"
+],
+"says": [
+"take your time grandad no rush",
+"oof i make that noise and im 23",
+"you've carried 365 days, no wonder",
+"need a hand getting up?"
+],
+"both": [
+"sit down mate you've earned it, heres a cushion",
+"his poor back 😭 get him some deep heat"
+]
+},
+{
+"id": "belfry_longing",
+"orders": [
+"plane ticket to spain",
+"a deckchair",
+"a suitcase",
+"a beach in a box",
+"a caravan in blackpool"
+],
+"says": [
+"where would you go if you could?",
+"you're off tomorrow tho, freedom!!",
+"never had a day off? thats illegal mate",
+"benidorm would love you"
+],
+"both": [
+"time for your holiday old man, heres sunglasses and a cocktail",
+"aw he never got a break, a cruise ticket for him please"
+]
+},
+{
+"id": "belfry_lonely",
+"orders": [
+"a party hat",
+"bottle of champagne",
+"a cake with candles",
+"a party for old years only",
+"a conga line of cats"
+],
+"says": [
+"me and the cat are the best guests anyway",
+"whats the cat called?",
+"the new one hasnt done anything yet, overrated",
+"id rather be here than at that party tbh"
+],
+"both": [
+"right we're having our own party, one massive cake please",
+"cheers old man, heres some prosecco for you and milk for the cat"
+]
+},
+{
+"id": "belfry_hungry",
+"orders": [
+"a roast dinner",
+"pumpkin soup",
+"cheese and onion pasty",
+"lunch from october",
+"a chippy tea with extra gravy"
+],
+"says": [
+"i heard that from here lol",
+"how do you miss lunch for a whole month",
+"what do years even eat?",
+"mine does that in every lecture"
+],
+"both": [
+"you must be starving, heres a full english",
+"late lunch is served mate, shepherds pie 😋"
+]
+}
+]

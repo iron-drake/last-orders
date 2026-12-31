@@ -1,0 +1,134 @@
+🎃|pumpkin,jack-o-lantern,halloween pumpkin,halloween|light|2|stays|-|-|y|-|l|-|l|grins, although it is two months late
+🎄|christmas tree,xmas tree,christmas,fir tree with lights,christmas decoration|plant|4|stays|-|up|-|l|l|l|l|drops half of its needles in one breath
+🎆|firework,fireworks,fireworks show,new years fireworks|boom|4|flies|air|-|y|f|l|f|l|goes off too early and is the best part of the evening
+🎇|sparkler,fountain firework,bengal light|light|1|stays|over|-|-|f|l|l|l|spits little stars for half a minute and is gone
+🧨|dynamite,firecracker,tnt,explosive,explosives,c4,stick of dynamite,gunpowder,fire crackers,firecrackers,bangers|boom|1|stays|over|through|y|f|f|f|f|hisses quietly and looks for a match
+✨|glitter,sparkles,fairy dust,pixie dust,magic,stardust,sequins|other|1|floats|air|up|-|l|l|l|l|gets into every pocket and stays there until August
+🎈|balloon,red balloon,helium balloon,balloons,helium,baloon,party balloon|toy|2|floats|air|up|-|l|l|l|l|wants to leave at once and pulls at your hand
+🎉|party popper,party,new year party,birthday party,surprise party,retirement party,farewell party,celebration,goodbye party,tea party,leaving do,leaving party,send-off,send off,farewell do|toy|3|stays|-|-|y|f|l|l|l|goes bang, and then nobody wants to clean up
+🎊|confetti,confetti cannon,confetti ball,streamer,streamers|toy|1|floats|-|-|-|l|l|l|l|falls on everybody and will be found again in spring
+🎋|tanabata tree,bamboo with wishes,wish tree|plant|3|stays|-|up|-|-|l|l|l|rustles with all the wishes that nobody has read
+🎍|kadomatsu,pine decoration,new year decoration,shimekazari|plant|2|stays|-|-|-|-|l|-|l|stands by the door and is very dignified
+🎎|japanese dolls,hina dolls,emperor doll|toy|2|stays|-|-|-|-|l|-|l|sits next to another one and has not spoken since March
+🎏|carp streamer,koinobori,windsock,paper fish|toy|3|floats|-|-|-|l|l|l|l|swims through the air and does not find this strange
+🎐|wind chime,furin,windchime,dream catcher|instrument|1|floats|-|-|-|-|l|l|l|makes one single, very clear sound and is satisfied
+🧧|red envelope,otoshidama,lucky money,new year money,envelope with money|treasure|1|stays|-|-|-|-|l|-|l|is thinner than it looked from outside
+🎀|ribbon,bow,hair bow,gift ribbon|clothing|1|stays|-|-|-|l|l|l|l|ties itself around the nearest neck and looks pretty
+🎁|present,gift,gift box,surprise,surprise box,lootbox,loot box,package,christmas present,birthday present,a gift|treasure|2|stays|-|-|-|l|l|l|l|shakes a little and does not say what is inside
+🎟️|ticket,concert ticket,cinema ticket,movie ticket,train ticket,lottery ticket,museum ticket,admission ticket,world tour ticket,travel voucher,voucher,gift card|paper|1|stays|-|-|-|-|l|-|l|is valid only today and only on the other side
+🎖️|medal,military medal,medal of honor,order of merit,award,lifetime achievement award,oscar,lifetime award,badge,nobel prize,certificate of honor|treasure|1|stays|-|-|-|-|l|-|l|pins itself to the nearest chest and waits for applause
+🏆|trophy,cup of honor,champions league trophy,grammy,world cup,prize,golden cup|treasure|2|stays|-|-|y|-|l|-|l|shines so much that everybody sees a winner in it
+🥇|gold medal,first prize,olympic medal,number one badge,silver medal,bronze medal|treasure|1|stays|-|-|-|-|l|-|l|hums an anthem that nobody can place
+⚽|football,soccer ball,ball,fotball,big ball,foot ball|toy|1|rolls|-|-|y|l|l|l|l|bounces twice for luck
+⚾|baseball,softball,baseball bat,bat and ball,cricket ball|toy|1|rolls|-|through|y|l|l|l|-|flies in a perfect bow and hits a window somewhere
+🏀|basketball,basket ball,slam dunk|toy|2|hops|-|-|y|l|l|l|-|dribbles itself and looks for a basket
+🏐|volleyball,beach ball,beachball,balloon ball,wilson,water ball|toy|2|hops|-|-|y|l|l|l|l|comes back every time, whether you want it or not
+🏈|american football,rugby ball,super bowl|toy|1|rolls|-|-|y|l|l|-|-|bounces in every direction except the one you expect
+🎾|tennis ball,tennis racket,tennis,squeaky ball,stick to fetch,dog toy,squeaky toy,squeak toy,chew toy,ball for him|toy|1|hops|-|-|y|l|l|l|-|jumps away and looks back to see who follows
+🥏|frisbee,flying disc,disc|toy|1|flies|-|-|y|l|l|l|-|lands on the only roof far and wide
+🎳|bowling ball,bowling,bowling pin,wrecking ball,cannonball,cannon ball,petanque,petanque set,boules,bocce|toy|2|rolls|over|through|y|-|l|f|-|rolls slowly, and everybody holds their breath
+🏏|cricket bat,bat,paddle,club|tool|2|stays|-|through|y|f|-|-|f|takes a big swing and hits only the air
+🏒|hockey stick,ice hockey stick,puck,field hockey stick,lacrosse stick|tool|2|stays|over|through|y|f|-|-|-|shoots a pebble, and it is a goal
+🏓|ping pong,table tennis,ping pong ball,ping pong table,table tennis bat|toy|2|hops|-|-|-|l|l|l|l|goes ping, waits, and says pong itself
+🏸|badminton,shuttlecock,badminton racket|toy|1|floats|-|-|-|l|l|l|l|flies up and takes its time to come down
+🥊|boxing glove,boxing gloves,boxer,boxing match,punching bag|weapon|1|stays|-|through|y|f|l|-|f|hits the air three times and claims that it won
+🥋|karate suit,black belt,judo suit,karate kid,martial arts|clothing|3|stays|-|through|y|f|-|-|f|bows first, that is important
+🥅|net,goal,goal net,fishing net,safety net,butterfly net,hammock|tool|3|stays|-|up|-|f|l|f|f|waits with open arms for something to come flying
+⛳|golf,golf ball,golf club,golf course,mini golf|toy|2|stays|-|-|y|-|l|l|l|needs seven attempts and writes down four
+⛸️|ice skates,ice skate,skating rink,ice rink,snowshoes,snow shoes,crampons|clothing|2|stays|over|-|-|-|l|l|l|glides once around you and stops with a spray of ice
+🎣|fishing rod,fishing pole,fishing line,fishing hook,grappling hook,hook,fish hook,lasso|tool|2|stays|-|up|-|l|l|-|l|throws out the line and catches your sleeve
+🤿|snorkel,diving mask,diving goggles,gas mask,scuba gear,oxygen mask|clothing|1|stays|under|-|-|-|l|-|-|breathes very loudly, like somebody in a film
+🎽|running shirt,jersey,football shirt,sports clothes,sweatband|clothing|1|stays|-|-|-|-|-|l|l|has a number on it, and it is not a good number
+🎿|skis,ski,skiing,cross-country skis,ski pole,skier gear|tool|3|stays|over|-|y|-|-|l|-|slides off alone and waves from the bottom of the hill
+🛷|sledge,sled,sleigh,toboggan,dog sledge,dog sled,husky sled,santas sleigh,bobsled,bobsleigh,sledge with dogs|vehicle|3|rolls|over|-|y|l|l|l|l|slides forward a little and looks back, full of hope
+🥌|curling stone,curling|toy|2|rolls|over|through|y|-|-|f|-|slides past very slowly, and everybody shouts at it
+🎯|dartboard,dart,darts,target,bullseye,archery target|toy|2|stays|-|-|y|-|l|-|l|looks at you as if you were going to miss
+🪀|yo-yo,yoyo|toy|1|hops|-|-|y|l|l|l|l|goes down, comes up, and is still not bored
+🪁|kite,dragon kite,flying kite,paper kite|toy|2|flies|air|up|-|l|l|l|l|pulls at its string and has seen something interesting up there
+🔫|water pistol,water gun,squirt gun,super soaker,toy gun,nerf gun|toy|1|stays|-|-|-|f|l|-|f|shoots a short, cold jet of water at your ear
+🎱|billiard ball,magic 8 ball,billiards,pool table,snooker,eight ball|toy|1|rolls|-|-|y|-|l|-|l|says: ask again later
+🔮|crystal ball,fortune teller ball,palantir,snow globe,magic mirror,horoscope,fortune|other|1|stays|-|-|-|-|l|l|l|shows the future, but only the part with the dishes
+🪄|magic wand,wand,wizard wand,magic spell,spell,elder wand,sesame open,open sesame,expecto patronum,alohomora,abracadabra|tool|1|stays|door|through|-|f|l|l|l|makes a small plop, and somebody's shoes are gone
+🎮|video game,playstation,xbox,nintendo switch,nintendo,game console,ps5,gameboy,game boy,switch,controller,gamepad,mario kart,minecraft,zelda,tetris,fortnite,computer game,elden ring,gta,gta 6,gta vi,roblox,robux,league of legends,animal crossing,steam deck,gaming pc,nintendo ds,factorio,stardew valley,pokemon game,sims,candy crush|toy|1|stays|-|-|-|-|l|l|l|needs an update first, and it is a big one
+🕹️|joystick,arcade machine,arcade,space invaders,flipper,pinball machine,pinball|toy|2|stays|-|-|y|-|l|l|l|beeps and has the high score from 1983
+🎰|slot machine,casino,las vegas,one-armed bandit,roulette|machine|3|stays|-|-|y|-|l|-|l|shows two cherries and, of course, a lemon
+🎲|dice,board game,monopoly,die,yahtzee,game,games,ludo,sugoroku,dnd,dungeons and dragons,settlers of catan,catan,board games,ouija board|toy|1|rolls|-|-|-|l|l|l|l|rolls off the edge, and everybody crawls around looking for it
+🧩|puzzle,jigsaw puzzle,jigsaw,puzzle piece,rubiks cube,rubik cube,riddle,crossword,sudoku,lego,lego set,building blocks,blocks,minecraft blocks,lego blocks,duplo|toy|1|stays|-|up|-|-|l|-|l|is missing one piece, and it was the sky
+🧸|teddy bear,teddy,plushie,plush toy,cuddly toy,stuffed animal,soft toy,stuffed toy,plush,cuddly bear,winnie the pooh,paddington,labubu,snorlax plush,furby|toy|2|stays|-|-|-|l|l|l|l|looks at you as if you had forgotten it for twenty years
+🪅|pinata,pinata donkey|toy|2|stays|-|-|y|l|l|l|l|hangs there, full of sweets and full of worries
+🪩|disco ball,mirror ball,disco,nightclub,rave,dance floor,disco lights,karaoke,karaoke bar,karaoke night|light|2|floats|-|-|y|f|l|l|l|turns, and a thousand small lights run up the walls
+🪆|matryoshka,nesting doll,russian doll,babushka doll|toy|1|stays|-|-|-|-|l|-|l|opens, and inside is a smaller one with the same opinion
+♠️|spades,ace of spades|toy|1|stays|under|-|-|-|l|-|-|is the highest card, as it tells everybody
+🃏|playing cards,card game,cards,deck of cards,uno,uno cards,poker,poker cards,joker card,pokemon cards,magic cards,skat,tarot cards,tarot,card,jokers|toy|1|stays|-|-|-|l|l|l|l|shuffles itself and lets you win, that is suspicious
+♟️|chess,chess set,chess board,checkers,chess pawn,shogi,go board,chess piece|toy|1|stays|-|-|-|-|l|-|l|moves one field and thinks for eleven minutes
+🀄|mahjong,mahjong set,dominoes,domino|toy|1|stays|-|-|-|-|l|-|l|clicks like small teeth in a cup
+🎴|hanafuda,karuta,flower cards|toy|1|stays|-|-|-|-|l|-|l|shows a moon, a crane and a very good evening
+🎭|theater,theatre,opera,musical,play,mask,theatre mask,comedy show,puppet show,stand-up comedy,shakespeare,masquerade|other|3|stays|-|-|-|f|l|l|l|cries, laughs, and bows after both
+🖼️|picture,painting,portrait,mona lisa,framed picture,family photo,photo of him,portrait of him,picture of him,poster,selfie with him,framed photo,tattoo,tattoo of him,statue photo|paper|2|stays|-|-|-|-|l|-|l|hangs crooked, wherever one puts it
+🎨|paint,paintbrush set,artist palette,colours,colors,watercolors,paint bucket,graffiti,art set,face paint|tool|1|stays|-|-|-|-|l|l|l|paints a door on the wall that looks very real
+🧵|thread,string,sewing kit,yarn string,dental floss,spider silk,fishing string|tool|1|rolls|-|-|-|l|l|l|-|rolls away and leaves a line back to the beginning
+🪡|needle,sewing needle,pin,safety pin,syringe needle,knitting needles|tool|1|stays|-|through|-|f|f|-|-|disappears at once in the nearest haystack
+🧶|yarn,ball of yarn,wool,ball of wool,knitting,knitting set,crochet|toy|1|rolls|-|-|-|l|l|l|l|rolls past the cat, and the cat pretends not to care
+🪢|rope,knot,bell rope,new rope,climbing rope,long rope,cable,chain,rope ladder,tow rope,bungee rope,skipping rope,jump rope|tool|2|stays|-|up|y|f|l|-|f|ties itself into a knot and is proud of it
+👓|glasses,reading glasses,spectacles,contact lenses,magnifying glasses,x-ray glasses,night vision goggles|clothing|1|stays|-|-|-|-|l|-|l|sees everything twice, but very sharp
+🕶️|sunglasses,shades,ray-ban,cool glasses,vr glasses,vr headset,vision pro,cool sunglasses|clothing|1|stays|-|-|-|-|l|l|l|makes everybody two degrees cooler
+🥽|goggles,ski goggles,swimming goggles,safety goggles,safety glasses|clothing|1|stays|over|-|-|-|-|l|-|leaves two round marks on every face
+🥼|lab coat,doctors coat,white coat,bathrobe,robe,dressing gown,dressing-gown,morning gown|clothing|3|stays|-|-|-|f|-|l|l|makes everybody nod and write something down
+🦺|safety vest,high-vis vest,yellow vest,warning vest,bulletproof vest|clothing|2|stays|over|-|-|-|-|-|-|shines so bright that nobody can overlook how useless it is
+👔|tie,necktie,shirt and tie,business suit,office clothes,suit and tie|clothing|1|stays|-|-|-|-|-|l|l|sits too tight and has a meeting at nine
+👕|t-shirt,tshirt,shirt,band t-shirt,laundry,laundry on a line,washing line,clothes,clothesline,hoodie|clothing|1|stays|-|-|-|l|-|l|l|is one size too small, but only since the holidays
+👖|trousers,jeans,pants,sweatpants,snow pants,leggings,ski trousers|clothing|2|stays|over|-|-|l|-|l|-|walks three steps alone and notices that nobody is inside
+🧣|scarf,woolen scarf,shawl,wool scarf,knitted scarf,neck warmer,warm scarf,harry potter scarf|clothing|1|stays|-|up|-|l|l|l|l|winds itself around the nearest neck, twice
+🧤|gloves,mittens,glove,warm gloves,oven gloves,winter gloves|clothing|1|stays|over|-|-|l|-|l|l|is a left one, like the other one
+🧥|coat,jacket,winter jacket,warm jacket,fur coat,winter coat,parka,new coat,rain coat,raincoat,warm clothes,down jacket,ski suit,snowsuit,winter clothes|clothing|3|stays|over|-|-|l|-|l|l|hugs you from behind and finds an old ticket in its pocket
+🧦|socks,sock,wool socks,warm socks,fluffy socks,woolen socks,left sock|clothing|1|stays|-|-|-|l|l|l|l|has already lost the other one
+👗|dress,ball gown,evening dress,summer dress,wedding dress,skirt,tutu,prom dress|clothing|2|stays|-|-|-|-|l|l|l|turns once around itself, because it can
+👘|kimono,yukata,japanese clothes,hakama,hanten|clothing|3|stays|-|-|-|-|l|l|l|folds itself so neatly that you feel ashamed
+🥻|sari,toga,curtain dress,cape,cloak,invisibility cloak,superhero cape,superman cape|clothing|3|floats|air|up|-|l|l|l|l|flaps heroically, although there is no wind
+🩱|swimsuit,bathing suit,bikini,swimming trunks,speedo,wetsuit,shorts,hawaii shirt|clothing|1|stays|-|-|-|-|l|-|l|asks if it is in the right film
+🩲|underpants,underwear,boxer shorts,panties,long johns,thermal underwear,diaper,briefs|clothing|1|stays|-|-|-|f|l|l|-|lies there, and everybody looks somewhere else
+👚|blouse,sweater,pullover,jumper,wool sweater,cardigan,ugly sweater,christmas sweater,ugly christmas sweater,onesie,hoodie,fleece,fleece jacket|clothing|1|stays|-|-|-|l|-|l|l|itches already from looking at it
+🪭|fan,hand fan,folding fan,paper fan|tool|2|stays|over|-|-|-|l|l|-|makes a little wind and hides its smile behind it
+👛|purse,wallet,coin purse|treasure|1|stays|-|-|-|-|-|-|l|opens itself, and a moth flies out
+👜|handbag,bag,designer bag,gucci bag,mary poppins bag,chanel bag,louis vuitton bag,laptop bag|clothing|1|stays|-|-|-|-|-|-|l|has everything in it except what you are looking for
+🛍️|shopping bag,shopping,plastic bag,shopping spree,paper bag,black friday|other|2|stays|-|-|-|-|-|l|l|gets away from you, and the wind has a new toy
+🎒|backpack,rucksack,school bag,schoolbag,survival kit,emergency kit|tool|2|stays|over|-|-|-|-|-|l|is heavier than before, although nobody has put anything in
+🩴|flip-flops,flip flops,sandals,flipflops,slippers,flip flop,slipper,crocs,birkenstock,birkenstocks,birkis|clothing|1|stays|-|-|-|l|-|-|l|goes flip, and a long time later flop
+👞|shoe,shoes,old shoe,old shoes,leather shoes,dancing shoes,concrete shoes|clothing|1|walks|-|-|y|l|l|-|l|takes two steps and waits for the other one
+👟|sneakers,running shoes,trainers,nike shoes,jordans,sneaker,sports shoes,adidas,seven-league boots|clothing|1|walks|over|-|-|l|-|-|l|runs around the corner and comes back out of breath
+🥾|hiking boots,boots,hiking boot,snow boots,winter boots,boot,rubber boots,wellies,moon boots|clothing|1|walks|over|-|y|l|-|-|l|stamps off the snow, politely, before it comes in
+👠|high heels,high heel,heels,stiletto,glass slipper,cinderella shoe|clothing|1|walks|-|through|y|-|l|-|l|leaves a row of very small holes
+🩰|ballet shoes,ballet,nutcracker,swan lake,tap shoes,tap dance|clothing|1|hops|-|-|-|-|l|l|l|stands on the tip of one toe and does not even shake
+🪮|comb,hair brush,hairbrush,brush,dog brush|tool|1|stays|-|-|-|l|-|l|l|finds a knot and does not give up
+👑|crown,golden crown,tiara,royal crown|treasure|1|stays|-|-|-|-|l|-|l|slides over your ears and gives an order
+👒|straw hat,sun hat,summer hat,ladys hat|clothing|1|floats|-|-|-|-|l|l|l|flies off before it has sat properly
+🎩|top hat,hat,magic hat,magicians hat,bowler hat,black hat,wool hat,woolly hat,knitted hat,beanie,wooly hat,winter hat,fedora,cowboy hat,sombrero|clothing|1|stays|-|-|-|l|l|l|l|has something in it that moves and has long ears
+🎓|diploma,graduation cap,degree,phd,doctorate,bachelor degree|treasure|1|stays|-|-|-|-|l|-|l|knows everything, only not what to do now
+🧢|cap,baseball cap,trucker hat|clothing|1|stays|-|-|-|-|-|l|-|turns around backwards and feels sixteen again
+🪖|helmet,army helmet,steel helmet,hard hat,safety helmet,miners helmet,miner helmet,headlamp,head torch,rescue helmet,ski helmet,bike helmet|clothing|1|stays|under|through|y|-|l|-|-|goes tock when you knock on it, that is reassuring
+📿|necklace,beads,rosary,prayer beads,pearls,pearl necklace,friendship bracelet,bracelet,garlic necklace|treasure|1|stays|-|-|-|-|f|-|l|counts itself and gets a different number every time
+💄|lipstick,makeup,make-up,make up,makeup kit,mascara,perfume,nail polish|other|1|stays|-|-|-|-|l|-|l|leaves a kiss on your collar that needs explaining
+💍|ring,engagement ring,wedding ring,diamond ring,the one ring,one ring,marriage proposal|treasure|1|stays|-|-|-|-|l|-|l|asks a big question and falls into the snow
+💎|diamond,gem,jewel,ruby,emerald,crystal,jewelry,jewellery,sapphire,kohinoor,infinity stones,chaos emerald|treasure|1|stays|-|through|y|-|l|-|l|glitters so much that everybody checks their pockets
+🔇|silence,mute button,peace and quiet,ear plugs,earplugs,quiet|other|1|stays|-|-|-|-|-|-|l|says nothing, and very well
+🔊|speaker,loudspeaker,boombox,boom box,sound system,subwoofer,bluetooth speaker,amplifier,bass,big speaker,music box speaker,speakers,sound of a bell,dubstep,techno|machine|3|stays|-|-|y|f|l|l|l|coughs once, and the windows cough with it
+📢|megaphone,bullhorn,announcement,scream,shout,loud scream,echo,yelling|machine|1|stays|-|-|y|f|l|-|f|says HELLO, and somewhere far away a dog answers
+📯|horn,post horn,french horn,hunting horn,alphorn,foghorn,fog horn,air horn,vuvuzela,ship horn,airhorn|instrument|2|stays|-|-|y|f|l|l|f|makes a sound like a cow with a secret
+🔔|bell,small bell,cow bell,cowbell,church bell,door bell,doorbell,jingle bells,jingle bell,second bell,bicycle bell,another bell,school bell,sleigh bells,new bell,handbell,hand bell,clapper,bell clapper,ding dong,new clapper|instrument|1|stays|-|-|y|-|l|-|l|says ding and leaves out the dong
+🎵|music,song,lullaby,melody,note,love song,christmas song,playlist,mixtape,sad song,birthday song,good music,auld lang syne,national anthem,last christmas,rock music,classical music,jazz,happy music,metal music|other|1|floats|-|-|y|l|l|l|l|gets into your ear and will live there for a week
+🎤|microphone,mic,singer mic,rap battle,open mic,karaoke machine,karaoke set,karaoke bar|machine|1|stays|-|-|-|-|l|l|l|whistles so high that every dog in the valley sits up
+🎧|headphones,headset,airpods,earphones,noise cancelling headphones,earbuds,walkman,ipod|machine|1|stays|-|-|-|-|l|-|l|plays something, but does not tell you what
+📻|radio,podcast,old radio,radio show,news,audiobook,audio book,spotify|machine|2|stays|-|-|-|-|l|l|l|reads out the weather: snow, then snow, later snow
+🎷|saxophone,sax,saxophone player,jazz band,clarinet|instrument|2|stays|-|-|y|-|l|l|l|plays something slow and looks for a street lamp
+🎺|trumpet,trombone,tuba,brass band,fanfare,bugle|instrument|2|stays|-|-|y|f|l|l|l|wakes up everybody and calls it music
+🪗|accordion,squeezebox,harmonica,polka band|instrument|2|stays|-|-|y|-|l|l|l|breathes in, breathes out and becomes sentimental
+🎸|guitar,electric guitar,ukulele,rock band,bass guitar,rockstar guitar,acoustic guitar,guitar hero,metallica,rammstein,ac dc,the beatles,band,rock concert,concert,acdc|instrument|2|stays|-|-|y|-|l|l|l|plays Wonderwall, and nobody can stop it
+🎹|piano,keyboard,grand piano,organ,church organ,synthesizer,pianist,music box|instrument|4|stays|-|-|y|-|l|l|l|plays one wrong note and blames you
+🎻|violin,cello,fiddle,orchestra,string quartet,double bass,philharmonic orchestra|instrument|2|stays|-|-|-|l|l|l|l|plays so sadly that the soup gets salty
+🪕|banjo,mandolin,shamisen,country music|instrument|2|stays|-|-|-|l|l|l|l|plays faster than anybody can be sad
+🥁|drum,drums,drum kit,drum set,drumsticks,taiko,taiko drum,bongos,drummer,big drum,snare drum,drumroll,gong,cymbals,timpani|instrument|3|stays|-|-|y|f|l|-|f|rolls and rolls, and then nothing comes
+🪇|maracas,rattle,baby rattle,tambourine,shaker,castanets|instrument|1|stays|-|-|-|l|l|l|l|rattles like a bag of happy beans
+🪈|flute,recorder,pan flute,whistle,tin whistle,pied piper,panpipe,referee whistle,dog whistle,bagpipe,bagpipes,didgeridoo|instrument|1|stays|-|-|-|l|l|l|l|plays one long note, and something far away dances
+🪉|harp,lyre|instrument|4|stays|-|-|-|l|l|l|l|sounds like a staircase made of water
+📱|phone,smartphone,iphone,mobile phone,cell phone,mobile,tiktok,instagram,whatsapp,facebook,youtube,siri,facetime,app,video call,tinder,twitter,netflix app,phone call,wifi,google,internet,wi-fi,social media|machine|1|stays|-|-|-|-|l|l|l|has one per cent left and wants to talk about it
+☎️|telephone,old telephone,landline,emergency call,telephone booth,phone booth,red telephone|machine|1|stays|-|-|y|-|l|-|l|rings, and when you answer, somebody breathes and hangs up

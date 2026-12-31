@@ -1,0 +1,115 @@
+📞|telephone receiver,call,support hotline,help desk,emergency number,911,110|machine|1|stays|-|-|-|-|l|-|l|plays waiting music and thanks you for your patience
+📟|pager,beeper,walkie-talkie,walkie talkie|machine|1|stays|-|-|-|-|l|-|-|beeps, as if somebody still had this number
+📠|fax machine,fax|machine|2|stays|-|-|-|-|l|-|l|screams for a minute and then sends a blank page
+🔋|battery,powerbank,power bank,car battery,batteries,charger|machine|1|stays|-|-|-|-|-|-|l|is full of energy and does not know where to put it
+🔌|plug,power plug,extension cord,socket,cable plug,power cable,charging cable,generator|machine|1|stays|-|-|-|f|-|-|-|looks for a hole in the wall and finds only wall
+💻|laptop,computer,macbook,notebook computer,pc,chatgpt server,server,kubernetes cluster,kubernetes,linux,windows update,website,excel,excel sheet,software,python script,docker,mainframe,quantum computer,docker container,algorithm,blockchain,bitcoin miner|machine|2|stays|-|-|-|-|l|-|-|wants to restart now or in ten minutes, but not never
+🖨️|printer,3d printer,copy machine,photocopier,scanner|machine|2|stays|-|-|-|f|l|-|f|says paper jam, although nobody has put any paper in
+⌨️|computer keyboard,mechanical keyboard|machine|1|stays|-|-|-|-|-|-|-|clicks loudly, so that everybody knows it is working
+🖱️|computer mouse,mouse pad,trackball|machine|1|crawls|-|-|-|l|-|-|-|is the only mouse here that the cat ignores
+💾|floppy disk,save button,usb stick,hard drive,backup,hard disk,ssd|other|1|stays|-|-|-|-|l|-|l|holds one single photo, and it is out of focus
+💿|cd,dvd,vinyl,record,vinyl record,record player,gramophone,blu-ray,greatest hits album,lp,turntable|other|1|rolls|-|-|-|-|l|l|l|has a scratch and says the same thing, the same thing
+🧮|abacus,calculator,maths,math homework|tool|1|stays|-|-|-|-|l|-|-|clicks and comes to a result that you will not like
+🎥|movie camera,film camera,film crew,movie star camera,camera crew,documentary,documentary about him,video camera,camcorder,reality show|machine|2|stays|-|-|-|-|l|l|l|films everything and asks you to do it again with more feeling
+🎬|movie,film,horror movie,cinema,movie theater,hollywood,home alone,die hard,star wars movie,movie night,frozen movie,harry potter movie|other|3|stays|-|-|-|-|l|l|l|begins with twenty minutes of advertising
+📺|tv,television,netflix,netflix subscription,tv show,series,tv set,flat screen,disney plus,soap opera,big tv,screen,monitor,dinner for one,kohaku,smart tv,telly,the telly|machine|2|stays|-|-|-|-|l|l|l|shows a cooking show, and now everybody is hungry
+📷|camera,photo camera,polaroid,polaroid camera,photo booth,flash,camera with flash,paparazzi,photographer,instant camera|machine|1|stays|-|-|-|f|l|-|l|flashes and catches everybody with their eyes closed
+📼|video tape,vhs,vhs tape,home videos,old videos,video,video of his best moments,cassette,tape,audio cassette|other|1|stays|-|-|-|-|l|-|l|has to be rewound first, and that takes a while
+🔍|magnifying glass,magnifier,search,magnifying lens|tool|1|stays|over|-|-|-|l|-|l|finds a tiny crumb and makes a big thing of it
+🕯️|candle,candles,tealight,candlelight,torch candle,birthday candle,oil lamp,candelabra|light|1|stays|over|-|-|l|l|-|l|flickers and makes everybody look ten years younger
+💡|light bulb,lightbulb,lamp,idea,led,good idea,bright idea,led strip,light,desk lamp,floodlight,spotlight,uv lamp,uv light,neon light,stadium light,light switch,lava lamp|light|1|stays|-|-|-|-|f|-|-|goes on, and everybody looks at you, full of hope
+🔦|flashlight,torch,laser,laser beam,lighthouse,head light,big flashlight,laser cannon,laser gun,tourch,searchlight,lightsaber,light saber,light sword,phaser|light|1|stays|over|through|-|f|f|-|f|draws a bright circle on the wall, and the cat must not look, must not look
+🏮|lantern,red lantern,paper lantern,chinese lantern,sky lantern,lampion|light|2|floats|-|-|-|-|l|l|l|glows quietly and makes everything a little more solemn
+🪔|oil lantern,diya,incense,incense sticks,scented candle,aladdins lamp|light|1|stays|over|-|-|-|l|-|l|smells of far away
+📔|diary,photo album,photoalbum,memory book,memories,scrapbook,guest book,yearbook,photo book,album,photo,photos,photo of 2026,old photos,photograph,2026 wrapped,spotify wrapped,year wrapped,wrapped|paper|1|stays|-|-|-|-|l|-|l|opens itself at the best page
+📖|book,novel,story,fairy tale,bedtime story,dictionary,the bible,bible,cookbook,comic,comic book,manga,harry potter book,history book,history book about him,biography,autobiography,encyclopedia,poem,love poem,joke book,jokes,joke,joke book for ghosts,storybook,poetry,one piece manga,bed time story,story about him,adventure book,crime novel,wikipedia,wikipedia page,wikipedia article,wikipedia page about him,own wikipedia page,memoir,memoirs,catalogue,catalog,ikea catalogue,ikea catalog,brochure,guide,travel guide,guidebook,pamphlet,booklet|paper|1|stays|-|-|-|-|l|-|l|begins with: it was a dark and stormy night
+📚|books,library,library card,encyclopedias,pile of books,bookshelf,textbook,law book|paper|2|stays|-|up|-|-|l|-|l|is overdue since 1998
+📜|scroll,contract,treaty,ancient scroll,magic scroll,old map,constitution,certificate,peace treaty,law,declaration,permit,pass,official document,permission slip,letter of recommendation|paper|1|rolls|-|through|-|-|l|-|l|unrolls, down the whole room and out of the door
+📰|newspaper,news paper,news article,magazine,headline,newspaper article,todays newspaper,front page|paper|1|stays|-|-|-|-|l|l|l|writes about you, and the photo is not nice
+🔖|bookmark,sticky note,post-it,post it,price tag,sticker,label,name tag|paper|1|stays|-|-|-|-|-|l|-|sticks to the cat's back and says: fragile
+🪙|coin,coins,lucky coin,gold coin,penny,toll,five yen,bitcoin,cent,five yen coin,dogecoin,small change|treasure|1|rolls|-|-|-|-|l|-|l|lands on its edge and does not want to decide
+💰|money,gold,bag of money,bag of gold,cash,a million dollars,million dollars,million euros,treasure,treasure chest,gold bar,ransom,tip,salary,a lot of money,rent,gold bars,pirate treasure,pension,bribe,silver|treasure|2|stays|-|-|y|-|l|-|l|says pling and has made friends at once
+💸|dollar,euro,yen,dollars,euros,banknote,banknotes,bill,100 dollar bill,pocket money,tax refund,black money,taxes|treasure|1|flies|-|-|-|-|l|l|l|flaps its wings and is gone before you can spend it
+💳|credit card,visa card,amex,black card,bank card,debit card|treasure|1|stays|-|through|-|-|l|-|l|is declined, but very politely
+🧾|receipt,invoice,shopping list,to-do list,todo list,tax bill,tax form,tax return,bill for him|paper|1|stays|-|-|-|-|-|l|f|is longer than you and mostly says: coffee
+📈|stock chart,stocks,shares,chart,statistics,good statistics,powerpoint,powerpoint presentation,spreadsheet,annual report,year in review,report,presentation,performance review|paper|1|stays|-|-|-|-|l|-|l|goes up to the right, and nobody knows why
+✉️|letter,mail,envelope,e-mail,email,message,postcard,thank you letter,thank you card,thank-you card,card for him,new year card,nengajo,greeting card,resignation letter,letter from his mother,birthday card,farewell letter,farewell card,goodbye letter,thank you note,christmas card,invitation,letters,fan mail,letter from a friend|paper|1|stays|-|-|-|-|l|l|l|smells a little of somebody you like
+📦|box,cardboard box,parcel,amazon,amazon package,cardboard,empty box,amazon delivery,moving box,carton,delivery,big box,crate|other|2|stays|-|-|-|l|l|l|-|stands there empty, and the cat sits in it at once
+📮|mailbox,postbox,letterbox,letter box,mail box|other|3|stays|-|-|y|-|l|-|l|opens its mouth and waits to be fed
+🗳️|ballot box,election,vote,referendum,democracy,petition|other|2|stays|-|-|-|-|l|-|l|asks everybody one question and then counts very slowly
+✏️|pencil,pen,ballpoint pen,crayon,crayons,fountain pen,chalk,marker,sharpie,felt pen,quill,eraser,rubber eraser,feather pen,coloured pencils|tool|1|stays|-|-|-|-|l|-|l|writes one word, looks at it and crosses it out
+🖌️|paintbrush,paint brush,calligraphy brush,paint roller|tool|1|stays|-|-|-|-|l|-|l|tickles the nearest nose and paints it blue
+📝|homework,notes,essay,exam,test,manual,instructions,instruction manual,memo,notepad,to do list,exam paper,new years resolutions,new year resolutions,resolution,resolutions,pull request,jira ticket,script,recipe|paper|1|stays|-|-|-|-|l|-|l|is due tomorrow and has not been started
+💼|briefcase,job,work,job offer,new job,business case,job contract,portfolio,a job|other|2|stays|-|-|-|-|l|-|l|goes click, click, and suddenly it is Monday
+📁|folder,file,files,paperwork,bureaucracy,forms,form,application form,file cabinet,filing cabinet,documents,tax documents,archive|paper|1|stays|-|-|-|f|-|-|f|needs one more signature, and that person is on holiday
+📅|calendar,calender,wall calendar,2027 calendar,calendar 2027,new calendar,calendar of 2026,date,appointment,schedule,diary planner,next year,yesterday,leap year,the year 2025,extra day,weekend,holiday calendar,monday,monday morning,a day off,day off,friday,sunday,birthday,january,february,march,april,may,june,july,august,september,october,november,december,31 december,december 31,1 january,january 1,first of january,new years day|paper|1|stays|-|-|-|-|l|-|l|turns its own pages and stops at a day it liked
+📌|pin board,thumbtack,push pin,pushpin,drawing pin,cactus needle,tack|tool|1|stays|-|-|-|f|-|-|f|lies on the floor with the point up and waits
+📎|paper clip,paperclip,clippy,office clip,stapler,staple|tool|1|stays|-|through|-|-|-|-|-|asks if you are writing a letter and need help with that
+📏|ruler,measuring tape,tape measure,yardstick,triangle|tool|1|stays|-|-|-|-|-|-|-|measures the cat and writes down: too long
+✂️|scissors,hedge shears,garden shears,bolt cutter,wire cutter,nail clipper|tool|1|stays|-|through|-|f|-|f|f|goes snip, snip in the air and looks for a reason
+🗄️|cupboard,wardrobe,closet,cabinet,drawer,narnia wardrobe,narnia,shelf,locker,chest of drawers|furniture|4|stays|door|-|y|-|l|-|-|smells of moth balls, and behind the coats there is a draft
+🗑️|trash can,garbage can,trash,garbage,bin,rubbish,dustbin,waste basket,dumpster,rubbish bin,recycle bin|other|2|stays|-|-|y|l|-|-|f|opens its lid, sighs and closes it again
+🔒|lock,padlock,combination lock,safe,vault,strongbox,chain lock|tool|1|stays|-|-|y|-|-|-|-|goes click, and now nobody remembers the number
+🔑|key,house key,skeleton key,golden key,spare key,master key,tower key,keys,old key,lockpick,lock pick,key card,bobby pin,hairpin,picklock,door key|tool|1|stays|-|through|-|-|l|-|-|has forgotten which door it belongs to
+🔨|hammer,sledgehammer,sledge hammer,mallet,big hammer,mjolnir,toy hammer,squeaky hammer,war hammer,jackhammer,jack hammer,pneumatic hammer,chisel,giant hammer,meat tenderizer|tool|2|stays|over|through|y|f|-|f|f|thinks that everything here is a nail
+🪓|axe,ax,hatchet,battle axe,ice axe,ice ax,fire axe,guillotine|weapon|2|stays|over|through|y|f|f|-|f|looks at the furniture in a way that Mira does not like
+⛏️|pickaxe,pick axe,ice pick,pick,mining equipment,diamond pickaxe,minecraft pickaxe,crowbar|tool|2|stays|under|through|y|f|-|-|-|has already made a small hole while you were reading this
+🛠️|tools,tool set,diy kit,ikea set,repair kit,swiss army knife,multitool,leatherman,macgyver|tool|2|stays|over|through|-|-|l|-|-|lays itself out in a row, from small to very small
+🗡️|knife,dagger,sword,katana,kitchen knife,excalibur,master sword,blade,saber,samurai sword,buster sword,machete,switchblade|weapon|2|stays|-|through|y|f|f|-|f|says shing, and it says it every single time
+⚔️|swords,duel,battle,fight,viking swords,crossed swords,gladiator battle|weapon|2|stays|-|through|y|f|l|-|f|has an old argument with somebody and continues it here
+💣|bomb,grenade,hand grenade,mine,land mine,landmine,time bomb,torpedo,bazooka,rocket launcher,rpg,tank shell,a bomb,big bomb,bombs,stink bomb|boom|1|rolls|over|through|y|f|f|f|f|ticks, stops ticking and looks around innocently
+🪃|boomerang,batarang|weapon|1|flies|-|-|y|l|l|l|-|flies away, and three days later it comes back
+🏹|bow and arrow,arrow,crossbow,bow and arrows,archer,harpoon,robin hood,legolas,hunger games,cupids bow,spear|weapon|3|stays|over|up|y|f|-|f|f|creaks, aims at the moon and nearly gets it
+🛡️|shield,knight shield,captain america shield,captain america,armor,armour,suit of armor,knights armor,force field,protection|clothing|2|stays|over|-|y|f|l|f|-|stands before you and is braver than you
+🪚|saw,chainsaw,chain saw,hacksaw,circular saw,electric saw,ice saw|weapon|2|stays|over|through|y|f|f|-|f|coughs twice and starts
+🔧|wrench,spanner,screwdriver,pliers,monkey wrench,drill bit,screw,screws,nail,nails,nut,bolt,sonic screwdriver,allen key|tool|1|stays|-|through|y|-|-|-|-|loosens something important and looks the other way
+🪛|drill,power drill,electric drill,boring machine,tunnel boring machine,drilling machine,cordless drill,ice drill|tool|2|stays|under|through|y|f|-|-|f|turns very fast and has no idea why
+⚙️|gear,gears,engine,motor,clockwork,cogwheel,perpetual motion machine,machine part|machine|1|rolls|-|-|y|-|l|-|-|turns, and somewhere another one turns the other way
+⚖️|scales,balance,justice,court,lawsuit,scale,bathroom scale|other|2|stays|-|-|-|-|-|-|f|weighs everybody and says the number aloud
+⛓️|chains,handcuffs,iron chain,shackles,ball and chain|tool|2|stays|-|up|y|f|l|-|f|rattles, and everybody thinks of a cellar
+🧲|magnet,big magnet,electromagnet,fridge magnet|tool|1|stays|-|-|y|-|-|-|-|pulls all the spoons in the house towards it
+🪜|ladder,stepladder,step ladder,stairs,staircase,long ladder,lader,scaffolding,extension ladder,stilts,trellis|tool|4|stays|over|up|-|-|-|-|-|leans on the first thing it likes
+🪏|shovel,spade,snow shovel,snow shovels,big shovel,shovels,showel,schovel,digging tool,snow pusher,garden shovel,tunnel digger,sand shovel|tool|2|stays|over|through|y|-|l|-|f|stands there and looks at you as if you should begin
+🧪|potion,chemistry set,acid,poison,test tube,chemicals,love potion,sleeping potion,polyjuice potion,magic potion,antifreeze,de-icer,deicer,healing potion,shrinking potion,invisibility potion,elixir,laboratory,growth potion,chemistry,nitroglycerin,explosive potion,salt acid,deicer spray,de-icer spray,de icer spray,itching powder,sneezing powder,bug spray|drink|1|stays|over|through|-|-|l|-|f|bubbles, turns green and burps
+🧬|dna,clone,gene,genes,cloning machine|other|1|stays|-|-|-|-|-|-|l|turns around itself and makes a small copy
+🔬|microscope,bacteria sample,lab|tool|1|stays|-|-|-|-|l|-|-|sees something on your finger and asks you to wash it
+🔭|telescope,binoculars,spyglass|tool|2|stays|-|-|-|-|l|-|l|sees your house from here, and a window is open
+📡|satellite dish,antenna,radar,wifi router,router,radio tower antenna,5g|machine|3|stays|-|-|-|-|l|-|-|turns to the left, a little more, there, no, too far
+💉|syringe,vaccine,vaccination,injection,sedative,tranquilizer,anesthetic,tranquilizer dart,botox,sleeping dart,vitamins|tool|1|stays|-|-|-|f|-|-|f|says that it will not hurt, and everybody knows this sentence
+💊|pill,medicine,aspirin,sleeping pill,sleeping pills,painkiller,medication,drugs,vitamin,cough drops,cough syrup,cold medicine,ibuprofen,viagra,antidepressants,nose spray,nasal spray,throat lozenge|food|1|rolls|-|-|-|l|-|l|l|rolls under the furniture, where all the pills live
+🩹|band-aid,plaster,bandage,first aid kit,first-aid kit,duct tape,tape,glue,super glue,superglue,sticky tape,sellotape|other|1|stays|-|-|-|l|-|-|l|sticks to everything except where it should
+🩼|crutch,crutches,cane,walking stick,walking cane,stick|tool|2|stays|over|-|y|l|-|-|l|taps on the floor three times and wants attention
+🩺|stethoscope,defibrillator,blood pressure monitor,medical check|tool|1|stays|-|-|-|-|-|-|l|listens to your chest and says: aha
+🩻|x-ray,xray,x-ray machine|machine|2|stays|-|-|-|-|l|-|-|shows that the cat has eaten a button
+🚪|door,back door,trapdoor,trap door,secret door,exit,emergency exit,another door,front door,magic door,garage door,revolving door,exit door,cat flap,catflap,secret passage,hidden door,monsters inc door,dokodemo door,anywhere door,doraemon door|building|3|stays|door|through|-|-|l|-|l|stands there without a wall and lets in a draft
+🛗|elevator to the top,stairlift,stair lift,glass elevator,paternoster,elevator,lift,escalator|machine|4|stays|under|up|-|-|l|-|l|plays soft music and stops at every floor, also at the ones that do not exist
+🪞|mirror,looking glass,mirrors|furniture|2|stays|-|-|-|f|f|l|l|shows you from the side, and nobody asked for that
+🪟|window,windows,skylight,window frame|building|3|stays|door|through|-|-|l|-|-|opens itself, and the warm air leaves
+🛏️|bed,mattress,pillow,cushion,comfy bed,futon,bunk bed,waterbed,cozy bed,soft bed,pillows,dog bed,cot,hospital bed,sleep,nap,warm bed,electric blanket,blanket,warm blanket,duvet,quilt,wool blanket,blankets,fluffy blanket,weighted blanket,big blanket,fleece blanket|furniture|3|stays|-|-|-|l|l|l|l|is warm on one side, somebody has just got up
+🛋️|sofa,couch,armchair,comfy chair,rocking chair,recliner,massage chair,beanbag,bean bag,kotatsu,comfortable chair,lounge chair,footstool,old armchair,lazy boy,tv chair,living room|furniture|3|stays|-|-|-|l|l|l|l|swallows a coin, a pen and nearly the cat
+🪑|chair,stool,office chair,bench,table,desk,throne,iron throne,folding chair,wooden chair,highchair,dining table,electric chair,musical chairs|furniture|3|stays|-|up|y|-|l|-|l|has one short leg and says tock, tock
+🚽|toilet,bathroom,loo,wc,toilet seat,restroom,washlet,outhouse,porta potty,potty|furniture|3|stays|-|-|y|-|-|-|l|opens its lid as a greeting
+🪠|plunger,toilet brush,pipe,mario pipe,warp pipe,green pipe|tool|1|stays|under|up|y|-|-|-|-|says plop and holds on to the ceiling
+🚿|shower head,hot shower,garden hose,hose,water hose,pressure washer,high pressure cleaner,karcher,sprinkler,warm shower|tool|3|stays|over|through|-|f|-|f|-|begins cold, then gets hot, and is never warm
+🛁|bathtub,bath,bubble bath,warm bath,hot water bottle,foot bath,tub,hot bathtub,footbath|furniture|3|stays|over|-|y|l|-|l|l|is exactly as warm as you had hoped
+🪤|mouse trap,mousetrap,trap,bear trap,cage,ghost trap,prison,jail,cheese trap,box trap|tool|1|stays|-|-|-|f|f|-|f|holds a very small piece of cheese and its breath
+🪒|razor,electric razor,shaver,razor blade,beard trimmer,shaving kit,shaving foam,hair clipper|tool|1|stays|-|-|-|f|-|f|l|hums and looks at everybody's beard
+🧴|sunscreen,sun cream,shampoo,lotion,hand cream,body lotion,massage oil,hair gel,conditioner,moisturizer,lubricant,skin cream,sun lotion,hairspray,hair spray,deodorant,warming cream,muscle cream,deep heat,tiger balm,pain relief cream,foot cream,ointment,balm|other|1|stays|-|-|-|l|-|l|l|says plop and gives far too much
+🧹|broom,vacuum cleaner,vacuum,hoover,roomba,mop,dyson,vacum cleaner,robot vacuum,broomstick,flying broom,nimbus 2000,witch broom,dustpan,leaf rake,rake,ghost vacuum,vaccum cleaner,vaccum,proton pack,ghostbusters,ghost buster|tool|2|stays|air|up|-|f|f|f|f|sweeps one corner and leaves the crumbs in the middle
+🧺|picnic basket,laundry basket,basket,picnic,laundry bag|other|2|stays|-|-|-|l|l|l|l|creaks and smells of bread and Sunday
+🧻|toilet paper,paper towel,tissue,tissues,kleenex,handkerchief,napkin,box of tissues,tissue box,wet wipes,papertowel,hanky,hankie,hankies|paper|1|rolls|-|-|-|l|l|l|l|rolls away and marks the way for you
+🪣|bucket,bucket of water,bucket and spade,cauldron,pail,bucket of paint,salt spreader|tool|2|stays|over|-|y|-|-|-|-|has a hole and thinks that nobody has noticed
+🧼|soap,bar of soap,detergent,dish soap,washing powder,washing machine,dishwasher,tumble dryer,dryer,dish washer,cleaning lady|other|1|stays|over|-|-|f|-|l|-|slips out of every hand and does not want to come back
+🫧|soap bubbles,bubbles,bubble,bubble machine,foam,bubble gun,soap bubble,bubble wrap|toy|1|floats|air|up|-|l|l|l|l|floats past, very round and very short of time
+🪥|toothbrush,toothpaste,electric toothbrush,tooth brush,mouthwash|tool|1|stays|-|-|-|-|-|-|-|looks for somebody with teeth
+🧽|sponge,spongebob,sponge bob,kitchen sponge,washcloth,towel,cloth,dishcloth,rag,bath towel,warm towel|tool|1|stays|-|-|-|l|-|l|l|drinks everything that is not looking
+🧯|fire extinguisher,fire hydrant|tool|2|stays|-|through|y|f|f|-|f|makes a big white cloud, and everybody looks like a baker
+🛒|shopping cart,shopping trolley,trolley,wheelbarrow,hand cart,cart,wheel barrow,grocery cart|vehicle|3|rolls|over|through|y|-|l|-|l|always drives a little to the left
+🚬|cigarette,cigar,cigarettes,pipe tobacco,joint,vape,cuban cigar,ashtray,shisha|other|1|stays|over|-|-|f|l|-|l|asks if you have a light, although it is one itself
+⚰️|coffin,casket,vampire coffin|furniture|3|stays|-|-|y|f|l|-|f|opens with a creak and is only full of old coats
+🪦|gravestone,grave,tombstone,graveyard,cemetery,headstone|building|3|stays|-|-|y|f|l|-|f|says: I told you I was cold
+⚱️|vase,amphora,urn,pot,flower vase,flower pot,ming vase,greek vase|treasure|2|stays|-|-|y|-|l|-|l|wobbles, wobbles, and everybody holds their breath
+🧿|lucky charm,evil eye,amulet,talisman,omamori,charm,good luck charm,omikuji,good luck|treasure|1|stays|-|-|-|-|f|-|l|looks at you without blinking, since you came in
+🗿|easter island head,moai,stone head,easter island statue,statue head,bust,stone statue,golem|treasure|4|stays|-|through|y|-|l|f|l|says nothing, and it says it for a long time
+🪧|protest sign,protest,strike,demonstration,placard,sign for him,thank you banner,banner,billboard,demo,plaque,name plate,nameplate,memorial plaque,golden plaque|other|2|stays|-|-|-|-|l|l|f|demands something, but the snow has covered the words
+🪪|passport,id card,driving license,visa,driver license,library card id,drivers license,identity card,membership card,backstage pass,vip pass,business card|paper|1|stays|-|-|-|-|l|-|l|shows a photo on which nobody would know you

@@ -1,0 +1,130 @@
+🌍|globe,earth,planet earth,planet|other|2|rolls|-|-|y|-|l|l|l|turns slowly and shows only the countries it likes
+🗺️|map,world map,atlas,treasure map,google maps,gps,navigation|paper|1|stays|door|-|-|-|l|l|l|has a red cross exactly where you are standing
+🧭|compass,satnav|tool|1|stays|over|-|-|-|l|l|-|points at the kitchen and is sure about it
+🏔️|mountain,snowy mountain,mount everest,everest,alps,matterhorn,glacier|nature|5|stays|-|up|y|f|-|f|-|stands there as if it had always been here
+🌋|volcano,lava,magma,vulcano|nature|5|stays|over|through|y|f|f|l|f|clears its throat, and everybody takes a step back
+🗻|mount fuji,fuji,fujisan|nature|5|stays|-|up|y|-|l|f|l|looks beautiful and knows it
+🏕️|camping,campsite,campfire tent,camp|building|3|stays|-|-|-|l|l|l|l|smells of wet socks and freedom
+🏖️|beach,beach holiday,holiday,vacation,beach chair,hawaii,trip to hawaii,summer holiday|nature|5|stays|over|-|-|l|l|l|l|is warm and full of sand, and the sand is already in your shoes
+🏜️|desert,sahara|nature|5|stays|over|-|-|-|-|l|-|has never seen snow and asks what it is for
+🏝️|desert island,island,tropical island,palm island|nature|5|stays|over|-|-|l|l|l|l|brings its own sea, but only as far as your knees
+🏟️|stadium,football stadium,arena|building|5|stays|-|up|y|-|l|-|l|shouts a goal that nobody has shot
+🏛️|museum,temple,parthenon,library building,town hall,bank building,ministry|building|5|stays|-|up|-|-|l|-|l|asks you to speak quietly and not to touch anything
+🏗️|crane,construction crane,construction site,building site|machine|5|stays|over|up|y|f|-|f|f|lifts its arm and has already forgotten why
+🧱|brick,bricks,wall,brick wall,lego wall|building|2|stays|-|through|y|-|-|f|-|is the first one of a wall that never came
+🪨|rock,stone,boulder,pebble,big stone|nature|2|rolls|-|through|y|-|-|f|-|has not moved for a thousand years and starts now
+🪵|wood,log,firewood,tree trunk,battering ram,log pile,beam,plank|nature|3|rolls|over|through|y|l|-|-|-|rolls over and shows its better side
+🛖|hut,igloo,cabin,shack,treehouse|building|4|stays|over|-|-|l|l|l|l|has room for two, if one of them stands outside
+🏚️|haunted house,ruin,old house,derelict house|building|5|stays|-|up|-|f|l|-|l|creaks before anybody has touched it
+🏠|house,home,cottage,villa,my house|building|5|stays|-|up|-|l|l|-|l|has the light on, but nobody opens
+🏢|office,office building,skyscraper,company,headquarters,startup,coworking space|building|5|stays|-|up|y|f|f|-|f|is full of people who are in a meeting
+🏣|post office,mail office|building|5|stays|-|up|-|-|l|-|l|closes exactly when you arrive
+🏥|hospital,clinic,emergency room|building|5|stays|-|up|-|l|-|-|l|asks if you have been here before
+🏦|bank,savings bank|building|5|stays|-|up|-|-|-|-|l|offers you a loan before you have said hello
+🏨|hotel,hostel,airbnb,resort,spa hotel|building|5|stays|-|up|-|l|l|-|l|puts a small chocolate on your head
+🏩|love hotel|building|5|stays|-|up|-|-|l|l|l|asks no questions, which is a question
+🏪|convenience store,konbini,7-eleven,seven eleven,lawson,family mart,supermarket,shop,store,kiosk,grocery store,aldi,ikea|building|5|stays|-|up|-|l|l|l|l|opens its doors with a melody and never closes
+🏫|school,university,kindergarten,classroom|building|5|stays|-|up|y|-|l|-|l|rings for the break, and nobody comes back
+🏬|department store,mall,shopping mall,shopping center|building|5|stays|-|up|-|-|l|-|l|has a sale on things from last winter
+🏭|factory,power plant,power station,steel works,chimney,sweatshop|building|5|stays|over|up|y|f|f|f|f|makes a cloud, looks at it and is proud
+🏯|japanese castle,himeji castle|building|5|stays|-|up|-|-|l|-|l|has eleven floors and no elevator, sorry
+🏰|castle,palace,disney castle,neuschwanstein,fortress,hogwarts|building|5|stays|-|up|-|-|l|-|l|lets down a bridge and looks bored
+💒|wedding,wedding chapel,marriage|building|5|stays|-|-|y|-|l|-|l|throws rice at everybody, just to be safe
+🗼|tokyo tower,eiffel tower,radio tower,tower,telephone mast,skytree|building|5|stays|-|up|y|-|l|f|-|is taller than your tower and mentions it
+🗽|statue of liberty,statue,monument,statue of him,memorial|building|5|stays|-|up|y|-|l|-|l|holds up its torch and has a tired arm
+⛪|church,cathedral,chapel|building|5|stays|-|up|y|-|f|-|l|is quiet, and suddenly you are too
+🕌|mosque,taj mahal|building|5|stays|-|up|-|-|l|-|l|is so beautiful that the cat takes off its scarf
+🛕|temple building,hindu temple,pagoda|building|5|stays|-|up|-|-|l|-|l|smells of flowers and very old wood
+⛩️|shrine,torii,shinto shrine,torii gate,gate|building|4|stays|door|through|-|-|l|-|l|stands there, and everybody bows without thinking
+⛲|fountain,water fountain|nature|4|stays|-|-|-|-|l|l|l|freezes in the middle of a splash and keeps smiling
+⛺|tent,sleeping bag,tipi,yurt,circus,circus tent|building|4|stays|over|-|-|l|l|l|l|falls down, stands up and falls down on the other side
+🌁|fog,mist,smoke screen|nature|5|floats|-|-|-|-|l|l|-|comes in without a sound and hides your left foot
+🌃|night,starry night,midnight,city at night|nature|5|stays|-|-|-|-|l|-|l|is already here, but thank you
+🏙️|city,town,tokyo,new york,london,paris,berlin,metropolis|building|5|stays|-|up|y|f|l|-|l|cannot sleep and does not let you sleep, either
+🌅|sunrise,dawn,morning,sunset,dusk,golden hour,first sunrise,hatsuhinode|nature|5|stays|over|-|-|l|f|f|l|comes much too early and is sorry about it
+🌉|bridge,golden gate bridge,footbridge|building|5|stays|over|up|-|-|l|-|-|connects this side with this side
+♨️|hot spring,onsen,hot tub,jacuzzi,sauna,hot bath,spa,steam bath,bath house|nature|4|stays|over|through|-|l|l|l|l|steams, bubbles and asks you to wash your feet first
+🎠|carousel,merry-go-round,carousel horse,rocking horse|toy|4|rolls|over|-|-|l|l|l|l|goes around once and is back where it was
+🛝|slide,playground slide,water slide,playground,swing,seesaw|toy|4|stays|under|-|-|l|l|l|l|squeaks with joy and sticks to your trousers
+🎡|ferris wheel,big wheel,london eye|machine|5|rolls|-|up|y|-|l|l|l|lifts you up, stops at the top and enjoys the silence
+🎢|roller coaster,rollercoaster,theme park,amusement park,disneyland|machine|5|rolls|over|up|y|f|l|l|l|clicks slowly upwards, and that is never a good sign
+💈|barber,barber shop,barber pole,haircut,hairdresser salon|other|3|stays|-|-|-|-|l|-|l|turns round and round and gets nowhere
+🚂|locomotive,steam train,steam engine,choo choo train,thomas the tank engine,hogwarts express,polar express|vehicle|5|rolls|over|through|y|f|l|f|l|whistles so loud that the cups fall over
+🚅|train,bullet train,shinkansen,tgv,ice train,high-speed train,railway,maglev|vehicle|5|rolls|over|through|y|f|l|f|l|arrives eleven seconds early and apologizes for it
+🚇|subway,metro,underground train,tube|vehicle|5|rolls|under|through|y|f|l|-|l|asks everybody to mind the gap
+🚋|tram,streetcar,railway car,monorail,wagon|vehicle|5|rolls|over|through|y|f|l|-|l|rings its little bell and is late
+🚌|bus,school bus,coach,double decker,flixbus,minibus,tour bus|vehicle|5|rolls|over|through|y|f|l|-|l|closes its doors right in front of your nose
+🚐|van,camper,camper van,motorhome,caravan,rv,minivan|vehicle|4|rolls|over|through|y|-|l|-|l|smells of coffee, gas and big plans
+🚑|ambulance,paramedic,paramedics|vehicle|4|rolls|over|through|y|f|f|f|f|looks at everybody and asks what hurts
+🚒|fire engine,fire truck,fire department,fire brigade,firetruck|vehicle|5|rolls|over|up|y|f|f|f|f|brings a ladder and is sad that nothing burns
+🚓|police car,patrol car,cop car,squad car,police siren|vehicle|4|rolls|over|through|y|f|f|-|f|says nothing and writes something down
+🚕|taxi,cab,uber,lyft,taxi driver|vehicle|4|rolls|over|through|y|-|l|-|l|knows a shortcut that takes twice as long
+🚗|car,automobile,toyota,volkswagen,bmw,my car,tesla car,electric car,tesla,sedan,mercedes|vehicle|4|rolls|over|through|y|f|l|-|l|flashes its lights and wants to be admired
+🚙|jeep,suv,off-road car,land rover,range rover,4x4,batmobile|vehicle|4|rolls|over|through|y|f|-|f|f|was made for snow and has never seen any
+🛻|pickup,pickup truck,pick-up|vehicle|4|rolls|over|through|y|f|-|f|f|carries a single sofa and does not say why
+🚚|truck,lorry,delivery truck,moving truck,food truck,garbage truck,dump truck|vehicle|5|rolls|over|through|y|f|-|f|f|beeps while it goes backwards, and it only goes backwards
+🚜|tractor,snow plough,snow plow,snowplough,snowplow,snow blower,snowblower,bulldozer,digger,excavator,harvester,combine harvester,backhoe,monster truck,snow removal,snowcat,road roller,forklift,fork lift,snow plough truck,caterpillar truck|vehicle|5|rolls|over|through|y|f|f|f|f|wakes up with a cough and looks for something to push
+🏎️|race car,racing car,formula 1 car,formula one car,ferrari,lamborghini,porsche,sports car,f1 car|vehicle|4|rolls|over|through|y|f|l|f|l|roars, blinks and is out of fuel
+🏍️|motorcycle,motorbike,harley,harley davidson,snowmobile,snow mobile,quad bike,atv,ski-doo|vehicle|4|rolls|over|through|y|f|-|f|f|clears its throat and wakes up the whole valley
+🛵|scooter,moped,vespa,pizza delivery,delivery scooter|vehicle|3|rolls|over|-|y|-|l|-|l|buzzes like an insulted bee
+🦽|wheelchair,electric wheelchair,walking frame,rollator,walker|vehicle|3|rolls|over|-|-|-|-|-|l|rolls up, turns around and offers itself politely
+🛺|tuk tuk,tuktuk,rickshaw|vehicle|4|rolls|over|through|y|-|l|l|l|takes the corner on two wheels, although there is no corner
+🚲|bicycle,bike,mountain bike,e-bike,tandem,tricycle|vehicle|3|rolls|over|-|y|-|l|-|l|falls over as soon as nobody holds it
+🛴|kick scooter,e-scooter,segway,electric scooter|vehicle|2|rolls|over|-|-|-|l|-|-|leans against you as if you were a lamp post
+🛹|skateboard,longboard,hoverboard,hover board|toy|2|rolls|over|-|-|l|l|l|-|rolls away without you and does a trick
+🛼|roller skates,roller skate,rollerblades,inline skates|toy|2|rolls|over|-|-|l|l|l|-|goes in two different directions at once
+🚏|bus stop,bus shelter,waiting room|building|3|stays|-|-|y|-|l|-|l|says that the next bus comes in January
+🛣️|road,motorway,highway,autobahn,street|building|5|stays|over|-|-|-|-|-|l|unrolls itself and is empty for the first time in years
+🛤️|railway track,rails,train tracks|building|5|stays|over|-|y|-|l|-|-|hums quietly, as if something was coming
+🛢️|oil barrel,barrel,oil drum,oil,petrol,gasoline,fuel,gas canister,kerosene,diesel,wd40,wd-40|other|3|rolls|over|through|y|f|-|f|-|goes glug and leaves a small rainbow on the snow
+⛽|gas station,petrol station,fuel pump|building|4|stays|over|-|-|-|-|-|-|is more expensive than an hour ago
+🛞|tire,tyre,wheel,car tyre,steering wheel,snow chains,winter tyres|tool|2|rolls|over|-|y|l|-|-|-|rolls three times around you and falls over with a sigh
+🚨|siren,alarm,blue light,police light,fire alarm,alarm system|machine|1|stays|-|-|y|f|f|f|f|turns around and around and has no idea what happened
+🚦|traffic light,traffic lights,red light,stop light|light|3|stays|-|-|y|-|l|-|-|turns red, and everybody really stops
+🛑|stop sign,stop,road sign,sign|other|2|stays|-|-|y|-|-|-|-|says stop, although nobody was moving
+🚧|roadblock,barrier,construction barrier,fence,detour|building|3|stays|-|-|y|-|-|f|-|closes the way and will stay for six years
+⚓|anchor,ship anchor|tool|3|stays|-|through|y|-|-|f|-|falls, goes thud and stays exactly there
+🛟|life buoy,lifebuoy,life ring,rubber ring,life jacket,swim ring,rubber boat|toy|2|floats|over|-|-|l|l|l|l|smells of summer and squeaks a little
+⛵|sailing boat,sailboat,yacht,sail,sailing ship,viking ship,pirate ship,windsurfer|vehicle|4|swims|over|-|-|-|l|l|l|leans to one side and waits for the wind to notice it
+🛶|canoe,kayak,rowing boat,paddle boat,gondola boat|vehicle|3|swims|over|-|y|-|l|l|l|slides over the snow as if it was only stiff water
+🚤|speedboat,motorboat,jet ski,motor boat|vehicle|4|swims|over|-|y|f|-|-|l|looks for the water and finds only hard water
+🚢|ship,cruise ship,titanic,ferry,boat,ocean liner,submarine,takarabune,treasure ship,noahs ark,ark,cruise|vehicle|5|swims|over|up|y|f|l|f|l|blows its horn and looks for a harbour in the hills
+✈️|plane,airplane,aeroplane,jet,private jet,boeing,airbus,flight,plane ticket,flight ticket,concorde,fighter jet|vehicle|5|flies|air|up|y|f|l|f|l|asks you to put your cat under the seat in front of you
+🪂|parachute,paraglider,skydiver,glider|vehicle|4|floats|air|up|-|-|l|l|-|opens with a clap and is relieved that it did
+💺|airplane seat,seat,ejection seat|furniture|3|stays|air|up|-|-|-|-|l|leans back at once, into somebody's knees
+🚁|helicopter,chopper,helicoptor,rescue helicopter|vehicle|5|flies|air|up|y|f|f|f|f|makes so much wind that all the hats leave
+🚠|cable car,gondola,ropeway,ski lift,chairlift,ski-lift,cableway|vehicle|5|floats|air|up|y|-|l|-|l|swings a little and pretends that this is normal
+🛰️|satellite,starlink,space station,iss,sputnik|machine|4|floats|-|-|y|-|l|-|-|takes a photo of you from above, not a good one
+🚀|rocket,space rocket,spaceship,space ship,spacecraft,space shuttle,millennium falcon,saturn v,starship,falcon 9,missile|vehicle|5|flies|air|up|y|f|f|f|f|counts down from ten and skips the four
+🛸|ufo,flying saucer,alien ship,alien spaceship,enterprise,mothership|vehicle|5|flies|air|up|y|f|l|f|f|puts one cow gently on the ground and looks innocent
+🛎️|reception bell,hotel bell,service bell,bellboy,bellhop|instrument|1|stays|-|-|y|-|l|-|l|goes ping, and from habit the cat stands up
+🧳|suitcase,luggage,trolley bag,travel bag,carry-on|other|2|rolls|over|-|-|-|l|-|l|rolls away on its own and wants to see the sea
+⏳|hourglass,sand clock,egg timer,time,more hours,sands of time|other|1|stays|-|-|-|-|l|-|l|has the same amount of sand as always and lets you know
+⌚|watch,wrist watch,apple watch,smartwatch,rolex|treasure|1|stays|-|-|-|-|l|-|l|counts your steps and is not impressed
+⏰|alarm clock,alarmclock,wake-up call,clock radio|machine|1|hops|-|-|y|f|l|f|f|rings, and every single one of us feels guilty
+⏱️|stopwatch,timer,countdown|machine|1|stays|-|-|-|-|-|-|f|clicks and says that you could be faster
+🕰️|clock,grandfather clock,wall clock,cuckoo clock,big ben,pendulum clock,time machine,tardis,delorean|furniture|3|stays|door|-|y|-|l|-|l|says tock, thinks for a while and says tick
+🌕|moon,full moon,the moon,luna,moonlight,half moon,crescent moon,new moon|nature|5|floats|-|-|y|l|l|l|l|is much heavier than it looks from below
+🌡️|thermometer,fever thermometer,temperature|tool|1|stays|-|-|-|-|-|-|-|looks at itself and starts to shiver
+☀️|sun,sunshine,sunlight,the sun,sun rays,summer,summer day,heat wave,spring|light|5|floats|over|through|-|l|f|l|l|is much too bright for this hour and will not discuss it
+🪐|saturn,jupiter,mars,ringed planet,pluto,venus|nature|5|floats|-|-|y|-|l|f|-|brings its own rings and spins them once for you
+⭐|star,north star,stars,starfish toy,wishing star,polar star|light|2|floats|-|-|y|-|l|l|l|glitters and is worried about its best angle
+🌠|shooting star,falling star,meteor shower|light|3|flies|-|-|y|-|l|l|l|is gone again before anybody can wish for something
+🌌|galaxy,milky way,northern lights,aurora,aurora borealis,outer space,space,universe|nature|5|floats|-|-|-|l|l|l|l|hangs itself across the sky and hums
+☁️|cloud,girl cloud,white cloud,cloud friend,icloud|nature|4|floats|air|up|-|-|l|l|-|looks like a sheep, then like a different sheep
+⛈️|thunderstorm,storm,thunder,storm cloud,hail,bad weather|nature|5|floats|-|through|y|f|l|f|f|grumbles for a while before it says what it means
+🌧️|rain,rain cloud,shower,acid rain,monsoon,rain shower|nature|4|floats|over|-|-|-|-|-|-|rains on exactly one person, and that is you
+🌨️|snow,more snow,snowstorm,blizzard,snow cloud,avalanche|nature|5|floats|-|-|-|-|l|l|-|falls on the other snow and feels at home
+🌩️|lightning,lightning bolt,flash,bolt of lightning|nature|4|flies|over|through|y|f|f|f|f|strikes the only thing here that is not worth it
+🌪️|tornado,hurricane,cyclone,typhoon,whirlwind,twister|nature|5|flies|air|up|y|f|l|f|f|picks up a chair, looks at it and puts it back
+🌬️|wind,breeze,draft,gust of wind,west wind,south wind,fresh air|nature|4|flies|over|-|y|-|l|l|-|blows out a candle and says sorry to the smoke
+🌀|whirlpool,portal,wormhole,vortex,teleporter,teleportation device,teleport,stargate,magic portal,black hole portal,spiral,warp gate|other|4|floats|door|through|-|f|l|l|l|turns, hums and smells of a different kitchen
+🌈|rainbow,double rainbow|nature|5|floats|over|up|-|l|l|l|l|stands in the night and does not care that this is impossible
+☂️|umbrella,parasol,mary poppins,sunshade,rain umbrella|other|2|floats|air|up|-|-|l|l|l|opens indoors and brings a little bad luck
+⚡|electricity,electric shock,electric fence,taser,electric current,power,energy,high voltage|other|2|flies|over|through|y|f|f|f|f|makes everybody's hair stand up, even the cat's tail
+❄️|snowflake,ice crystal,frost,frozen,winter|nature|1|floats|-|-|-|-|l|l|-|says that it is special, like all the others here
+☃️|snowman,olaf,snow sculpture,yeti,snow angel,snowball,snow ball,snowball fight|nature|3|stays|-|-|-|l|l|l|l|smiles with all of its coal and loses the nose
+☄️|comet,meteor,meteorite,asteroid|nature|5|flies|over|through|y|f|f|f|f|comes closer and closer, and then it asks for the way
+🔥|fire,flame,flames,flamethrower,flame thrower,fireball,wildfire|light|2|stays|over|through|-|f|f|l|f|crackles and looks hungrily at your sleeve
+💧|water,drop of water,tears,sweat,holy water,puddle|drink|1|stays|over|-|-|-|f|-|-|thinks about it and decides to become ice
+🌊|wave,ocean,sea,tsunami,flood,river,lake,tidal wave,sea water,high tide,pacific ocean|nature|5|swims|over|through|y|f|l|f|f|comes up to your ankles, sees the cat and stops

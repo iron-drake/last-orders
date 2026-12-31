@@ -1,0 +1,123 @@
+# What happens when just this thing meets just this somebody: written lines instead of the model's sentence. place|names|who speaks|line
+# place:need is for somebody who needs just that: then the thing helps, whatever the list says.
+# A name that is the first one of a thing in the list means the whole thing, "=cake" only a cake and not everything in its line (pies, muffins). "one" at the end: only for a single one.
+field|red riding hood,little red riding hood|story|They know each other. Nobody talks about the past.|one
+field|old woman|story|“Not again,” says {thing} when she sees the wolf.|one
+field|pig|story|The wolf looks at {thing} and takes a very deep breath, out of habit.
+field|wolf|story|They sniff at each other, first in front, then at the back. For wolves that is a conversation.
+field|dog|story|The wolf and {thing} say hello to each other. The wolf has an accent.
+field|sheep|story|The wolf looks at {thing} for a long time. They have both read the same fairy tales.
+field|steak|story|The wolf says thank you first. Somebody has brought it up well.
+field|tennis ball,football,basketball,volleyball,baseball,frisbee|story|The wolf brings it back. And again. And again. The cat looks the other way, embarrassed.|one
+field|bed,blanket|story|The wolf turns around on it three times, and then once more, to be sure.|one
+field|hug|story|The wolf does not know what to do with its paws. Then it knows.
+field|cat|cat|One cat is enough. I was here first.
+field|laser pointer|story|The wolf hunts the red dot. The cat says that it would never do that.
+field|stick|story|The wolf looks at the stick, then at you, then at the stick. The whole back half of the wolf is wagging.|one
+field|scarf|story|Now it is a wolf with a scarf. It looks like somebody who can talk about coffee for a long time.
+field|campfire|story|Everybody sits down around the fire, and for a moment nobody is dangerous.
+field|bone|story|The wolf wants to bury it for later. But the ground is frozen, so later is now.|one
+field|moon|story|The wolf howls at it. It has to. It is in the contract.
+field|cabbage,cucumber,carrot,green cabbage|story|The wolf eats it all. But it looks at you the whole time.
+field|teddy bear|story|The wolf carries it around very carefully, as if it was somebody small.|one
+tunnel|book|ghost|“But you have to turn the pages,” he says. “I can only read them.”
+tunnel|playing cards|ghost|“New cards!” he says. “On mine one can see the king through the queen.”
+tunnel|phone|ghost|“There are people in there,” he says, “and all of them are dancing. What is wrong with them?”
+tunnel|newspaper|ghost|“The weather is bad, and everything becomes more expensive,” he reads. “So I have missed nothing.”
+tunnel|tv|ghost|“Small people in a box,” he says. “And nobody lets them out?”
+tunnel|ghost|story|They shake hands. It takes a while, because the hands always go through.
+tunnel|wine,beer,whiskey,sake,champagne,cocktail|ghost|“It runs straight through me,” he says. “But the smell stays. And the floor is happy.”
+tunnel|coffee,tea|ghost|“That smell!” he says. “I would die for it, if one could do that twice.”
+tunnel|bread|ghost|“That was the smell of every morning,” he says and closes his eyes.
+tunnel|gravestone|ghost|“With my name!” he says. “They have even spelled it right. Nearly.”|one
+tunnel|cabbage|ghost|“No cabbage!” he calls. “Anything but cabbage!”
+tunnel|comb|ghost|“For my moustache!” he says. “Nobody has combed it since the funeral.”
+tunnel|bell|ghost|“Let me,” he says. He rings it once, very quietly, and then he has to sit down in the air.|one
+tunnel|=vacuum cleaner,=vacuum,=hoover,=roomba,=dyson,=robot vacuum,=vacum cleaner|ghost|“I know those!” he calls. “One of us went into such a thing. We never saw him again.”
+tunnel|mirror|ghost|“There is nobody in it,” he whispers.|one
+tunnel|laptop|ghost|“Very nice,” he says. “And how does one turn the page?”
+tunnel|medal,trophy,gold medal|ghost|“I would pin it on,” he says, “but it always falls to the floor. Let us look at it there.”|one
+tunnel|time machine|ghost|“To 1743!” he says. And then, very quickly: “No. Leave it. The cabbage.”|one
+tunnel|chess|ghost|“I begin,” he says. “I have been thinking about the first move since 1744.”
+tunnel|ghostbusters|ghost|“Who has called them?” he asks. Nobody says anything.
+sky|=sun,=the sun,=sunshine,=sunlight|story|They know each other. There was once a bet about a coat, and the North Wind does not want to talk about it.
+sky|scarf|wind|“For me?” he asks. It goes around him once, and the rest hangs down to the church.|one
+sky|tea,coffee,soup,ramen|wind|“Hot!” he says. “Hot, hot, hot. More.”
+sky|kite|story|The North Wind takes the string himself. Now nobody knows who is flying whom.|one
+sky|hair dryer|wind|“It blows, and it is warm,” he says. “Are we related?”|one
+sky|wind turbine|wind|“It turns when I breathe!” he calls. “Look! And now the other way!”|one
+sky|electric fan|wind|“That is my whole job,” he says, “and it has a button.”|one
+sky|cough drops|wind|“Cherry,” he says, and he already sounds much less like a door.
+sky|=umbrella,=rain umbrella,=parasol,=sunshade|story|It turns inside out at once. The North Wind has never said sorry to an umbrella before.|one
+sky|cloud,wind|story|They drift around each other, very slowly. Below them it begins to snow a little.|one
+sky|balloon|story|The North Wind blows it up to the stars and brings it back. He is as careful as he can be.|one
+sky|soap bubbles|story|The North Wind tries not to break one. It is the hardest thing that he has ever done.
+sky|microphone,megaphone,speaker|wind|“One, two,” he says. In the next valley they close the windows.
+sky|top hat|story|He puts it on, and it flies away. He fetches it, puts it on, and it flies away.|one
+belfry|=photo album,=photoalbum,=photo book,=memory book,=memories,=scrapbook,=picture,=photo of him,=portrait,=portrait of him,=framed picture,=painting,=photo|year|“That is me in spring,” he says. “I had more hair.”
+belfry|calendar|year|“I know how it ends,” he says. He reads it anyway.|one
+belfry|sofa,bed,chair,hammock,kotatsu|year|“Only five minutes,” he says. “Wake me in December.”|one
+belfry|letter|story|He reads it twice, and then he reads the envelope.|one
+belfry|medal,trophy,gold medal|year|“For bravery?” he asks. “Well. February was really not easy.”|one
+belfry|baby|year|“So that is the new one,” he says. “It has my ears.”|one
+belfry|sea,=beach,=desert island,=island,=hawaii|year|“And it is always there?” he asks. “The whole year?”
+belfry|towel|year|“So one does have to bring one,” he says.|one
+belfry|=cake,=birthday cake,=chocolate cake,=big cake|year|“Please do not count the candles,” he says. There are 365.|one
+belfry|elevator to the top|year|“And you tell me that now?” he asks. “After 199 steps?”|one
+belfry|hug|story|He smells of snow and of dust, and a little of July.
+belfry|firework|year|“Those are for the new one,” he says. No, you say, these are for him. He needs a moment.
+belfry|clock,watch|year|“Very funny,” he says.|one
+belfry|shoe,sneakers,hiking boots,flip-flops,socks|year|“They fit,” he says. “Twelve months too late, but they fit.”
+belfry|elephant|year|“They never forget anybody?” he asks and looks at {thing} for a long time.
+belfry|camera,selfie|year|“Wait,” he says. “Is my hat straight?”
+belfry|=ticket,=train ticket,=plane ticket|year|“There and back?” he asks. “For me?” He reads it once more, to be sure.|one
+belfry|champagne|year|“At midnight,” he says. Then he looks at the clock and drinks it now.
+belfry|santa|year|“He gets cookies,” says the Old Year. “What do I get?”|one
+belfry|coffin,gravestone|year|“I am not dead,” he says. “I am only over.”|one
+inn|shovel|cat|A shovel. Every year somebody orders a shovel.
+inn|door|cat|Finally. Somebody orders a door.|one
+inn|hair dryer|story|It takes a while. Mira makes a second pot of soup, and then there is a way.|one
+inn|dragon|story|{thing} asks if it may open the roof. Mira says yes, if it closes it again.|one
+inn|mole|story|{thing} looks at the snow as if somebody had written “Welcome” on it.|one
+foot|key|story|It fits. Of course it fits. It has only waited until somebody orders it.|one
+foot|ladder|story|It is one step too short, as always. The cat pretends that it did not have to jump.|one
+foot|hair dryer|story|The ice drips, the lock drips, and in the end even the note drips.|one
+bell|fish|cat|I told you. A frozen one is best.
+bell|bell|story|You ring the small bell. The big one is offended and answers.|one
+bell|hammer|story|One knock, and that was it. The cat looks nearly disappointed.|one
+field:lonely|megaphone|story|The wolf howls into it. Far away somebody howls back, very surprised.|one
+field:lonely|name tag,leash,collar,dog collar|story|Now somebody can call it by its name. You try it at once, and it comes.|one
+field:bored|tree|story|The wolf counts it. Now it has to start again from the beginning, and it is very happy.
+field:bored|sheep|story|The wolf counts. At three it falls asleep, wakes up again and starts from the beginning.
+field:bored|pig|story|They play the old game with the straw house. This time everybody laughs.
+tunnel:proud|rock,hammer|ghost|“With an H,” he says. “The rest you can leave out, I have forgotten it.”
+tunnel:nose|socks|ghost|“Oh,” he says. “Oh no.” He sniffs at them again. “But it is not cabbage.”
+tunnel:lonely|guest book|ghost|“Somebody could write something in it,” he says. “You first.”|one
+tunnel:cold|ghost|story|They sit down very close to each other. That is not warm, but it is less cold.
+sky:cold|south wind|story|They hug. Somewhere below an orange tree begins to bloom by mistake.|one
+sky:lonely|kite|story|The kite goes wherever he goes. Nobody has ever done that before.|one
+sky:lonely|house,door|wind|“And I may come in?” he asks. He wipes his feet, although he has none.|one
+sky:hoarse|electric fan|wind|“It blows, and I can sit down?” he asks. He sits down on the church, very carefully.|one
+sky:hoarse|mask,face mask|story|He puts it on. From now on he only blows to the inside.|one
+belfry:lonely|clock,watch,alarm clock,hourglass|story|It is ten minutes fast. So for him it is midnight now, and everybody hugs him, even the cat, very briefly.|one
+belfry:lonely|video tape,tv,movie|year|“So that is what it looks like,” he says. “They all hold on to each other.”|one
+belfry:unthanked|apple|year|“Like a teacher,” he says. He polishes it on his sleeve.|one
+belfry:longing|door|story|Behind the door it smells of salt. The Old Year looks through the keyhole for a long time.|one
+belfry:longing|wave|story|It is only a small one, for beginners. It wets his shoes, and he laughs like a child.|one
+belfry:tired|stick,crutch|year|“And who carries the stick?” he asks. But he leans on it, and it is better.|one
+field:lonely|chair,sofa|story|Now there is room for two, and it is not even cold from below.|one
+tunnel:cold|door|ghost|“So that is what a door is for,” he says. He closes it, and the draft has to stay outside.|one
+tunnel:bored|window|ghost|“So that is what was behind the wall,” he says. It is more wall. But he likes the colour.|one
+tunnel:curious|guillotine|ghost|“Oh,” he says. “So the king is really not well.”|one
+sky:lonely|hot air balloon,helicopter,plane|story|There are people in it, and they wave. The North Wind waves back and has to hold on to a church tower.|one
+sky:lonely|sofa,bed,chair,hammock|wind|“So that you can stay longer?” he asks. Nobody has ever wanted to stay longer.|one
+sky:hoarse|wolf|story|The wolf shows him how it is done, from the belly. They practise until a village calls the police.|one
+sky:cold|toilet paper|wind|“Thank you,” he says through his nose. He uses eleven of them, each as big as a field.
+sky:cold|cough drops,pill|wind|“For the cold?” he asks. “I am the cold.” But he takes two.
+inn|elsa|story|She lifts one finger, and the snow steps aside, very politely.|one
+foot|elsa|story|The ice on the door recognizes her at once and lets go.|one
+tunnel:lonely|video game,dice,playing cards,chess,ping pong,badminton|ghost|“For two players,” he reads. He looks at you, then at the box, then at you.
+sky:lonely|video game,dice,playing cards,chess,ping pong,badminton|wind|“For two players,” he reads. “So you have to stay at least until the end.”
+belfry:lonely|video game,dice,playing cards,chess,ping pong,badminton|year|“For two players,” he reads. “In twelve months nobody has ever asked me.”
+field:lonely|football,tennis ball,frisbee,volleyball,basketball,baseball|story|It takes one who throws and one who brings it back. The wolf has just noticed that these are two.|one
+belfry:lonely|time machine|story|You fly five minutes into the future with him. There everybody hugs everybody, and he gets three hugs before he has to go back.|one

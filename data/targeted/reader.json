@@ -1,0 +1,876 @@
+[
+{
+"id": "field_hungry",
+"orders": [
+{
+"typed": "a big juicy steak",
+"how": "fills his empty stomach"
+},
+{
+"typed": "a large pot of beef stew",
+"how": "warm, filling meal on a cold night"
+},
+{
+"typed": "a roast turkey with stuffing",
+"how": "holiday dinner big enough for a wolf"
+},
+{
+"typed": "a string of sausages",
+"how": "wolves love meat, easy to eat"
+},
+{
+"typed": "a bucket of fresh salmon",
+"how": "wild wolves eat salmon too"
+},
+{
+"typed": "a meaty soup bone",
+"how": "something to gnaw for a long time"
+},
+{
+"typed": "a tourtière, still hot",
+"how": "Canadian meat pie for New Year's Eve"
+},
+{
+"typed": "a picnic basket from Grandmother",
+"how": "this time the wolf gets it honestly"
+},
+{
+"typed": "a butcher with a full cart",
+"how": "he can choose whatever he likes"
+}
+],
+"words": [
+"You must be hungry, you poor old fellow.",
+"There is no shame in a rumbling stomach.",
+"I heard that, and it wasn't the snow, dear."
+]
+},
+{
+"id": "field_cold",
+"orders": [
+{
+"typed": "a thick wool blanket",
+"how": "keeps him warm"
+},
+{
+"typed": "a warm campfire",
+"how": "melts the ice in his fur"
+},
+{
+"typed": "a warm coat for a wolf",
+"how": "covers his icy back"
+},
+{
+"typed": "a hot water bottle",
+"how": "he can curl up around it"
+},
+{
+"typed": "a little cabin with a woodstove",
+"how": "shelter and heat for the night"
+},
+{
+"typed": "a big towel and a hairdryer",
+"how": "dries the ice out of his fur"
+},
+{
+"typed": "a Hudson's Bay blanket",
+"how": "warmest blanket I know from home"
+},
+{
+"typed": "four hand-knitted wool socks",
+"how": "one for every cold paw"
+},
+{
+"typed": "a sheepskin, so he feels warm",
+"how": "warm, and an old wolf joke"
+}
+],
+"words": [
+"Come closer, nobody is looking, you may shiver.",
+"It is a bitter night, even for a wolf.",
+"Even the strongest of us get cold sometimes."
+]
+},
+{
+"id": "field_lonely",
+"orders": [
+{
+"typed": "another friendly wolf",
+"how": "company of his own kind"
+},
+{
+"typed": "a pack of wolves",
+"how": "he belongs to somebody again"
+},
+{
+"typed": "a lady wolf who likes him",
+"how": "wolves stay together for life"
+},
+{
+"typed": "a little wolf cub",
+"how": "somebody who needs him"
+},
+{
+"typed": "a loyal old dog",
+"how": "a cousin who keeps him company"
+},
+{
+"typed": "a letter from his family",
+"how": "shows that somebody thinks of him"
+},
+{
+"typed": "a name tag with his name",
+"how": "now somebody can call him"
+},
+{
+"typed": "a megaphone for his howl",
+"how": "the far wolves will hear him"
+},
+{
+"typed": "a girl in a red hood",
+"how": "an old acquaintance to make up with"
+}
+],
+"words": [
+"I am calling you now. Come and walk with me.",
+"Why don't you answer them? They might be waiting for you.",
+"You are not alone tonight, my friend."
+]
+},
+{
+"id": "field_bored",
+"orders": [
+{
+"typed": "a ball to play with",
+"how": "he can chase it in the snow"
+},
+{
+"typed": "a big stick to fetch",
+"how": "a simple game for two"
+},
+{
+"typed": "a good book of fairy tales",
+"how": "he can read about wolves"
+},
+{
+"typed": "a jigsaw puzzle with 1000 pieces",
+"how": "something better to count than trees"
+},
+{
+"typed": "a sled for the hill",
+"how": "fun in the snow"
+},
+{
+"typed": "a rabbit who likes to race",
+"how": "a playful chase, nobody gets eaten"
+},
+{
+"typed": "a hockey stick and a puck",
+"how": "a proper winter game"
+},
+{
+"typed": "three little pigs with a chessboard",
+"how": "old opponents, new game"
+},
+{
+"typed": "a flock of sheep to count",
+"how": "a change from the trees"
+}
+],
+"words": [
+"Shall we play hide and seek?",
+"How many trees are there, then? I am curious.",
+"Would you like to hear a story about a wolf?"
+]
+},
+{
+"id": "tunnel_bored",
+"orders": [
+{
+"typed": "a chess set",
+"how": "a new game after all those cards"
+},
+{
+"typed": "a partner to play cards with",
+"how": "no more playing against himself"
+},
+{
+"typed": "a Scrabble board",
+"how": "a new game with words"
+},
+{
+"typed": "a thick mystery novel",
+"how": "keeps him guessing for many evenings"
+},
+{
+"typed": "a cribbage board and two chairs",
+"how": "cards, but for two people"
+},
+{
+"typed": "a book of crossword puzzles",
+"how": "something new for every night"
+},
+{
+"typed": "a television with old movies",
+"how": "he has never seen a film"
+},
+{
+"typed": "a fiddler to play a jig",
+"how": "music and dancing in the tunnel"
+},
+{
+"typed": "another ghost who cheats at cards",
+"how": "finally some excitement in the game"
+}
+],
+"words": [
+"Deal the cards, I will play one round with you.",
+"And who won most of the time, you or you?",
+"May I teach you a new game?"
+]
+},
+{
+"id": "tunnel_lonely",
+"orders": [
+{
+"typed": "a friendly lady ghost",
+"how": "company that can stay forever"
+},
+{
+"typed": "a cat to keep him company",
+"how": "cats like quiet old tunnels"
+},
+{
+"typed": "a faithful old dog",
+"how": "a dog never leaves"
+},
+{
+"typed": "a guest book for visitors",
+"how": "shows more visitors will come"
+},
+{
+"typed": "a telephone, so I can call him",
+"how": "we can stay in touch"
+},
+{
+"typed": "a tour group with a guide",
+"how": "visitors every day from now on"
+},
+{
+"typed": "a talking parrot",
+"how": "somebody who always answers"
+},
+{
+"typed": "a tea party with other ghosts",
+"how": "he makes many friends at once"
+},
+{
+"typed": "a sign: Haunted Tunnel, Visitors Welcome",
+"how": "brings curious people to him"
+}
+],
+"words": [
+"I promise I will come back and visit you.",
+"Come along with me, then neither of us is alone.",
+"I am so glad to have met you, sir."
+]
+},
+{
+"id": "tunnel_curious",
+"orders": [
+{
+"typed": "a history book",
+"how": "tells everything since 1743"
+},
+{
+"typed": "a set of encyclopedias",
+"how": "leaves nothing out, from A to Z"
+},
+{
+"typed": "a retired history teacher",
+"how": "begins at the beginning and never stops"
+},
+{
+"typed": "a stack of old newspapers",
+"how": "news of every year"
+},
+{
+"typed": "a globe of today's world",
+"how": "shows how the countries have changed"
+},
+{
+"typed": "a computer with the internet",
+"how": "he can look up everything himself"
+},
+{
+"typed": "a library with a kind librarian",
+"how": "enough reading for another 280 years"
+},
+{
+"typed": "a photo album of the centuries",
+"how": "he can see what happened"
+},
+{
+"typed": "a steam engine to look at",
+"how": "best invention to start with"
+}
+],
+"words": [
+"Sit down, it all began with a steam engine.",
+"People have walked on the moon, imagine that!",
+"Canada became a country, for one thing."
+]
+},
+{
+"id": "tunnel_proud",
+"orders": [
+{
+"typed": "a gravestone with his name",
+"how": "exactly the stone he is missing"
+},
+{
+"typed": "a stonemason with a chisel",
+"how": "carves the name properly"
+},
+{
+"typed": "a bronze plaque for the bell tower",
+"how": "everybody will read who rang first"
+},
+{
+"typed": "a marble statue of him",
+"how": "even better than a stone"
+},
+{
+"typed": "a medal for the first bell ringer",
+"how": "honours his work at last"
+},
+{
+"typed": "a bell engraved with his name",
+"how": "his name sounds with every ring"
+},
+{
+"typed": "a wreath of flowers and a candle",
+"how": "somebody remembers him properly"
+},
+{
+"typed": "a book about his life",
+"how": "his story will not be lost"
+},
+{
+"typed": "a street sign with his name",
+"how": "people say his name every day"
+}
+],
+"words": [
+"Tell me your name, and I will remember it.",
+"Without you, nobody would have heard that bell.",
+"It is an honour to meet the first bell ringer."
+]
+},
+{
+"id": "tunnel_nose",
+"orders": [
+{
+"typed": "a freshly baked loaf of bread",
+"how": "the best smell in the world"
+},
+{
+"typed": "a bouquet of roses",
+"how": "a lovely scent after 280 years"
+},
+{
+"typed": "a pot of fresh coffee",
+"how": "smells even better than it tastes"
+},
+{
+"typed": "an apple pie with cinnamon",
+"how": "smells of home and childhood"
+},
+{
+"typed": "a bunch of lavender",
+"how": "sweet scent that lasts a long time"
+},
+{
+"typed": "a bottle of French perfume",
+"how": "elegant scent for a gentleman"
+},
+{
+"typed": "a freshly cut balsam fir",
+"how": "smells of forest and Christmas"
+},
+{
+"typed": "a pan of onions frying in butter",
+"how": "makes every nose happy"
+},
+{
+"typed": "an old book, for the smell",
+"how": "nothing smells like an old book"
+}
+],
+"words": [
+"What smell do you miss the most?",
+"I am sorry that nobody ever thought of that.",
+"Close your eyes and think of your mother's kitchen."
+]
+},
+{
+"id": "sky_cold",
+"orders": [
+{
+"typed": "a very long wool scarf",
+"how": "goes all around the cloud"
+},
+{
+"typed": "a giant patchwork quilt",
+"how": "big enough to tuck him in"
+},
+{
+"typed": "a big mug of hot chocolate",
+"how": "warms him from the inside"
+},
+{
+"typed": "a warm toque with a pompom",
+"how": "keeps his head warm, Canadian style"
+},
+{
+"typed": "a fireplace with a roaring fire",
+"how": "he may warm himself for once"
+},
+{
+"typed": "the warm summer sun",
+"how": "warms even a big cloud"
+},
+{
+"typed": "a hot air balloon to hug",
+"how": "warm air right up there"
+},
+{
+"typed": "a grandmother who knits sweaters",
+"how": "she will find his size"
+},
+{
+"typed": "a south wind to cuddle with",
+"how": "a warm relative from far away"
+}
+],
+"words": [
+"Are you cold, my dear? I am asking you.",
+"Come in and leave the door open behind you.",
+"How thoughtless of us, never to have asked."
+]
+},
+{
+"id": "sky_bored",
+"orders": [
+{
+"typed": "a colourful kite",
+"how": "makes blowing fun again"
+},
+{
+"typed": "a sailboat to push along",
+"how": "a new game for a wind"
+},
+{
+"typed": "a set of bagpipes",
+"how": "he has the breath for it"
+},
+{
+"typed": "a windmill",
+"how": "his blowing gets something turning"
+},
+{
+"typed": "a jar of soap bubbles",
+"how": "he can blow thousands of them"
+},
+{
+"typed": "a ticket to a New Year's party",
+"how": "he does something else tonight"
+},
+{
+"typed": "a church organ with big pipes",
+"how": "he can blow real music"
+},
+{
+"typed": "a clothesline full of long johns",
+"how": "makes them dance, very funny"
+},
+{
+"typed": "a birthday cake with a million candles",
+"how": "finally a challenge for blowing"
+}
+],
+"words": [
+"Take the evening off and celebrate with us.",
+"Have you ever tried to whistle a tune?",
+"Tell me about the first million years, please."
+]
+},
+{
+"id": "sky_lonely",
+"orders": [
+{
+"typed": "a friendly little cloud",
+"how": "company that travels with him"
+},
+{
+"typed": "children with kites",
+"how": "they come outside because of him"
+},
+{
+"typed": "a flock of wild geese",
+"how": "they fly along with him"
+},
+{
+"typed": "a crew of sailors",
+"how": "sailors are always glad of wind"
+},
+{
+"typed": "a house with no doors",
+"how": "nobody can shut him out"
+},
+{
+"typed": "a snowman who stays outside",
+"how": "does not mind the cold at all"
+},
+{
+"typed": "warm parkas for the whole village",
+"how": "then people can stay outside with him"
+},
+{
+"typed": "a family of polar bears",
+"how": "they like cold company"
+},
+{
+"typed": "an invitation with his name on it",
+"how": "somebody wants him to come"
+}
+],
+"words": [
+"I am still out here, and I am staying a while.",
+"I like a fresh wind, it clears my head.",
+"It is the cold they run from, not you."
+]
+},
+{
+"id": "sky_hoarse",
+"orders": [
+{
+"typed": "hot tea with honey and lemon",
+"how": "soothes a sore throat"
+},
+{
+"typed": "a bag of cough drops",
+"how": "helps against the cough"
+},
+{
+"typed": "a warm scarf for his throat",
+"how": "keeps his throat warm"
+},
+{
+"typed": "a bottle of cough syrup",
+"how": "old remedy, tastes awful, works"
+},
+{
+"typed": "a pot of chicken soup",
+"how": "what my mother always made"
+},
+{
+"typed": "a kind doctor with a tall ladder",
+"how": "can look down his throat"
+},
+{
+"typed": "a jar of buckwheat honey",
+"how": "coats the sore throat"
+},
+{
+"typed": "a big fan to blow for him",
+"how": "he can rest his voice"
+},
+{
+"typed": "a soft bed, so he can rest",
+"how": "he has worked since October"
+}
+],
+"words": [
+"Hush now, don't speak, rest your voice.",
+"You have blown enough for this year, dear.",
+"That cough does not sound good at all."
+]
+},
+{
+"id": "belfry_forgotten",
+"orders": [
+{
+"typed": "a photo album of 2026",
+"how": "keeps all his days"
+},
+{
+"typed": "a diary with all his days",
+"how": "nothing of him gets lost"
+},
+{
+"typed": "a 2026 calendar to keep",
+"how": "he will stay on my wall"
+},
+{
+"typed": "a history book with his chapter",
+"how": "schoolchildren will learn about him"
+},
+{
+"typed": "a framed portrait of him",
+"how": "people will see his face"
+},
+{
+"typed": "a monument for the year 2026",
+"how": "stands there for good"
+},
+{
+"typed": "a baby born in 2026",
+"how": "will say his number all her life"
+},
+{
+"typed": "a time capsule",
+"how": "somebody will open it and remember"
+},
+{
+"typed": "a bottle of 2026 wine",
+"how": "gets better, and bears his name"
+}
+],
+"words": [
+"I will not forget you, I promise.",
+"I still remember 1965, so I will remember you.",
+"Many babies were born in you, they will always know you."
+]
+},
+{
+"id": "belfry_unthanked",
+"orders": [
+{
+"typed": "a thank you card",
+"how": "finally somebody says it"
+},
+{
+"typed": "a big bouquet of flowers",
+"how": "a proper way to say thanks"
+},
+{
+"typed": "a cake that says Thank You",
+"how": "thanks that he can taste"
+},
+{
+"typed": "a gold medal for twelve months",
+"how": "honours every single day"
+},
+{
+"typed": "a choir singing For He's a Jolly",
+"how": "everybody thanks him loudly"
+},
+{
+"typed": "a gold watch for his retirement",
+"how": "traditional gift after long service"
+},
+{
+"typed": "365 thank you letters",
+"how": "one for every single day"
+},
+{
+"typed": "a class of children clapping",
+"how": "warm applause, I know how good"
+},
+{
+"typed": "an apple for the teacher",
+"how": "small old thanks from the heart"
+}
+],
+"words": [
+"Thank you for every single day.",
+"Thank you for the spring, it was lovely.",
+"I was a teacher, I know that feeling. Thank you."
+]
+},
+{
+"id": "belfry_tired",
+"orders": [
+{
+"typed": "a comfortable armchair",
+"how": "he can sit down at last"
+},
+{
+"typed": "a warm foot bath with salts",
+"how": "good for sore feet"
+},
+{
+"typed": "a pair of soft slippers",
+"how": "his feet can rest"
+},
+{
+"typed": "a soft bed with a feather pillow",
+"how": "he can sleep after 365 days"
+},
+{
+"typed": "a foot massage from a nurse",
+"how": "takes the pain away"
+},
+{
+"typed": "a stairlift for the 199 steps",
+"how": "he need not walk down"
+},
+{
+"typed": "a rocking chair and a blanket",
+"how": "rest for an old gentleman"
+},
+{
+"typed": "a horse and sleigh",
+"how": "drives him home, no more walking"
+},
+{
+"typed": "seven-league boots",
+"how": "one step would have been enough"
+}
+],
+"words": [
+"Sit down and put your feet up, you earned it.",
+"My knees felt those 199 steps too.",
+"You may rest now, your work is done."
+]
+},
+{
+"id": "belfry_longing",
+"orders": [
+{
+"typed": "the sea",
+"how": "exactly what he longs for"
+},
+{
+"typed": "a train ticket to the seaside",
+"how": "he can still get there"
+},
+{
+"typed": "a large seashell to listen to",
+"how": "he hears the sea in it"
+},
+{
+"typed": "a painting of the ocean",
+"how": "he sees the sea before midnight"
+},
+{
+"typed": "a sailboat with a kind captain",
+"how": "takes him out on the water"
+},
+{
+"typed": "a beach with a deck chair",
+"how": "he can sit and watch waves"
+},
+{
+"typed": "a lighthouse in Nova Scotia",
+"how": "best view of the sea I know"
+},
+{
+"typed": "a flying carpet to the coast",
+"how": "fast enough before midnight"
+},
+{
+"typed": "a message in a bottle",
+"how": "a greeting that came from the sea"
+}
+],
+"words": [
+"Close your eyes, I will tell you about the waves.",
+"It is not over yet, there is still time.",
+"The rain you brought us has gone to the sea."
+]
+},
+{
+"id": "belfry_lonely",
+"orders": [
+{
+"typed": "a big warm hug",
+"how": "what he has never had"
+},
+{
+"typed": "a grandmother who hugs everybody",
+"how": "she will not leave him out"
+},
+{
+"typed": "a big teddy bear",
+"how": "soft and good to hug"
+},
+{
+"typed": "a New Year's party up here",
+"how": "he is there this time"
+},
+{
+"typed": "a clock that strikes midnight early",
+"how": "he can celebrate before he goes"
+},
+{
+"typed": "all his friends, the older years",
+"how": "they know how he feels"
+},
+{
+"typed": "a golden retriever",
+"how": "hugs everyone without waiting for midnight"
+},
+{
+"typed": "a choir singing Auld Lang Syne",
+"how": "the song is about old times"
+},
+{
+"typed": "the New Year, as a baby",
+"how": "he can hold it once"
+}
+],
+"words": [
+"Come here, let me give you a hug now.",
+"We need not wait for midnight. Happy New Year!",
+"Stay with me until the last stroke."
+]
+},
+{
+"id": "belfry_hungry",
+"orders": [
+{
+"typed": "a full Christmas dinner",
+"how": "makes up for the worst day"
+},
+{
+"typed": "roast turkey with cranberry sauce",
+"how": "what he watched others eat"
+},
+{
+"typed": "a table set just for him",
+"how": "now it is his turn"
+},
+{
+"typed": "a plum pudding with brandy sauce",
+"how": "old Christmas dessert he missed"
+},
+{
+"typed": "a plate of shortbread cookies",
+"how": "sweet, and good with tea"
+},
+{
+"typed": "a bowl of hot pea soup",
+"how": "warm and filling on a cold evening"
+},
+{
+"typed": "butter tarts from my mother's recipe",
+"how": "best thing Canada can offer him"
+},
+{
+"typed": "twelve courses, one for each month",
+"how": "he can taste his whole year"
+},
+{
+"typed": "a cook who asks for seconds",
+"how": "his plate never stays empty"
+}
+],
+"words": [
+"Come and eat with us, there is always a place.",
+"What would you have liked most at Christmas?",
+"How dreadful, and nobody offered you a plate?"
+]
+}
+]

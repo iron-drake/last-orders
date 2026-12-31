@@ -1,0 +1,19 @@
+{
+  "name": "last-orders",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "build": "node build.mjs",
+    "check": "tsc --noEmit",
+    "test": "node tests/rules.mjs",
+    "build:test": "node build.mjs --test"
+  },
+  "dependencies": {
+    "bitgpu": "0.32.0"
+  },
+  "devDependencies": {
+    "@webgpu/types": "^0.1.60",
+    "esbuild": "0.28.2",
+    "typescript": "^7.0.2"
+  }
+}

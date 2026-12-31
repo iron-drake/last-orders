@@ -1,0 +1,4 @@
+node_modules
+dist
+# what was typed in the test version
+results

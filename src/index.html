@@ -1,0 +1,60 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#14100f">
+<title>Last orders before midnight</title>
+<link rel="icon" href="data:,">
+<style>/*STYLE*/</style>
+</head>
+<body>
+<div id="game" class="intro">
+  <div id="stage">
+    <div class="place" id="place-inn"><div id="scene"><!--DRAWING inn--></div></div>
+    <div class="place" id="place-field" hidden><!--DRAWING field--></div>
+    <div class="place" id="place-tunnel" hidden><!--DRAWING tunnel--></div>
+    <div class="place" id="place-sky" hidden><!--DRAWING sky--></div>
+    <div class="place" id="place-foot" hidden><!--DRAWING foot--></div>
+    <div class="place" id="place-belfry" hidden><!--DRAWING belfry--></div>
+    <div id="flakes"></div>
+    <div id="companion" hidden><!--DRAWING cat--></div>
+    <div id="party"></div>
+    <div id="curtain"></div>
+  </div>
+  <header id="top"><time id="time">23:30</time><span id="strips" role="img" aria-label="Paper strips left"></span><a id="here" href="SITE/" aria-label="IRONDRAKE, back to the website"><i></i><span>IRONDRAKE</span></a><button id="home">New evening</button><button id="sound" aria-label="Sound on or off">♪</button></header>
+  <section id="talk" aria-live="polite"></section>
+  <div id="choices"></div>
+  <form id="say"><textarea id="line" rows="1" enterkeyhint="send" autocomplete="off" autocapitalize="off" placeholder="Order anything" maxlength="140"></textarea><button id="send" aria-label="Send">↑</button></form>
+  <canvas id="magic"></canvas>
+  <div id="ring" role="button" aria-label="Midnight. Ring the bell, twelve times" hidden><b id="count"></b><p>Midnight. Ring the bell!<small>Tap it, twelve times</small></p><p>Happy New Year!</p></div>
+  <nav id="site" aria-label="Website"><a href="SITE/">IRONDRAKE</a><a href="SITE/experience">Experience</a><a href="SITE/blog">Blog</a><a href="SITE/apps">Apps</a></nav>
+  <script>if (self !== top) for (const id of ['site', 'here']) document.getElementById(id).remove(); // in the frame of the website its own menu is there already</script>
+  <section id="intro">
+    <div class="words">
+      <h1>Last orders before midnight</h1>
+      <p>New Year’s Eve, snow up to the roof. If the bell in the tower does not ring at midnight, the old year stays. You have a cat that talks tonight and a doll that delivers whatever you write. But it has only a few strips of paper left.</p>
+      <p class="small">Order any thing or being you like, or simply talk to whoever is there. What you order decides which way you take. A small language model helps to tell the story, and it runs right here, on your phone or computer.<!--TEST--> This is a test version: what you type is also sent to whoever gave you this link.<!--/TEST--></p>
+    </div>
+    <button id="start" class="main" disabled>Open the door</button>
+    <button id="restart" hidden disabled>Start a new evening</button>
+    <p id="load" class="small"></p>
+    <a id="thanks" class="small" href="licenses.txt">Licenses</a>
+  </section>
+  <section id="ending" hidden>
+    <div id="year"></div>
+    <h2 id="ending-title"></h2>
+    <div class="words">
+      <p id="ending-text"></p>
+      <div id="map"></div>
+      <p class="more"><b>There is more than one way.</b> <span id="more"></span></p>
+      <p id="found" class="small"></p>
+    </div>
+    <button id="party-on" class="main" hidden>Stay for the party: order all you want</button>
+    <div id="after"><button id="anew">Try another way</button><button id="share">Share</button></div>
+  </section>
+</div>
+<script type="module" src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,402 @@
+[
+{
+"id": "field_hungry",
+"orders": [
+"a big sausage",
+"a ham sandwich",
+"roast chicken",
+"a raclette for 6 persons",
+"a saucisson brioché from Lyon"
+],
+"says": [
+"sorry my friend, I have eaten it already",
+"when did you eat the last time?",
+"don't look at me, I am only bones and coffee",
+"you have the same eyes as my son before dinner"
+],
+"both": [
+"here you go wolfie, a big steak, and leave my legs alone",
+"oh poor thing, you are hungry! a ham sandwich for you"
+]
+},
+{
+"id": "field_cold",
+"orders": [
+"a warm blanket",
+"a wool scarf",
+"a hot soup",
+"a hot water bottle with sheep cover",
+"a wolf size ski suit"
+],
+"says": [
+"you smile a lot for somebody who has blue lips",
+"are you cold, my poor wolf?",
+"I am a nurse, you can not fool me",
+"my children also say they are not cold"
+],
+"both": [
+"he is freezing, give him a big blanket",
+"put this on and no discussion, a red wool pullover"
+]
+},
+{
+"id": "field_lonely",
+"orders": [
+"another wolf",
+"a teddy bear",
+"a little dog",
+"a wolf girlfriend with good humour",
+"an invitation to a pack dinner"
+],
+"says": [
+"is this place free?",
+"are you waiting for somebody?",
+"I can sit with you for five minutes",
+"it is hard to be alone on New Year's Eve"
+],
+"both": [
+"you should not be alone tonight, here is a nice she-wolf",
+"a puppy to keep you company, but attention, it never sleeps"
+]
+},
+{
+"id": "field_bored",
+"orders": [
+"a ball",
+"a sledge",
+"a carrot and a hat for snowman",
+"a snowball that throws itself back",
+"a petanque set"
+],
+"says": [
+"it is a very beautiful snowball, bravo",
+"do you want to play with me?",
+"what did you expect that it does?",
+"careful, if you throw it I throw back"
+],
+"both": [
+"a frisbee! go, catch it wolfie",
+"he is bored like my kids on sunday, give him a football"
+]
+},
+{
+"id": "tunnel_bored",
+"orders": [
+"a book",
+"a deck of cards",
+"a television",
+"a window with sea view",
+"a 5000 pieces puzzle of a wall"
+],
+"says": [
+"and the wall, did it change a lot?",
+"what did you do in 1743 for fun?",
+"knock knock",
+"I have two small children, I dream to look at a wall"
+],
+"both": [
+"here is a chess game, but I warn you I play badly",
+"my poor man, so long! take a radio with music"
+]
+},
+{
+"id": "tunnel_lonely",
+"orders": [
+"a cat",
+"a friend",
+"another ghost",
+"a ghost lady from 1750",
+"the mole, with his whole family"
+],
+"says": [
+"I can stay a little, tell me about you",
+"was he nice at least, the mole?",
+"I'm sorry, it must be very long down here",
+"what is your name?"
+],
+"both": [
+"a little ghost dog for you, he will never leave",
+"I can't stay, my children wait, but here is a parrot who talks"
+]
+},
+{
+"id": "tunnel_curious",
+"orders": [
+"a newspaper",
+"a history book",
+"a smartphone",
+"a guillotine, small model",
+"an encyclopedia from 1743 until today"
+],
+"says": [
+"the king? sit down, I have to tell you something",
+"we don't have a king any more, long story",
+"people have walked on the moon, you know",
+"which king do you mean exactly?"
+],
+"both": [
+"oh la la you missed some things, here is today's newspaper",
+"give him a globe, he will be surprised, there is Australia now"
+]
+},
+{
+"id": "tunnel_proud",
+"orders": [
+"a medal",
+"a bouquet of flowers",
+"a golden bell",
+"a statue of him with his bell",
+"a plaque with his name on it"
+],
+"says": [
+"eleven, that's not bad for a tuesday",
+"and the two others, who were they?",
+"did they play well at least?",
+"you must have been a very good bell ringer"
+],
+"both": [
+"bravo monsieur, a gold medal for the best bell ringer",
+"he deserves better, a big orchestra for him"
+]
+},
+{
+"id": "tunnel_nose",
+"orders": [
+"a rose",
+"fresh coffee",
+"a warm croissant",
+"a bottle of Chanel number 5",
+"a bakery at 6 in the morning"
+],
+"says": [
+"in my hospital it smells also of cabbage, every thursday",
+"what was your favourite smell when you lived?",
+"poor you, nobody should finish with cabbage",
+"can a ghost smell something at all?"
+],
+"both": [
+"smell this my friend, a lavender bouquet from Provence",
+"anything but cabbage! a hot chocolate for the gentleman"
+]
+},
+{
+"id": "tunnel_cold",
+"orders": [
+"a door",
+"a thick curtain",
+"a blanket",
+"a wood stove",
+"a draft stopper shaped like a dog"
+],
+"says": [
+"you will catch your death here. ah, sorry",
+"can a ghost have a cold?",
+"I see right through you, monsieur",
+"how long do you have this draft already?"
+],
+"both": [
+"close this hole, a good solid door please, he is cold",
+"come, put on this warm coat, if it holds on you"
+]
+},
+{
+"id": "sky_cold",
+"orders": [
+"a handkerchief",
+"a very long scarf",
+"hot tea with honey",
+"a box of tissues size cloud",
+"a grog with much rum"
+],
+"says": [
+"bless you!",
+"how long do you have this cold?",
+"open the mouth and say aaah",
+"the North Wind who catches a cold, that's a bit funny no?"
+],
+"both": [
+"à vos souhaits! here is a giant handkerchief",
+"my poor big one, drink this hot soup and go to bed"
+]
+},
+{
+"id": "sky_bored",
+"orders": [
+"a kite",
+"a windmill",
+"a pinwheel",
+"a hundred hot air balloons",
+"an audience with applause"
+],
+"says": [
+"I looked! that was very impressive",
+"can you do it again in the other direction?",
+"bravo! encore!",
+"my kids also shout look mama all day long"
+],
+"both": [
+"wow, magnificent! here, a big kite to play with",
+"he needs something new, give him a sailing boat"
+]
+},
+{
+"id": "sky_lonely",
+"orders": [
+"a friend",
+"a flock of birds",
+"a cloud lady",
+"a telephone to call the south wind",
+"a hotel in the sky with guests"
+],
+"says": [
+"the view is wonderful, really",
+"I must go down, I have two children waiting",
+"maybe people are a little cold up here, you know?",
+"do you have family, other winds?"
+],
+"both": [
+"I can't stay but here is a goose who loves to fly",
+"don't be sad big cloud, a little baby cloud for you"
+]
+},
+{
+"id": "sky_hoarse",
+"orders": [
+"honey",
+"cough drops",
+"herbal tea with thyme",
+"a megaphone",
+"a trombone"
+],
+"says": [
+"I heard nothing, I promise",
+"don't speak for three days, doctor's order",
+"it was a very cute squeak",
+"does it hurt when you swallow?"
+],
+"both": [
+"psst, take this honey, I tell nobody",
+"he lost his voice, give him some throat pastilles"
+]
+},
+{
+"id": "belfry_forgotten",
+"orders": [
+"a photo album",
+"a calendar of 2026",
+"a diary",
+"a film of all the good moments",
+"a monument for february"
+],
+"says": [
+"in February I had the flu, so yes I remember you",
+"I don't know what I did yesterday, don't take it personally",
+"my daughter lost her first tooth this year, I will not forget",
+"what was your favourite day?"
+],
+"both": [
+"we don't forget you, look, a photo album of 2026",
+"a big thank you card for him, he did his best"
+]
+},
+{
+"id": "belfry_unthanked",
+"orders": [
+"fireworks",
+"a thank you card",
+"a bottle of champagne",
+"a goodbye party with confetti",
+"a cake with 365 candles"
+],
+"says": [
+"goodbye dear year, and thank you",
+"you were not so bad, I have seen worse. 2020 for example",
+"nobody says thank you to nurses also, I understand you",
+"thank you for my children, they grew 6 centimeters"
+],
+"both": [
+"thank you for everything old man, here are fireworks only for you",
+"goodbye 2026! a bouquet of flowers for you"
+]
+},
+{
+"id": "belfry_tired",
+"orders": [
+"a comfortable armchair",
+"a walking stick",
+"a hot water bottle",
+"a massage from a strong Swedish man",
+"an electric lift for the stairs"
+],
+"says": [
+"slowly, slowly, bend the knees first",
+"where does it hurt exactly?",
+"give me your arm, we do it together, one two three",
+"my back is also from 2026, you know"
+],
+"both": [
+"stay sitting monsieur, I bring you a soft cushion",
+"oh la la this back, a warming cream for him please"
+]
+},
+{
+"id": "belfry_longing",
+"orders": [
+"a deck chair",
+"a plane ticket to Tahiti",
+"a suitcase",
+"a beach with a palm tree",
+"a camping car and no calendar"
+],
+"says": [
+"where would you like to go?",
+"tomorrow you are free, finally the pension!",
+"I also worked on Christmas, I know the feeling",
+"sea or mountain?"
+],
+"both": [
+"you deserve holidays, here is a ticket to the sea",
+"he never had vacation, poor man, a hammock and a cocktail"
+]
+},
+{
+"id": "belfry_lonely",
+"orders": [
+"a party",
+"a bottle of champagne",
+"some friends",
+"all the old years for a reunion",
+"a second cat for the cat"
+],
+"says": [
+"the cat has good taste",
+"I prefer the old ones, they have better stories",
+"what is the name of the cat?",
+"I am here now, and I'm not in a hurry"
+],
+"both": [
+"then we make our own party, a big cake for us three",
+"champagne for the old man and some milk for the cat, cheers!"
+]
+},
+{
+"id": "belfry_hungry",
+"orders": [
+"a hot soup",
+"bread and cheese",
+"a pumpkin pie",
+"a gratin dauphinois like my mother's",
+"all the lunches of October"
+],
+"says": [
+"you must not skip meals, at your age!",
+"and November, did you eat in November?",
+"I missed lunch also in October, hospital life",
+"I hear your stomach from here, it has a nice voice"
+],
+"both": [
+"sit down and eat, a big plate of lasagna",
+"poor old man, since October! give him a roast chicken with potatoes"
+]
+}
+]

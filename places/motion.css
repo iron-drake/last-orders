@@ -1,0 +1,20 @@
+/* What moves in the places, and which mood is visible. Everything on one beat of 200 ms, in poses, like a film drawn by hand: few and small repaints beside a language model. */
+.who > g { visibility: hidden; }
+svg:not([data-who]) .who > .waits, [data-who="waits"] .who > .waits, [data-who="likes"] .who > .likes, [data-who="fears"] .who > .fears { visibility: visible; }
+.ice { transition: opacity .8s; } [data-thaw] .ice { opacity: 0; }
+.opened { visibility: hidden; } [data-open] .opened { visibility: visible; } [data-open] .closed { visibility: hidden; }
+/* a slow tilt around the top (style="--a: 3deg; --at: 50% 100%" changes angle and centre) */
+.sway { transform-box: fill-box; transform-origin: var(--at, 50% 0); animation: sway 3.2s steps(4) infinite alternate; }
+.bob { animation: bob 2.4s steps(4) infinite alternate; }                                  /* up and down, --y: 3px */
+.wag { transform-box: fill-box; transform-origin: var(--at, 0 100%); animation: sway .8s steps(2) infinite alternate; } /* a tail */
+.breathe { transform-box: fill-box; transform-origin: 50% 100%; animation: breathe 3.2s steps(4) infinite alternate; }
+.blink { animation: blink 5.2s step-end infinite; }                                       /* closed eyelids, drawn over the open eyes: visible for a moment */
+.flick { transform-box: fill-box; transform-origin: 50% 100%; animation: flick .8s step-end infinite; } /* a flame */
+.glow { animation: glow 2.4s steps(3) infinite alternate; }
+.late { animation-delay: -1.4s; }
+@keyframes sway { from { transform: rotate(calc(var(--a, 2deg) * -1)); } to { transform: rotate(var(--a, 2deg)); } }
+@keyframes bob { from { transform: none; } to { transform: translateY(var(--y, 3px)); } }
+@keyframes breathe { from { transform: none; } to { transform: scaleY(1.015); } }
+@keyframes blink { 0%, 100% { opacity: 0; } 94% { opacity: 1; } 97% { opacity: 0; } }
+@keyframes flick { 0% { transform: none; } 25% { transform: scale(.94, 1.08); } 50% { transform: scale(1.05, .94); } 75% { transform: skewX(4deg); } }
+@keyframes glow { from { opacity: .75; } to { opacity: 1; } }

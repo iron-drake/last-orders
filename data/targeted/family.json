@@ -1,0 +1,876 @@
+[
+{
+"id": "field_hungry",
+"orders": [
+{
+"typed": "meat",
+"how": "wolves love meat"
+},
+{
+"typed": "big steak",
+"how": "fills a big stomach"
+},
+{
+"typed": "onigiri",
+"how": "easy to eat, makes full"
+},
+{
+"typed": "hot ramen",
+"how": "warm and filling in the snow"
+},
+{
+"typed": "100 gyoza",
+"how": "many, enough for a wolf"
+},
+{
+"typed": "toshikoshi soba",
+"how": "New Year's Eve noodles for him"
+},
+{
+"typed": "kibi dango",
+"how": "Momotaro makes animal friends with it"
+},
+{
+"typed": "all you can eat yakiniku",
+"how": "meat until the stomach is quiet"
+},
+{
+"typed": "grandma with too much food",
+"how": "grandma always gives more food"
+}
+],
+"words": [
+"Are you hungry? It's ok, me too",
+"I heard your stomach! hahaha",
+"Let's eat dinner together"
+]
+},
+{
+"id": "field_cold",
+"orders": [
+{
+"typed": "blanket",
+"how": "keeps the wolf warm"
+},
+{
+"typed": "kotatsu",
+"how": "warm table, nobody wants to leave"
+},
+{
+"typed": "fire",
+"how": "melts the ice in its fur"
+},
+{
+"typed": "onsen",
+"how": "hot bath melts the ice"
+},
+{
+"typed": "kairo",
+"how": "small hand warmer for cold paws"
+},
+{
+"typed": "big scarf and hat",
+"how": "warm neck and ears"
+},
+{
+"typed": "hair dryer",
+"how": "dries and warms the icy fur"
+},
+{
+"typed": "Charmander",
+"how": "has a fire on its tail"
+},
+{
+"typed": "capybaras in hot bath",
+"how": "they share the warm bath"
+}
+],
+"words": [
+"You look cold. Are you okay?",
+"Come here, I will hug you",
+"You don't have to hide it, it is really cold"
+]
+},
+{
+"id": "field_lonely",
+"orders": [
+{
+"typed": "friend",
+"how": "then it is not alone"
+},
+{
+"typed": "another wolf",
+"how": "a wolf that calls it"
+},
+{
+"typed": "a wolf family",
+"how": "it belongs to somebody again"
+},
+{
+"typed": "puppy",
+"how": "cute and always wants to play"
+},
+{
+"typed": "shiba inu",
+"how": "dog cousin becomes its friend"
+},
+{
+"typed": "telephone",
+"how": "it can call the other wolves"
+},
+{
+"typed": "a letter from the wolves",
+"how": "somebody has thought of it"
+},
+{
+"typed": "Totoro",
+"how": "big soft friend in the forest"
+},
+{
+"typed": "karaoke machine",
+"how": "howl together, others hear it"
+}
+],
+"words": [
+"I call you! Awooooo!",
+"Do you want to be my friend?",
+"What is your name? Come with us"
+]
+},
+{
+"id": "field_bored",
+"orders": [
+{
+"typed": "ball",
+"how": "it can run and play"
+},
+{
+"typed": "Nintendo Switch",
+"how": "games are never boring"
+},
+{
+"typed": "frisbee",
+"how": "dogs and wolves love catching it"
+},
+{
+"typed": "manga",
+"how": "many volumes to read"
+},
+{
+"typed": "snowman",
+"how": "something new to look at"
+},
+{
+"typed": "a rabbit that plays tag",
+"how": "running game in the snow"
+},
+{
+"typed": "sled",
+"how": "fun ride down the hill"
+},
+{
+"typed": "1000 piece puzzle",
+"how": "counts pieces instead of trees"
+},
+{
+"typed": "one more tree",
+"how": "it must count again, haha"
+}
+],
+"words": [
+"Let's play tag! You are it!",
+"How many trees are there?",
+"Do you want to play shiritori with me?"
+]
+},
+{
+"id": "tunnel_bored",
+"orders": [
+{
+"typed": "video game",
+"how": "new game after 280 years"
+},
+{
+"typed": "UNO",
+"how": "card game for two or more"
+},
+{
+"typed": "another ghost to play cards",
+"how": "finally somebody to play against"
+},
+{
+"typed": "shogi",
+"how": "long game with a partner"
+},
+{
+"typed": "TV",
+"how": "always something new to watch"
+},
+{
+"typed": "One Piece all volumes",
+"how": "takes very long to read"
+},
+{
+"typed": "karuta",
+"how": "Japanese New Year card game"
+},
+{
+"typed": "Hanako from the toilet",
+"how": "famous ghost girl plays with him"
+},
+{
+"typed": "a cat",
+"how": "cats steal the cards, never boring"
+}
+],
+"words": [
+"Let's play cards together! I am strong",
+"Did you win or lose?",
+"Do you know rock paper scissors?"
+]
+},
+{
+"id": "tunnel_lonely",
+"orders": [
+{
+"typed": "a ghost friend",
+"how": "a ghost can stay forever"
+},
+{
+"typed": "cat",
+"how": "it stays and sleeps with him"
+},
+{
+"typed": "ghost dog",
+"how": "loyal dog never goes away"
+},
+{
+"typed": "Hachiko",
+"how": "the dog who always waits"
+},
+{
+"typed": "smartphone",
+"how": "he can talk with us always"
+},
+{
+"typed": "photo of us",
+"how": "he keeps it when we go"
+},
+{
+"typed": "obake family",
+"how": "he gets a whole ghost family"
+},
+{
+"typed": "a parrot that talks",
+"how": "somebody to talk to every day"
+},
+{
+"typed": "haunted house with many visitors",
+"how": "visitors come every day"
+}
+],
+"words": [
+"We will come back tomorrow, I promise",
+"You can come with us!",
+"Nice to meet you! What is your name?"
+]
+},
+{
+"id": "tunnel_curious",
+"orders": [
+{
+"typed": "history book",
+"how": "tells everything since 1743"
+},
+{
+"typed": "smartphone",
+"how": "he can search everything himself"
+},
+{
+"typed": "history teacher",
+"how": "begins at the beginning, talks long"
+},
+{
+"typed": "library",
+"how": "all books, nothing left out"
+},
+{
+"typed": "Doraemon",
+"how": "shows him history by time machine"
+},
+{
+"typed": "a newspaper from every year",
+"how": "280 years of news in order"
+},
+{
+"typed": "history manga",
+"how": "easy to read, with pictures"
+},
+{
+"typed": "very old turtle",
+"how": "it was alive and saw much"
+},
+{
+"typed": "my grandpa",
+"how": "his old stories never end"
+}
+],
+"words": [
+"People went to the moon!",
+"Now we have trains, planes, and Pokemon",
+"Sorry, it is long. Can I tell you tomorrow?"
+]
+},
+{
+"id": "tunnel_proud",
+"orders": [
+{
+"typed": "stone with his name",
+"how": "exactly what he is missing"
+},
+{
+"typed": "gold statue of him",
+"how": "even better than a stone"
+},
+{
+"typed": "trophy number 1",
+"how": "he was the first"
+},
+{
+"typed": "gold medal",
+"how": "honors the first bell ringer"
+},
+{
+"typed": "stone and chisel",
+"how": "we write his name ourselves"
+},
+{
+"typed": "flowers and incense",
+"how": "we honor the dead this way"
+},
+{
+"typed": "a bell with his name",
+"how": "everybody hears and reads his name"
+},
+{
+"typed": "book about the first bell ringer",
+"how": "people will read his story"
+},
+{
+"typed": "Hollywood star with his name",
+"how": "famous people have one"
+}
+],
+"words": [
+"You were the first! That is so cool",
+"Tell me your name, I will remember it",
+"Thank you for ringing the bell"
+]
+},
+{
+"id": "tunnel_nose",
+"orders": [
+{
+"typed": "flowers",
+"how": "they smell very nice"
+},
+{
+"typed": "curry rice",
+"how": "everybody loves this smell"
+},
+{
+"typed": "fresh bread",
+"how": "best smell in the morning"
+},
+{
+"typed": "coffee",
+"how": "smells good without drinking"
+},
+{
+"typed": "incense",
+"how": "ghosts in Japan get incense"
+},
+{
+"typed": "yakitori shop",
+"how": "the smoke smells so delicious"
+},
+{
+"typed": "yaki imo",
+"how": "sweet hot potato smell in winter"
+},
+{
+"typed": "new tatami",
+"how": "smells like grass and home"
+},
+{
+"typed": "my dad's socks",
+"how": "strong smell, wakes up the dead"
+}
+],
+"words": [
+"What smell do you like best?",
+"Sorry nobody thought of that. Poor you",
+"I had curry today, can you smell it?"
+]
+},
+{
+"id": "sky_cold",
+"orders": [
+{
+"typed": "giant scarf",
+"how": "big enough for a cloud"
+},
+{
+"typed": "kotatsu",
+"how": "the warmest place in Japan"
+},
+{
+"typed": "sun",
+"how": "warms the whole sky"
+},
+{
+"typed": "hot cocoa",
+"how": "warm from the inside"
+},
+{
+"typed": "very big blanket",
+"how": "covers the whole cloud"
+},
+{
+"typed": "onsen",
+"how": "clouds become warm steam there"
+},
+{
+"typed": "south wind",
+"how": "warm wind can hug him"
+},
+{
+"typed": "1000 kairo",
+"how": "many hand warmers for big cloud"
+},
+{
+"typed": "dragon that breathes fire",
+"how": "a flying heater"
+}
+],
+"words": [
+"Are you cold? I ask you now",
+"Come in, I open the door for you",
+"Poor wind, you must be freezing"
+]
+},
+{
+"id": "sky_bored",
+"orders": [
+{
+"typed": "kite",
+"how": "wind can play with it"
+},
+{
+"typed": "pinwheels",
+"how": "blowing makes them turn, fun"
+},
+{
+"typed": "soap bubbles",
+"how": "he blows a million bubbles"
+},
+{
+"typed": "game console",
+"how": "something else than blowing"
+},
+{
+"typed": "wind chimes",
+"how": "his blowing becomes music"
+},
+{
+"typed": "trumpet",
+"how": "he is good at blowing"
+},
+{
+"typed": "fireworks",
+"how": "beautiful show for tonight"
+},
+{
+"typed": "Kohaku on TV",
+"how": "everybody watches it tonight"
+},
+{
+"typed": "a beach with palm trees",
+"how": "wind needs a holiday"
+}
+],
+"words": [
+"Tonight we ring the bell. Come with us!",
+"You can take a holiday today",
+"Let's play! Can you blow my hat?"
+]
+},
+{
+"id": "sky_lonely",
+"orders": [
+{
+"typed": "friend",
+"how": "somebody who stays with him"
+},
+{
+"typed": "another cloud",
+"how": "cloud friend in the sky"
+},
+{
+"typed": "kite",
+"how": "it only comes out with wind"
+},
+{
+"typed": "children with kites",
+"how": "they are happy when wind comes"
+},
+{
+"typed": "penguins",
+"how": "they like cold and stay outside"
+},
+{
+"typed": "Kintoun",
+"how": "Goku's flying cloud is his friend"
+},
+{
+"typed": "snow woman",
+"how": "Yuki-onna likes the cold too"
+},
+{
+"typed": "house with open door",
+"how": "finally he can go inside"
+},
+{
+"typed": "koinobori",
+"how": "fish flags swim only with wind"
+}
+],
+"words": [
+"I am outside! I stay with you",
+"In summer everybody loves you!",
+"Please be our friend, Mr. Wind"
+]
+},
+{
+"id": "sky_hoarse",
+"orders": [
+{
+"typed": "throat candy",
+"how": "good for a sore throat"
+},
+{
+"typed": "hot tea with honey",
+"how": "makes the throat soft"
+},
+{
+"typed": "cough medicine",
+"how": "stops the cough"
+},
+{
+"typed": "doctor",
+"how": "looks in his throat"
+},
+{
+"typed": "honey lemon",
+"how": "mom makes it for a cold"
+},
+{
+"typed": "warm scarf",
+"how": "keeps the throat warm"
+},
+{
+"typed": "negi for the neck",
+"how": "grandma's trick for a cold"
+},
+{
+"typed": "electric fan",
+"how": "it blows and he can rest"
+},
+{
+"typed": "giant mask",
+"how": "in Japan we wear masks"
+}
+],
+"words": [
+"Are you ok? Please rest your voice",
+"Don't blow today. Go to bed early",
+"Get well soon, Mr. Wind"
+]
+},
+{
+"id": "belfry_forgotten",
+"orders": [
+{
+"typed": "photo album",
+"how": "photos keep the year"
+},
+{
+"typed": "camera",
+"how": "we take a picture with him"
+},
+{
+"typed": "diary of 2026",
+"how": "every day is written there"
+},
+{
+"typed": "purikura machine",
+"how": "cute photo stickers of us together"
+},
+{
+"typed": "statue of 2026",
+"how": "everybody sees it every year"
+},
+{
+"typed": "2026 calendar",
+"how": "we keep it on the wall"
+},
+{
+"typed": "time capsule",
+"how": "we open it later and remember"
+},
+{
+"typed": "elephant",
+"how": "elephants never forget"
+},
+{
+"typed": "T-shirt I love 2026",
+"how": "we wear him next year"
+}
+],
+"words": [
+"I will never forget you",
+"I was 9 in 2026. I remember everything",
+"You were a good year!"
+]
+},
+{
+"id": "belfry_unthanked",
+"orders": [
+{
+"typed": "thank you card",
+"how": "finally somebody says thank you"
+},
+{
+"typed": "flowers",
+"how": "you give flowers to say thanks"
+},
+{
+"typed": "cake with thank you",
+"how": "sweet and says it"
+},
+{
+"typed": "1000 thank you letters",
+"how": "from everybody at the same time"
+},
+{
+"typed": "medal",
+"how": "for working every single day"
+},
+{
+"typed": "choir that sings arigato",
+"how": "many voices say thank you"
+},
+{
+"typed": "senbazuru",
+"how": "1000 paper cranes made with heart"
+},
+{
+"typed": "oseibo gift",
+"how": "Japanese year-end thank you present"
+},
+{
+"typed": "people clapping",
+"how": "big applause for twelve months"
+}
+],
+"words": [
+"Thank you for 2026!",
+"Otsukaresama deshita! Thank you for every day",
+"Thank you, I had a very fun year"
+]
+},
+{
+"id": "belfry_tired",
+"orders": [
+{
+"typed": "chair",
+"how": "he can sit down"
+},
+{
+"typed": "foot bath",
+"how": "warm water for tired feet"
+},
+{
+"typed": "massage chair",
+"how": "makes the whole body feel good"
+},
+{
+"typed": "soft slippers",
+"how": "feet do not hurt any more"
+},
+{
+"typed": "elevator",
+"how": "no more 199 steps"
+},
+{
+"typed": "bed",
+"how": "he can finally sleep"
+},
+{
+"typed": "onsen",
+"how": "the best thing after long walking"
+},
+{
+"typed": "foot sheets",
+"how": "cool patches, dad uses them"
+},
+{
+"typed": "cat bus",
+"how": "carries him, soft seats"
+}
+],
+"words": [
+"Otsukaresama! Please sit down",
+"I will massage your feet",
+"You walked so far, you are amazing"
+]
+},
+{
+"id": "belfry_longing",
+"orders": [
+{
+"typed": "sea",
+"how": "he sees it at last"
+},
+{
+"typed": "beach",
+"how": "sand and waves for him"
+},
+{
+"typed": "ticket to Okinawa",
+"how": "most beautiful sea in Japan"
+},
+{
+"typed": "ship",
+"how": "he can travel on the sea"
+},
+{
+"typed": "seashell",
+"how": "you hear the sea in it"
+},
+{
+"typed": "dokodemo door",
+"how": "open it and be at sea"
+},
+{
+"typed": "aquarium",
+"how": "a little sea with fish"
+},
+{
+"typed": "Hokusai wave picture",
+"how": "famous big wave to look at"
+},
+{
+"typed": "turtle from Urashima Taro",
+"how": "carries him to the sea palace"
+}
+],
+"words": [
+"Let's go to the sea together now!",
+"The sea is big and blue and salty",
+"It is not over, we still have time"
+]
+},
+{
+"id": "belfry_lonely",
+"orders": [
+{
+"typed": "big teddy bear",
+"how": "he can hug it"
+},
+{
+"typed": "my family",
+"how": "we all hug him now"
+},
+{
+"typed": "grandma",
+"how": "she gives the best hugs"
+},
+{
+"typed": "party with many people",
+"how": "he is there this time"
+},
+{
+"typed": "clock that is fast",
+"how": "midnight comes early for him"
+},
+{
+"typed": "Baymax",
+"how": "soft robot made for hugging"
+},
+{
+"typed": "New Year 2027 baby",
+"how": "they can hug at midnight"
+},
+{
+"typed": "video of midnight",
+"how": "he can see the hugs"
+},
+{
+"typed": "free hug panda",
+"how": "fluffy and hugs everybody"
+}
+],
+"words": [
+"Come here, I hug you now!",
+"Happy New Year! You are the first",
+"Let's do the countdown together now"
+]
+},
+{
+"id": "belfry_hungry",
+"orders": [
+{
+"typed": "Christmas cake",
+"how": "he missed it at Christmas"
+},
+{
+"typed": "toshikoshi soba",
+"how": "everybody eats it tonight"
+},
+{
+"typed": "KFC chicken bucket",
+"how": "Japanese Christmas dinner for him"
+},
+{
+"typed": "sushi",
+"how": "special food for a special day"
+},
+{
+"typed": "osechi",
+"how": "New Year food he never gets"
+},
+{
+"typed": "hot oden",
+"how": "warm and good in cold tower"
+},
+{
+"typed": "mochi, but small pieces",
+"how": "tasty, and safe for old men"
+},
+{
+"typed": "kaiten sushi restaurant",
+"how": "food comes to him by itself"
+},
+{
+"typed": "12 cakes, one every month",
+"how": "he catches up the whole year"
+}
+],
+"words": [
+"Let's eat together, you first!",
+"What do you want to eat most?",
+"Sorry we ate without you. Itadakimasu together!"
+]
+}
+]

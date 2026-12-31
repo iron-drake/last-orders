@@ -1,0 +1,109 @@
+🐒|monkey,chimpanzee,chimp,ape,baboon,curious george,macaque,snow monkey,capuchin,monkeys,king louie,abu|animal|2|hops|over|up|y|l|l|l|l|steals your hat and wears it better than you
+🦍|gorilla,king kong,donkey kong,silverback,harambe,kong|animal|4|walks|over|up|y|f|l|f|f|beats its chest once and looks if somebody has noticed
+🦧|orangutan,orang-utan,orang utan|animal|3|walks|over|up|y|l|l|-|l|looks at you like an old uncle who knows it all
+🐕|dog,puppy,golden retriever,labrador,doggo,husky,huskies,german shepherd,dachshund,bulldog,shiba,shiba inu,beagle,chihuahua,corgi,saint bernard,st bernard,st. bernard,lassie,scooby doo,snoopy,dalmatian,sheepdog,border collie,puppies,pug,terrier,rottweiler,doggy,rescue dog,avalanche dog,hachiko,akita,great dane,hound,pitbull,doge,sled dogs,sled dog,goofy,balto,pluto dog,dobermann,doberman,bluey,pluto the dog,gromit|animal|2|walks|over|-|y|l|l|l|l|digs three holes and is very happy about all of them
+🦮|guide dog,service dog,police dog,therapy dog,guard dog,hunting dog,bloodhound,detection dog|animal|2|walks|over|-|y|l|l|-|l|sits down, although nobody has said sit
+🐩|poodle,lap dog,show dog|animal|2|walks|over|-|-|l|l|l|l|walks past the mirror twice, just to be sure
+🐺|wolf,she-wolf,female wolf,girl wolf,lady wolf,wolf girlfriend,second wolf,another wolf,werewolf,girlfriend for the wolf,wolf friend,wolf pack,alpha wolf,wolves,wolf puppy,wolf cub,wolf wife,coyote,wolf puppies,hyena,jackal,dingo|animal|3|walks|over|-|y|l|f|-|f|howls, and somebody far away howls back
+🦊|fox,nine-tailed fox,kitsune,red fox,arctic fox,nick wilde,fennec|animal|2|walks|over|-|-|l|l|l|l|has a plan, and you are not in it
+🦝|raccoon,racoon,tanuki,trash panda,rocket raccoon,badger,honey badger,red panda,mongoose|animal|2|walks|under|-|-|-|l|-|l|washes everything it finds, also your phone
+🐈|cat,kitten,kitty,another cat,second cat,garfield,tomcat,cats,kittens,siamese cat,pussycat,puss,cat girlfriend,persian cat,fluffy cat,sphynx cat|animal|2|walks|-|up|-|f|l|l|l|looks at the other cat, and nobody says a word
+🐈‍⬛|black cat,salem,luna cat,jiji|animal|2|walks|-|up|-|f|l|-|f|crosses your way from the left, then from the right
+🦁|lion,lioness,simba,mufasa,aslan,mountain lion,puma,cougar,lions|animal|4|walks|over|-|y|f|f|f|f|yawns, and one can see all the way in
+🐅|tiger,siberian tiger,snow leopard,leopard,cheetah,panther,jaguar,tigers,bagheera,shere khan,lynx,sabre-toothed tiger,sabertooth,saber tooth tiger,ocelot|animal|4|walks|over|-|y|f|f|-|f|walks around you once, very slowly
+🐎|horse,pony,stallion,trojan horse,wild horse,horses,spirit horse,zebra,shetland pony,mustang horse,white horse,black beauty,horse carriage,horse-drawn sleigh,carriage,pegasus foal,horse and carriage,tauntaun|animal|4|walks|over|-|y|f|l|-|l|stamps with one foot and wants the carrot that you do not have
+🦄|unicorn,pegasus,my little pony,flying horse,unicorns|animal|4|walks|air|up|y|l|l|l|l|smells of sugar and knows that nobody will believe you
+🫎|moose,elk|animal|4|walks|over|through|y|f|l|-|-|stands in the way and has all the time in the world
+🫏|donkey,mule,eeyore,shreks donkey|animal|3|walks|over|-|y|l|l|-|l|agrees to nothing, on principle
+🦌|deer,reindeer,rudolph,rudolph the red-nosed reindeer,stag,bambi,roe deer,santas reindeer,reindeers,8 reindeer,sven,gazelle,antelope,rudolf|animal|3|hops|air|up|y|l|l|l|l|has a red nose and does not want to talk about it
+🦬|bison,buffalo,ox,bull,water buffalo,yak,bulls,minotaur,wildebeest,cape buffalo|animal|4|walks|over|through|y|f|f|f|f|lowers its head and looks for something red
+🐄|cow,cattle,calf,highland cow,cows,milk cow,pink cow,milka cow,heifer|animal|4|walks|over|-|y|l|l|-|l|chews on something and has seen everything
+🐖|pig,piglet,peppa pig,piggy,wild boar,boar,sow,guinea hog,pigs,pumba,pumbaa,hog,babe|animal|2|walks|under|-|-|l|l|-|l|finds a truffle where there has never been one
+🐑|sheep,lamb,ram,shaun the sheep,sheeps,ewe,flock of sheep,black sheep,mutton,dolly the sheep|animal|2|walks|-|-|-|l|l|l|l|says baa and makes everybody count and yawn
+🐐|goat,billy goat,mountain goat,chamois,ibex,goats,alpine goat|animal|2|hops|over|up|y|l|l|-|-|stands on the highest thing in the room and eats a paper strip
+🐪|camel,dromedary,two-humped camel,desert ship|animal|4|walks|over|-|y|f|l|-|l|chews, looks down on everybody and spits a little
+🦙|llama,alpaca,lama,kuzco|animal|3|walks|over|-|-|l|l|l|l|has better hair than anybody here
+🦒|giraffe,melman,giraffes|animal|5|walks|over|up|y|-|l|l|l|looks into the first floor and says that nobody is in
+🐘|elephant,dumbo,elephants,war elephant,babar,jumbo|animal|5|walks|over|through|y|f|l|f|l|wipes its feet first
+🦣|mammoth,woolly mammoth,manny,mamoth,mastodon|animal|5|walks|over|through|y|f|l|f|l|says that this is not real snow, back then there was real snow
+🦏|rhino,rhinoceros,triceratops,rhinos|animal|4|walks|over|through|y|f|f|f|f|does not see well, but that is not its problem
+🦛|hippo,hippopotamus,hippos,fiona|animal|4|walks|over|through|y|f|l|f|-|sits down, and now there is a new pond
+🐁|mouse,mice,rat,mickey mouse,jerry,rats,lab mouse,remy,stuart little,minnie mouse,gerbil,shrew,sewer rat|animal|1|crawls|under|through|-|l|l|-|-|takes a crumb, bows and is gone through a hole that was not there before
+🐹|hamster,guinea pig,hamsters,hamtaro,giant hamster,hamster wheel|animal|1|crawls|under|-|-|l|l|l|l|puts everything into its cheeks, also things that are not food
+🐇|rabbit,bunny,hare,bugs bunny,white rabbit,easter bunny,rabbits,bunnies,killer rabbit,jackalope,peter rabbit,miffy|animal|1|hops|under|-|-|l|l|l|l|looks at its watch and says that it is late
+🐿️|squirrel,chipmunk,alvin,flying squirrel,scrat,chip and dale,squirrels,marmot,groundhog,prairie dog|animal|1|hops|under|up|-|l|l|l|l|hides a nut and has already forgotten where
+🦫|beaver,beavers,platypus,muskrat,perry the platypus|animal|2|walks|over|through|-|l|l|-|-|looks at the wooden door and licks its teeth
+🦔|hedgehog,sonic,porcupine,mole,moles,echidna,sonic the hedgehog,giant mole,little mole,star-nosed mole,maulwurf,armadillo,diglett,mole machine|animal|1|crawls|under|through|-|l|l|-|-|puts on a very small helmet
+🦇|bat,vampire bat,bats,flying fox,fruit bat|animal|1|flies|-|up|-|-|l|l|-|hangs itself on the lamp and sees you the right way up
+🐻|bear,grizzly,grizzly bear,brown bear,baloo,yogi bear,black bear,masha and the bear,bears,balu,kodiak|animal|4|walks|over|through|y|f|f|-|f|was asleep until a moment ago and wants to know who did that
+🐻‍❄️|polar bear,ice bear,polar bears,knut|animal|4|walks|over|through|y|f|f|-|f|looks at the snow and says: finally, somebody has heating under control
+🐨|koala,koalas|animal|2|crawls|-|up|-|l|l|l|l|holds on to your leg and falls asleep there
+🐼|panda,panda bear,giant panda,po,kung fu panda,pandas|animal|3|rolls|over|-|-|l|l|l|l|sits down, eats and is not available for anything else
+🦥|sloth,sloths,sid,lazy animal|animal|2|crawls|-|up|-|l|l|l|l|lifts one arm to say hello and will be finished in March
+🦦|otter,otters,ferret,weasel,mink,meerkat,timon,marten,stoat,capybara,capybaras,nutria,sea otter|animal|2|walks|over|-|-|l|l|l|l|slides down whatever there is and wants to do it again
+🦨|skunk,pepe le pew,stinky animal|animal|2|walks|-|-|-|f|-|f|f|lifts its tail, and everybody suddenly has something to do elsewhere
+🦘|kangaroo,wallaby,joey,kangaroos,boxing kangaroo,skippy|animal|3|hops|over|up|y|f|l|l|l|has its hands in its pocket and looks for change
+🦃|turkey,ostrich,emu,roadrunner|animal|2|walks|-|-|-|l|l|-|l|says something loud and is proud of its neck
+🐔|chicken,hen,chickens,rooster,cock,cockerel,rubber chicken,flock of chickens,hens|animal|1|walks|-|-|y|l|l|l|l|finds a worm in the snow and tells everybody
+🐥|chick,duckling,baby chick,tweety,chicks,baby bird,baby chicks,ducklings,hatching egg|animal|1|walks|-|-|-|l|l|l|l|says peep and thinks that you are its mother
+🐦|bird,sparrow,robin,songbird,canary,crow,raven,pigeon,seagull,magpie,birds,blackbird,swallow,woodpecker,hummingbird,starling,stork,crane bird,jackdaw,blue tit,finch,seagulls,cuckoo,pigeons,kiwi bird,crows,vulture,condor,storks,albatross,flock of birds,ravens,carrier pigeon,homing pigeon,nightingale,pelican,gull,angry bird,angry birds,puffin|animal|1|flies|-|up|y|l|l|l|l|sits on the highest point and comments on everything
+🐧|penguin,emperor penguin,pingu,penguins,linux penguin,tux,baby penguin,private,rockhopper|animal|2|walks|over|-|-|l|l|l|l|slides past on its belly without saying hello
+🕊️|dove,white dove,peace dove,doves,holy spirit|animal|1|flies|-|up|-|l|l|l|l|brings a small green branch and does not say from where
+🦅|eagle,falcon,hawk,bald eagle,giant eagle,eagles,osprey,griffin,hippogriff,buckbeak,big bird,gryphon,gwaihir,giant bird|animal|3|flies|air|up|y|f|l|l|l|looks at you as if you were a very large mouse
+🦆|duck,donald duck,rubber duck,goose,geese,mallard,scrooge mcduck,ducks,ugly duckling,daffy duck,rubber duckie,wild goose,untitled goose,gander|animal|1|walks|-|-|y|l|l|l|l|says quack, and there is nothing one could add
+🦢|swan,swans,black swan,heron,ibis,egret|animal|2|floats|-|-|-|-|l|l|l|is so elegant that the cat hides its paws
+🦉|owl,hedwig,snowy owl,owls,night owl,hoot owl,barn owl,bubo,errol,wise owl|animal|2|flies|-|up|y|l|l|l|l|turns its head once all the way around and saw it coming
+🦤|dodo,archaeopteryx,extinct bird|animal|2|walks|-|-|-|l|l|-|l|asks how the others are
+🪶|feather,feathers,down feathers,quill feather|other|1|floats|-|-|-|-|l|l|-|takes its time
+🦩|flamingo,flamingos,pink flamingo|animal|2|walks|-|-|-|l|l|l|l|stands on one leg, and nobody dares to push
+🦚|peacock feathers,bird of paradise,peacock,peacocks|animal|2|walks|-|-|-|l|l|l|l|opens everything it has and waits for you to say something
+🦜|parrot,cockatoo,macaw,iago,parakeet,budgie,polly,lovebird,parrots,budgerigar|animal|1|flies|-|up|y|l|l|l|l|repeats your last sentence, and now it sounds stupid
+🪽|wing,wings,angel wings,wings of icarus,winged shoes,hermes shoes|clothing|2|flies|air|up|-|l|f|l|l|unfolds itself and knocks over two cups
+🐦‍🔥|phoenix,fawkes,firebird,ho-oh,moltres|monster|3|flies|air|up|y|f|f|f|l|falls into ashes and comes back with better hair
+🐸|frog,toad,kermit,frog prince,pepe,bullfrog,frogs,tadpole,toads,tree frog,michigan j frog|animal|1|hops|-|-|-|l|l|l|l|says that it is a prince, but they all say that
+🐊|crocodile,alligator,croc,godzilla junior,caiman,crocodiles,schnappi|animal|4|crawls|over|through|y|f|f|-|f|smiles with all of its teeth and does not mean it like that
+🐢|turtle,tortoise,turtles,squirtle,sea turtle,crush,giant turtle|animal|2|crawls|-|-|y|l|l|-|l|sets off and will be there soon, by its own standards
+🦎|lizard,gecko,salamander,chameleon,iguana,newt,axolotl,lizards,komodo dragon,pascal,geckos|animal|1|crawls|-|up|-|l|l|-|-|runs up the wall and leaves its tail behind as a present
+🐍|snake,cobra,python,snakes,rattlesnake,anaconda,nagini,basilisk,viper,kaa,boa,giant snake,medusa,hydra|animal|2|crawls|under|up|-|f|f|f|f|says ssss, and it is not clear if that is a yes
+🐉|dragon,fire dragon,smaug,drogon,charizard,toothless,mushu,wyvern,ice dragon,dragons,haku,baby dragon,flying dragon,dragon that spits fire,falkor,fuchur,shenlong,shenron,chinese dragon,water dragon,saphira,viserion,alduin,spyro,lung dragon|monster|5|flies|air|up|y|f|f|f|f|yawns, and a curtain catches fire
+🦕|dinosaur,brontosaurus,brachiosaurus,long neck,diplodocus,dinosaurs,nessie,little foot,plesiosaur,littlefoot,dino,stegosaurus,yoshi,ankylosaurus,plesiosaurus|animal|5|walks|over|up|y|f|l|f|f|eats the leaves off the only plant in the room
+🦖|t-rex,trex,t rex,tyrannosaurus,tyrannosaurus rex,velociraptor,raptor,t-rexes,raptors,allosaurus,rex,spinosaurus,indominus rex,jurassic park|monster|5|walks|over|through|y|f|f|f|f|wants to shake hands, but the arms are too short
+🐋|whale,blue whale,moby dick,humpback whale,whales,free willy,narwhal,sperm whale,willy,sea monster whale,flying whale|animal|5|swims|over|through|y|f|l|f|l|blows, and it rains inside for a moment
+🐬|dolphin,flipper dolphin,dolphins,porpoise,beluga|animal|3|swims|-|-|y|l|l|l|l|jumps out of the snow and laughs at a joke of its own
+🦭|seal,sea lion,walrus,seals,baby seal,sea lions,manatee|animal|3|crawls|over|-|y|l|l|l|l|claps for itself and then wants a fish for it
+🐟|fish,salmon,tuna,trout,herring,sardine,sardines,goldfish,carp,cod,fresh fish,nemo,clownfish,mackerel,fishes,piranha,piranhas,eel,anchovies,frozen fish,koi,big fish,smoked salmon,tropical fish,dory,pufferfish,blowfish,electric eel,magikarp,catfish,swordfish,pike,seahorse,bucket of fish|animal|1|swims|-|-|y|l|l|l|l|looks surprised, but it always looks like that
+🦈|shark,great white shark,jaws,sharks,sharknado,hammerhead,baby shark,megalodon,land shark,blahaj,ikea shark,orca,killer whale|animal|4|swims|over|through|y|f|f|f|f|shows only its fin, and that is quite enough
+🐙|octopus,squid,giant squid,kraken baby,calamari,takoyaki octopus,cuttlefish,squidward,tentacles,giant octopus|animal|2|crawls|-|up|y|f|l|-|f|shakes hands with everybody at the same time
+🐚|shell,seashell,conch,conch shell,nautilus,sea shell,magic conch,shells|other|1|stays|-|-|y|-|l|l|l|sounds like the sea, or like a neighbour with a hair dryer
+🪼|jellyfish,medusa jelly,glowing jellyfish,jelly fish,portuguese man o war|animal|2|floats|-|-|-|f|l|l|-|floats past, shines a little and touches nobody, luckily
+🦀|crab,lobster,mr krabs,crabs,sebastian,hermit crab,king crab,crayfish,larry the lobster|animal|1|crawls|-|-|-|l|l|-|l|walks past sideways and pretends that this is the way
+🦐|shrimp,prawn,shrimps,prawns,krill,scampi|food|1|swims|-|-|-|l|-|-|l|does a somersault backwards and is embarrassed
+🦪|oyster,mussel,clam,clams,oysters,pearl oyster,mussels|food|1|stays|-|-|-|l|-|-|l|opens itself a little, sees you and closes again
+🐌|snail,slug,snails,escargot,gary,turbo snail|animal|1|crawls|-|up|-|-|l|-|-|starts the journey and leaves you the shiny part
+🦋|butterfly,butterflies,moth,caterpillar,mothra,moths,dragonfly,dragonflies,butterfree|animal|1|flies|-|up|-|l|l|l|l|sits on the cat's nose, and for a moment everything is quiet
+🐛|bug,worm,centipede,bookworm,millipede,larva,earthworm,mealworm,worms,maggot,glowworm,very hungry caterpillar,sandworm,shai-hulud,giant worm,graboid,bugs,silkworm|animal|1|crawls|under|-|-|-|-|-|-|says that it is not a bug, it is a feature
+🐜|ant,ants,termite,termites,ant colony,ant hill,army of ants,red ants|animal|1|crawls|under|through|-|-|-|-|-|carries something that is ten times bigger than itself and does not complain
+🐝|bee,bees,wasp,wasps,hornet,bumblebee,honeybee,maya the bee,swarm of bees,killer bees,bumble bee,beehive,wasp nest,hornets|animal|1|flies|-|-|y|f|l|f|f|flies three times around your head and then once more
+🐞|ladybug,ladybird,beetle,scarab,stag beetle,dung beetle,herbie,june bug,rhinoceros beetle,fireflies,firefly,glow worm,cricket,grasshopper,locust,locusts,cicada,cicadas,mantis,praying mantis,jiminy cricket,lightning bug,lightning bugs|animal|1|flies|-|up|-|l|l|l|l|walks along your finger to the very tip and flies off
+🪳|cockroach,roach,cockroaches,gregor samsa,flea,fleas,lice,bed bugs,tick,insect,insects|animal|1|crawls|-|through|-|f|-|-|f|survives everything and is a little bored by it
+🕷️|spider,tarantula,black widow,spiders,shelob,aragog,giant spider,charlotte,peter the spider|animal|1|crawls|-|up|-|f|-|-|f|waves with four legs and means it nicely
+🕸️|spider web,cobweb,web,spiderweb,world wide web|other|2|stays|-|up|-|-|l|-|-|hangs in the corner and catches a snowflake
+🦂|scorpion,scorpions,scorpion king|animal|1|crawls|-|-|-|f|-|-|f|dances sideways and holds its tail like an umbrella
+🦟|mosquito,fly,mosquitos,mosquitoes,flies,gnat,midge,fruit fly,tsetse fly,horsefly|animal|1|flies|-|through|-|f|-|-|f|says bzzz, always exactly next to your ear
+💐|flowers,bouquet,flower bouquet,bunch of flowers,flower,bouquet of flowers,funeral flowers,flower shop,wild flowers|plant|1|stays|-|-|-|-|l|l|l|smells like an apology
+🌸|cherry blossom,sakura,cherry blossoms,cherry tree,hanami,cherry blossom tree,orchid,petals|plant|1|floats|-|-|-|-|l|l|l|falls slowly, although it is the wrong month
+🪷|lotus,water lily,lotus flower,lily pad,lily|plant|1|floats|-|-|-|-|l|-|l|opens very slowly and lets nobody rush it
+🌹|rose,red rose,roses,red roses,black rose,rose petals,rose bush|plant|1|stays|-|-|-|l|l|l|l|is beautiful and has already stung somebody
+🥀|wilted flower,dead flower,dried flowers|plant|1|stays|-|-|-|-|l|-|l|hangs its head and sighs without a sound
+🌻|sunflower,daisy,tulip,tulips,sunflowers,daisies,dandelion,hyacinth,marigold,hibiscus,lavender,poppy,blossom,daffodil,forget-me-not,forget me not,forget-me-nots,forget me nots,edelweiss,flower field,pampas grass,flower wreath,flower meadow|plant|1|stays|-|-|-|-|l|l|l|turns to the brightest thing in the room, and that is the soup
+🌱|seed,seedling,sprout,magic beans,magic bean,beanstalk,seeds,bean sprout,plant,jack and the beanstalk,grass,plants,giant beanstalk,bush,hedge,sapling,acorn seed,fertilizer|plant|1|stays|-|up|-|-|l|-|l|grows a little when nobody is looking
+🪴|houseplant,potted plant,bonsai,house plant,bonsai tree,monstera,baby groot,mandrake,ficus,rubber plant|plant|2|stays|-|-|-|-|l|-|l|has been watered too much, for years
+🌲|tree,pine tree,fir tree,forest,oak tree,pine,oak,fir,birch,woods,apple tree,treebeard,groot,ent,ents,redwood,whomping willow,willow,spruce,trees,sequoia,climbing tree,tall tree,giant tree,whispering willow|plant|4|stays|-|up|y|l|-|f|l|smells of last Sunday and drops one cone on your head
+🌴|palm tree,palm,coconut tree,palm trees|plant|4|stays|-|up|-|-|l|l|l|leans to the side and asks where the sea is
+🌵|cactus,cactuses,cacti,cactus plant,saguaro|plant|2|stays|-|-|-|f|-|-|-|wants a hug and does not understand the problem
+🌾|hay,straw,wheat,corn field,rice plant,barn,haystack,hay bale,reed,grain|plant|2|stays|-|-|-|l|-|l|-|makes everybody sneeze, one after the other
+🌿|herb,mint,basil,parsley,herbs,rosemary,tea leaves,thyme,sage,mistletoe,ivy,weed,moss,catnip,marijuana,cannabis,hops,wolfsbane,vine,vines,fern,seaweed,nori|plant|1|stays|-|up|-|l|l|-|l|smells so good that the cat lies down on it
+🍀|four-leaf clover,four leaf clover,clover,shamrock,lucky clover,luck|plant|1|stays|-|-|-|-|l|-|l|has four leaves and wears one of them behind the ear
+🍁|leaf,leaves,maple leaf,autumn leaves,autumn,pile of leaves,fallen leaves,fall leaves,canada,dry leaves|plant|1|floats|-|-|-|-|l|l|l|falls, turns, and falls again, because it was so nice
+🪹|nest,birds nest,bird nest,bird house,birdhouse|building|1|stays|-|-|-|-|-|-|-|is empty, but tidy
+🍄|mushroom,toadstool,magic mushroom,mushrooms,super mushroom,mario mushroom,fly agaric,truffle,shiitake,smurf house,mold,fungus,shrooms|plant|1|stays|-|up|-|-|l|-|l|makes a sound, and somebody grows by one head
